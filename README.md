@@ -3,7 +3,20 @@
 **Comparing Ranking Strategies in an LLM-Assisted Shopping System**  
 Kexuan Liu, Weihao Lin, and Zihan Chen · Columbia University
 
-This submission contains the application source, experiment code, saved rankings, AI judgments, and timing records used in the paper. You can reproduce the core evaluation metrics offline from saved predictions and judgments. Training models, generating new predictions and launching the application require external assets (Section 4).
+## [Try ReviewScout online](https://reviewscout-kexuanl.streamlit.app/)
+
+If the app is asleep, select **Yes, get this app back up!** and allow a few minutes for the catalog to load.
+
+Enter these messages one at a time in the same conversation.
+
+1. `I want to find a quiet keyboard under $100.`
+2. `Lower my budget to $20.`
+
+Check **Current search** to see how the budget changes while the preference for quiet typing stays in place. Product cards show historical prices.
+
+## Reproducing the paper
+
+This submission contains the application source, experiment code, saved rankings, AI judgments, and timing records used in the paper. You can reproduce the core evaluation metrics offline from saved predictions and judgments. Training models, generating new predictions and launching the application locally require external assets (Section 4).
 
 ## Repository at a glance
 
