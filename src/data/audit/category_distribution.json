@@ -1,0 +1,116 @@
+[
+  {
+    "category": "accessories",
+    "products": 8517,
+    "with_evidence": 2386,
+    "missing_price": 4376
+  },
+  {
+    "category": "audio",
+    "products": 407,
+    "with_evidence": 99,
+    "missing_price": 259
+  },
+  {
+    "category": "camera_photo",
+    "products": 1180,
+    "with_evidence": 253,
+    "missing_price": 649
+  },
+  {
+    "category": "cameras",
+    "products": 433,
+    "with_evidence": 119,
+    "missing_price": 308
+  },
+  {
+    "category": "car_electronics",
+    "products": 588,
+    "with_evidence": 102,
+    "missing_price": 296
+  },
+  {
+    "category": "computer_components",
+    "products": 997,
+    "with_evidence": 209,
+    "missing_price": 505
+  },
+  {
+    "category": "computer_peripherals",
+    "products": 928,
+    "with_evidence": 251,
+    "missing_price": 549
+  },
+  {
+    "category": "computers",
+    "products": 612,
+    "with_evidence": 123,
+    "missing_price": 358
+  },
+  {
+    "category": "earbuds",
+    "products": 412,
+    "with_evidence": 125,
+    "missing_price": 284
+  },
+  {
+    "category": "ebook_readers",
+    "products": 5,
+    "with_evidence": 1,
+    "missing_price": 3
+  },
+  {
+    "category": "headphones",
+    "products": 136,
+    "with_evidence": 55,
+    "missing_price": 78
+  },
+  {
+    "category": "keyboard",
+    "products": 172,
+    "with_evidence": 55,
+    "missing_price": 88
+  },
+  {
+    "category": "monitors",
+    "products": 102,
+    "with_evidence": 27,
+    "missing_price": 58
+  },
+  {
+    "category": "networking",
+    "products": 278,
+    "with_evidence": 67,
+    "missing_price": 153
+  },
+  {
+    "category": "other_electronics",
+    "products": 2607,
+    "with_evidence": 574,
+    "missing_price": 1822
+  },
+  {
+    "category": "speakers",
+    "products": 352,
+    "with_evidence": 111,
+    "missing_price": 211
+  },
+  {
+    "category": "storage",
+    "products": 312,
+    "with_evidence": 100,
+    "missing_price": 197
+  },
+  {
+    "category": "television_video",
+    "products": 177,
+    "with_evidence": 55,
+    "missing_price": 135
+  },
+  {
+    "category": "wearables",
+    "products": 114,
+    "with_evidence": 44,
+    "missing_price": 59
+  }
+]

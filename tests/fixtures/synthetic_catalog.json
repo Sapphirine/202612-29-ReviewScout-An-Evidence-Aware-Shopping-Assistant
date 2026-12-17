@@ -1,0 +1,68 @@
+{
+  "products": [
+    {
+      "parent_asin": "call",
+      "title": "Sample call",
+      "price_usd": 79,
+      "category": "wireless_earbuds",
+      "product_text": "Wireless earbuds"
+    },
+    {
+      "parent_asin": "anc",
+      "title": "Sample anc",
+      "price_usd": 80,
+      "category": "wireless_earbuds",
+      "product_text": "Wireless earbuds"
+    },
+    {
+      "parent_asin": "high",
+      "title": "Sample high",
+      "price_usd": 81,
+      "category": "wireless_earbuds",
+      "product_text": "Wireless earbuds"
+    },
+    {
+      "parent_asin": "unknown",
+      "title": "Sample unknown",
+      "price_usd": null,
+      "category": "wireless_earbuds",
+      "product_text": "Wireless earbuds"
+    },
+    {
+      "parent_asin": "case",
+      "title": "Sample case",
+      "price_usd": 12,
+      "category": "accessory",
+      "product_text": "Protective case"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "e-call",
+      "parent_asin": "call",
+      "asin": "call-v1",
+      "review_text": "Callers heard me clearly on the street.",
+      "quote": "Callers heard me clearly on the street.",
+      "start": 0,
+      "end": 39
+    },
+    {
+      "evidence_id": "e-noise",
+      "parent_asin": "call",
+      "asin": "call-v1",
+      "review_text": "Traffic drowned out my voice on calls.",
+      "quote": "Traffic drowned out my voice on calls.",
+      "start": 0,
+      "end": 38
+    },
+    {
+      "evidence_id": "e-anc",
+      "parent_asin": "anc",
+      "asin": "anc-v1",
+      "review_text": "Noise cancellation helped on the train.",
+      "quote": "Noise cancellation helped on the train.",
+      "start": 0,
+      "end": 39
+    }
+  ]
+}

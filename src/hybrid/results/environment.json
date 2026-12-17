@@ -1,0 +1,17 @@
+{
+  "python": "3.12.16",
+  "platform": "macOS-15.7.9-arm64-arm-64bit",
+  "architecture": "arm64",
+  "packages": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pyarrow": "26.0.1",
+    "sentence-transformers": "6.3.0",
+    "torch": "2.15.0",
+    "transformers": "5.27.0",
+    "requests": "2.34.2",
+    "pytest": "9.2.0",
+    "streamlit": "1.68.0"
+  },
+  "compute": "CPU, two PyTorch threads, no GPU"
+}

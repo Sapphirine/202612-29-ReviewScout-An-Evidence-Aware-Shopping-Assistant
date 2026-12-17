@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "cases": {"scenario": 24, "exact": 16, "no_solution_or_uncertain": 8},
+  "max_per_category": 12,
+  "min_categories": 4,
+  "arms": ["lexical", "review_semantic"],
+  "primary_min_absolute_gain": 0.05,
+  "paired_bootstrap_draws": 10000,
+  "paired_bootstrap_seed": 7,
+  "min_ci_lower_bound_exclusive": 0,
+  "max_treatment_hard_violations": 0,
+  "max_treatment_false_recommendations_on_verified_no_solution": 0,
+  "min_exact_case_gain": 0,
+  "max_citation_support_drop": 0.05,
+  "max_treatment_wrong_attribution": 0,
+  "max_extra_deep_candidates_per_arm": 2
+}

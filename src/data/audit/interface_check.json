@@ -1,0 +1,9 @@
+{
+  "products_schema_unchanged": true,
+  "evidence_schema_unchanged": true,
+  "ratings_schema_unchanged": true,
+  "ratings_bytes_unchanged": true,
+  "mapping_schema_unchanged": true,
+  "mapping_bytes_unchanged": true,
+  "split_bytes_unchanged": true
+}

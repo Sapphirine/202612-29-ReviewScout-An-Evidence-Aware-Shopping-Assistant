@@ -1,0 +1,11 @@
+{
+  "lexical_cases": 48,
+  "lexical_cards": 90,
+  "current_b3_cases": 48,
+  "current_b3_cards": 90,
+  "gated_b3_cases": 48,
+  "gated_b3_cards": 90,
+  "lexical_clean_no_solution": 8,
+  "current_b3_clean_no_solution": 8,
+  "gated_b3_clean_no_solution": 8
+}

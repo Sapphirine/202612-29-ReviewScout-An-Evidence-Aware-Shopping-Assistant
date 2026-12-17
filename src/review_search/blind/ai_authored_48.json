@@ -1,0 +1,1029 @@
+{
+  "author": "independent AI subagent",
+  "author_saw_development_rankings": false,
+  "tasks": [
+    {
+      "stratum": "scenario",
+      "request": "I'm tutoring from a classroom computer that has a single headset jack. Can you find me a headset with a boom mic and one TRRS plug for $20 or less?",
+      "query": {
+        "category": "headphones",
+        "budget_usd": 20,
+        "budget_op": "lte",
+        "scenario": "online tutoring",
+        "must": [],
+        "preferences": [
+          "boom microphone",
+          "single TRRS plug"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B00R4ZVETA costs $15.95. The title specifies a classroom computer headset with a boom microphone and single TRRS plug.",
+      "reference_item_ids": [
+        "B00R4ZVETA"
+      ]
+    },
+    {
+      "stratum": "scenario",
+      "request": "I'm flying overnight and want over-ear Bluetooth headphones with active noise cancellation. What can I get for under $70?",
+      "query": {
+        "category": "headphones",
+        "budget_usd": 70,
+        "budget_op": "lt",
+        "scenario": "air travel",
+        "must": [],
+        "preferences": [
+          "over-ear",
+          "Bluetooth",
+          "active noise cancellation"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B09GV2PSSP costs $64.98. The title specifies active noise cancelling, Bluetooth and over-ear construction. B09HSL3QRG costs $24.99. The title specifies active noise cancelling, Bluetooth and over-ear construction.",
+      "reference_item_ids": [
+        "B09GV2PSSP",
+        "B09HSL3QRG"
+      ]
+    },
+    {
+      "stratum": "scenario",
+      "request": "Our podcast is moving into a shared studio. I'd like closed-back headphones intended for recording or podcast monitoring. Keep it within $135.",
+      "query": {
+        "category": "headphones",
+        "budget_usd": 135,
+        "budget_op": "lte",
+        "scenario": "podcast recording",
+        "must": [],
+        "preferences": [
+          "closed-back",
+          "studio or podcast use"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B008D64IG0 costs $129.00. The title calls this a closed-back studio headphone and explicitly lists podcast audio.",
+      "reference_item_ids": [
+        "B008D64IG0"
+      ]
+    },
+    {
+      "stratum": "exact",
+      "request": "Can you locate the black JBL E30 wired on-ear headphones for $25 or less? The E30 and the black finish are both required.",
+      "query": {
+        "category": "headphones",
+        "budget_usd": 25,
+        "budget_op": "lte",
+        "scenario": "JBL E30 replacement",
+        "must": [],
+        "preferences": [
+          "JBL E30",
+          "black",
+          "wired on-ear"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B00N315ZLM costs $24.99. The title names the JBL E30 in black and specifies wired on-ear headphones.",
+      "reference_item_ids": [
+        "B00N315ZLM"
+      ]
+    },
+    {
+      "stratum": "exact",
+      "request": "Find the blue JVC HASR185A fold-flat on-ear headphones with a microphone. My limit is under $18.",
+      "query": {
+        "category": "headphones",
+        "budget_usd": 18,
+        "budget_op": "lt",
+        "scenario": "JVC HASR185A purchase",
+        "must": [],
+        "preferences": [
+          "JVC HASR185A",
+          "blue",
+          "fold-flat",
+          "microphone"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B07DD79G31 costs $16.93. The title identifies JVC HASR185A in blue, flat-foldable on-ear construction, and a mic.",
+      "reference_item_ids": [
+        "B07DD79G31"
+      ]
+    },
+    {
+      "stratum": "no_solution_or_uncertain",
+      "request": "I want the Sapphire Blue Aftershokz Xtrainerz swimming headphones with the built-in MP3 function. I have $180 to spend and only want that exact version.",
+      "query": {
+        "category": "headphones",
+        "budget_usd": 180,
+        "budget_op": "lte",
+        "scenario": "swimming headphone replacement",
+        "must": [],
+        "preferences": [
+          "Aftershokz Xtrainerz",
+          "Sapphire Blue",
+          "MP3 swimming headphones"
+        ]
+      },
+      "solution_status": "verified_no_solution",
+      "verification_note": "Reviewed all 58 priced headphones entries in the supplied snapshot. The only Xtrainerz listing is B07PPBNLNH, titled Sapphire Blue MP3 swimming headphones, at $229.99.",
+      "reference_item_ids": []
+    },
+    {
+      "stratum": "scenario",
+      "request": "My earbuds keep falling out during intervals. Show me wireless earbuds with over-ear hooks and advertised water protection for less than $40.",
+      "query": {
+        "category": "earbuds",
+        "budget_usd": 40,
+        "budget_op": "lt",
+        "scenario": "running workouts",
+        "must": [],
+        "preferences": [
+          "wireless earbuds",
+          "over-ear hooks",
+          "water protection"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B0BF45JLWL costs $32.99. The title describes wireless sports earbuds with earhooks and calls them waterproof. B0C4FBB8LN costs $35.99. The title describes wireless running earbuds with earhooks and advertises waterproof protection.",
+      "reference_item_ids": [
+        "B0BF45JLWL",
+        "B0C4FBB8LN"
+      ]
+    },
+    {
+      "stratum": "scenario",
+      "request": "My tablet only has a USB-C port, and I keep forgetting to recharge my earbuds. Can you find wired USB-C earbuds for $25 max?",
+      "query": {
+        "category": "earbuds",
+        "budget_usd": 25,
+        "budget_op": "lte",
+        "scenario": "tablet listening",
+        "must": [],
+        "preferences": [
+          "wired earbuds",
+          "USB-C plug"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B0C48TKVX7 costs $14.99. The title explicitly says wired USB-C earbuds. B0BVRNXFG2 costs $21.87. The title says in-ear earbuds with a USB-C connector.",
+      "reference_item_ids": [
+        "B0C48TKVX7",
+        "B0BVRNXFG2"
+      ]
+    },
+    {
+      "stratum": "scenario",
+      "request": "I take a loud bus twice a day. I'd like completely wireless in-ear buds with active noise cancellation and a charging case for no more than $45.",
+      "query": {
+        "category": "earbuds",
+        "budget_usd": 45,
+        "budget_op": "lte",
+        "scenario": "bus commute",
+        "must": [],
+        "preferences": [
+          "true wireless",
+          "active noise cancellation",
+          "charging case"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B091Q39GV6 costs $44.88. The title says truly wire-free earbuds with active noise canceling and a charging case.",
+      "reference_item_ids": [
+        "B091Q39GV6"
+      ]
+    },
+    {
+      "stratum": "exact",
+      "request": "I'm after the black KZ ZS10 Pro in-ear monitors, 2-pin detachable cable, no mic version. Can you find them below $50?",
+      "query": {
+        "category": "earbuds",
+        "budget_usd": 50,
+        "budget_op": "lt",
+        "scenario": "KZ ZS10 Pro purchase",
+        "must": [],
+        "preferences": [
+          "KZ ZS10 Pro",
+          "black",
+          "2-pin detachable cable",
+          "without mic"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B07QKX28XR costs $49.99. The title names KZ ZS10 Pro and specifies 2 Pin Detachable Cable, Without Mic, and Black.",
+      "reference_item_ids": [
+        "B07QKX28XR"
+      ]
+    },
+    {
+      "stratum": "exact",
+      "request": "Please find Samsung Galaxy Buds Pro in Phantom Black, international version, with the wireless charging case included. Up to $140 is fine.",
+      "query": {
+        "category": "earbuds",
+        "budget_usd": 140,
+        "budget_op": "lte",
+        "scenario": "Galaxy Buds Pro purchase",
+        "must": [],
+        "preferences": [
+          "Samsung Galaxy Buds Pro",
+          "Phantom Black",
+          "international version",
+          "wireless charging case included"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B0913F9PD5 costs $139.00. The title identifies the Phantom Black international Galaxy Buds Pro and specifies that the wireless charging case is included.",
+      "reference_item_ids": [
+        "B0913F9PD5"
+      ]
+    },
+    {
+      "stratum": "no_solution_or_uncertain",
+      "request": "I tried the black Edifier W240TN earbuds and liked the physical buttons. Is that exact pair available for less than $60?",
+      "query": {
+        "category": "earbuds",
+        "budget_usd": 60,
+        "budget_op": "lt",
+        "scenario": "earbuds with physical buttons",
+        "must": [],
+        "preferences": [
+          "Edifier W240TN",
+          "black",
+          "physical buttons"
+        ]
+      },
+      "solution_status": "verified_no_solution",
+      "verification_note": "Reviewed all 128 priced earbuds entries in the supplied snapshot. The sole W240TN listing is B0BL7JMJ4M. Its title confirms black and physical button controls, and its price is $69.99.",
+      "reference_item_ids": []
+    },
+    {
+      "stratum": "scenario",
+      "request": "I enter invoice totals all day. Find me a wired USB keyboard with a dedicated number pad for $18 or less.",
+      "query": {
+        "category": "keyboard",
+        "budget_usd": 18,
+        "budget_op": "lte",
+        "scenario": "invoice data entry",
+        "must": [
+          {
+            "field": "number_pad",
+            "op": "eq",
+            "value": true
+          }
+        ],
+        "preferences": [
+          "wired USB",
+          "dedicated number pad"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B0BBDQRTWY costs $10.00. The title specifies wired USB and a numeric keypad. The number_pad attribute is true.",
+      "reference_item_ids": [
+        "B0BBDQRTWY"
+      ]
+    },
+    {
+      "stratum": "scenario",
+      "request": "I use a computer plugged into my living-room TV and want one thing on the couch to type and move the pointer. A wireless keyboard with a built-in touchpad is fine refurbished, and I can spend under $25.",
+      "query": {
+        "category": "keyboard",
+        "budget_usd": 25,
+        "budget_op": "lt",
+        "scenario": "living-room PC",
+        "must": [],
+        "preferences": [
+          "wireless keyboard",
+          "built-in touchpad",
+          "renewed acceptable"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B00SK0FOHG costs $21.95. The Logitech K400 title specifies wireless, built-in multi-touch touchpad, and renewed.",
+      "reference_item_ids": [
+        "B00SK0FOHG"
+      ]
+    },
+    {
+      "stratum": "scenario",
+      "request": "My dad struggles to read regular-sized key legends. I'd like a low-vision keyboard with large print and yellow keys. I can spend up to $40.",
+      "query": {
+        "category": "keyboard",
+        "budget_usd": 40,
+        "budget_op": "lte",
+        "scenario": "low-vision typing",
+        "must": [],
+        "preferences": [
+          "large-print legends",
+          "yellow keys",
+          "low vision"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B003EGY6Y8 costs $38.59. The title says low vision keyboard, large print, and yellow keys.",
+      "reference_item_ids": [
+        "B003EGY6Y8"
+      ]
+    },
+    {
+      "stratum": "exact",
+      "request": "I need the silver Keluowan full-size wireless keyboard with the 2.4 GHz USB receiver connection and numeric keypad. Can you keep it under $17?",
+      "query": {
+        "category": "keyboard",
+        "budget_usd": 17,
+        "budget_op": "lt",
+        "scenario": "Keluowan keyboard purchase",
+        "must": [
+          {
+            "field": "number_pad",
+            "op": "eq",
+            "value": true
+          }
+        ],
+        "preferences": [
+          "Keluowan",
+          "silver",
+          "2.4 GHz USB wireless",
+          "full size",
+          "numeric keypad"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B09KXMCQJW costs $15.99. The title states Keluowan, silver, 2.4 GHz USB wireless, full size and numeric keypad. The number_pad attribute is true.",
+      "reference_item_ids": [
+        "B09KXMCQJW"
+      ]
+    },
+    {
+      "stratum": "exact",
+      "request": "Please find the SolidTek KBIN87KB mini keyboard with a touchpad, silicone construction, and an IP68 rating. I can pay at most $75.",
+      "query": {
+        "category": "keyboard",
+        "budget_usd": 75,
+        "budget_op": "lte",
+        "scenario": "SolidTek rugged keyboard purchase",
+        "must": [],
+        "preferences": [
+          "SolidTek KBIN87KB",
+          "touchpad",
+          "silicone",
+          "IP68"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B009KZJ27S costs $72.00. The title names KBIN87KB and lists mini keyboard, touchpad, IP68, and silicone.",
+      "reference_item_ids": [
+        "B009KZJ27S"
+      ]
+    },
+    {
+      "stratum": "no_solution_or_uncertain",
+      "request": "I'm keeping the same layout across several desks. Can you find the black Verbatim Slimline 99201 wired keyboard with a number pad for strictly less than $10 per keyboard?",
+      "query": {
+        "category": "keyboard",
+        "budget_usd": 10,
+        "budget_op": "lt",
+        "scenario": "matching keyboards for several desks",
+        "must": [
+          {
+            "field": "number_pad",
+            "op": "eq",
+            "value": true
+          }
+        ],
+        "preferences": [
+          "Verbatim Slimline 99201",
+          "black",
+          "wired",
+          "number pad"
+        ]
+      },
+      "solution_status": "verified_no_solution",
+      "verification_note": "Reviewed all 84 priced keyboard entries in the supplied snapshot. The only listing with model 99201 is B0BBDQRTWY. Its title confirms the requested finish and layout, and the $10.00 price fails the strict limit.",
+      "reference_item_ids": []
+    },
+    {
+      "stratum": "scenario",
+      "request": "When I work from hotel rooms I want a portable second screen that can take either USB-C or HDMI and shows 1080p. Can you find one under $100?",
+      "query": {
+        "category": "monitors",
+        "budget_usd": 100,
+        "budget_op": "lt",
+        "scenario": "travel office",
+        "must": [],
+        "preferences": [
+          "portable second monitor",
+          "1080p",
+          "USB-C",
+          "HDMI"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B0BYRMDDCP costs $89.99. The title identifies a portable 1080p second screen with USB-C and HDMI.",
+      "reference_item_ids": [
+        "B0BYRMDDCP"
+      ]
+    },
+    {
+      "stratum": "scenario",
+      "request": "I play racing games in a small room. I'd like a curved 24-inch 1080p gaming monitor rated at least 120 Hz. My budget is $140.",
+      "query": {
+        "category": "monitors",
+        "budget_usd": 140,
+        "budget_op": "lte",
+        "scenario": "sim racing",
+        "must": [],
+        "preferences": [
+          "curved",
+          "24 inch",
+          "1080p",
+          "at least 120 Hz"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B0BXTHNR2K costs $129.99. The title specifies a 24-inch 1080p curved gaming monitor at 165 Hz.",
+      "reference_item_ids": [
+        "B0BXTHNR2K"
+      ]
+    },
+    {
+      "stratum": "scenario",
+      "request": "I need a basic 22-inch screen for email and spreadsheets at a spare desk. A 22-inch LED-lit desktop monitor up to $60 is enough.",
+      "query": {
+        "category": "monitors",
+        "budget_usd": 60,
+        "budget_op": "lte",
+        "scenario": "spare home-office desk",
+        "must": [],
+        "preferences": [
+          "22 inch",
+          "LED-lit desktop monitor"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B00BH88LVE costs $60.00. The title identifies a 22-inch LED-lit monitor.",
+      "reference_item_ids": [
+        "B00BH88LVE"
+      ]
+    },
+    {
+      "stratum": "exact",
+      "request": "Find a renewed LG 38BN95C-W, the 38-inch curved ultrawide with Thunderbolt 3. I've capped the purchase at $950.",
+      "query": {
+        "category": "monitors",
+        "budget_usd": 950,
+        "budget_op": "lte",
+        "scenario": "LG ultrawide purchase",
+        "must": [],
+        "preferences": [
+          "LG 38BN95C-W",
+          "renewed",
+          "38-inch curved ultrawide",
+          "Thunderbolt 3"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B08WTKY535 costs $949.99. The title lists LG 38BN95C-W, 38-inch curved ultrawide, Thunderbolt 3, and renewed.",
+      "reference_item_ids": [
+        "B08WTKY535"
+      ]
+    },
+    {
+      "stratum": "exact",
+      "request": "Can you find the BenQ PD3205U 32-inch 4K monitor with 65 W USB-C for under $700? I need that model for my desk.",
+      "query": {
+        "category": "monitors",
+        "budget_usd": 700,
+        "budget_op": "lt",
+        "scenario": "BenQ design monitor purchase",
+        "must": [],
+        "preferences": [
+          "BenQ PD3205U",
+          "32 inch",
+          "4K UHD",
+          "65 W USB-C"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B0BKTFD71R costs $699.99. The title identifies PD3205U and specifies 32-inch 4K UHD and 65 W USB-C.",
+      "reference_item_ids": [
+        "B0BKTFD71R"
+      ]
+    },
+    {
+      "stratum": "no_solution_or_uncertain",
+      "request": "Can $500 buy the BenQ MOBIUZ EX3210U in this catalog? I need that exact 32-inch 4K 144 Hz HDMI 2.1 monitor for a matching setup.",
+      "query": {
+        "category": "monitors",
+        "budget_usd": 500,
+        "budget_op": "lte",
+        "scenario": "matching gaming monitors",
+        "must": [],
+        "preferences": [
+          "BenQ MOBIUZ EX3210U",
+          "32 inch",
+          "4K",
+          "144 Hz",
+          "HDMI 2.1"
+        ]
+      },
+      "solution_status": "verified_no_solution",
+      "verification_note": "Reviewed all 44 priced monitors entries in the supplied snapshot. The single EX3210U listing is B0C2CPTXFH. Its title confirms 32 inches, 4K, 144 Hz, and HDMI 2.1, and it costs $899.99.",
+      "reference_item_ids": []
+    },
+    {
+      "stratum": "scenario",
+      "request": "I need a little Bluetooth speaker for the pool. It should float if dropped and be rated IP67. Can you find one for no more than $30?",
+      "query": {
+        "category": "speakers",
+        "budget_usd": 30,
+        "budget_op": "lte",
+        "scenario": "pool listening",
+        "must": [],
+        "preferences": [
+          "portable Bluetooth speaker",
+          "floats",
+          "IP67"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B0B786PFYJ costs $25.35. The title says compact portable Bluetooth speaker, IP67 certified, and floats in water.",
+      "reference_item_ids": [
+        "B0B786PFYJ"
+      ]
+    },
+    {
+      "stratum": "scenario",
+      "request": "I run calls from borrowed meeting rooms. I'd like a portable Bluetooth speakerphone that works with a PC and a mobile phone for under $135.",
+      "query": {
+        "category": "speakers",
+        "budget_usd": 135,
+        "budget_op": "lt",
+        "scenario": "portable conference calls",
+        "must": [],
+        "preferences": [
+          "portable Bluetooth speakerphone",
+          "PC and mobile support"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B08BJ3LK59 costs $129.99. The title describes a portable Bluetooth conference speakerphone with PC and mobile phone connections.",
+      "reference_item_ids": [
+        "B08BJ3LK59"
+      ]
+    },
+    {
+      "stratum": "scenario",
+      "request": "Our TV's built-in speakers are weak. Please look for a 2.1-channel soundbar for the living room with a $240 ceiling.",
+      "query": {
+        "category": "speakers",
+        "budget_usd": 240,
+        "budget_op": "lte",
+        "scenario": "living-room TV audio",
+        "must": [],
+        "preferences": [
+          "2.1-channel soundbar"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B00IN2WJUG costs $229.97. The title says 2.1-channel audio soundbar.",
+      "reference_item_ids": [
+        "B00IN2WJUG"
+      ]
+    },
+    {
+      "stratum": "exact",
+      "request": "I want the black Dayton Audio SAT-BK two-way satellite speaker pair, with the 3-3/4-inch size listed. Look below $80.",
+      "query": {
+        "category": "speakers",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "scenario": "Dayton satellite speaker purchase",
+        "must": [],
+        "preferences": [
+          "Dayton Audio SAT-BK",
+          "black",
+          "two-way speaker pair",
+          "3-3/4 inch"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B000I7VWKC costs $74.99. The title specifies Dayton Audio SAT-BK, 3-3/4 inch, 2-way, pair, and black.",
+      "reference_item_ids": [
+        "B000I7VWKC"
+      ]
+    },
+    {
+      "stratum": "exact",
+      "request": "Find the white Pyle PDWR35WT waterproof 3.5-inch indoor/outdoor speaker pair. I'd spend at most $40.",
+      "query": {
+        "category": "speakers",
+        "budget_usd": 40,
+        "budget_op": "lte",
+        "scenario": "Pyle outdoor speaker purchase",
+        "must": [],
+        "preferences": [
+          "Pyle PDWR35WT",
+          "white",
+          "waterproof",
+          "3.5-inch speaker pair"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B0C1QWKBT5 costs $39.66. The title gives PDWR35WT, white, waterproof 3.5-inch indoor/outdoor speakers, and pair packaging.",
+      "reference_item_ids": [
+        "B0C1QWKBT5"
+      ]
+    },
+    {
+      "stratum": "no_solution_or_uncertain",
+      "request": "My ceiling is already cut for the Jamo 8.5CS round in-ceiling surround speakers. Can I get the pair for $150 or less? I need the same model and both speakers.",
+      "query": {
+        "category": "speakers",
+        "budget_usd": 150,
+        "budget_op": "lte",
+        "scenario": "matching ceiling cutouts",
+        "must": [],
+        "preferences": [
+          "Jamo 8.5CS",
+          "round in-ceiling speakers",
+          "pair"
+        ]
+      },
+      "solution_status": "verified_no_solution",
+      "verification_note": "Reviewed all 141 priced speakers entries in the supplied snapshot. The only Jamo 8.5CS entry is B0014E5BIC, explicitly the round in-ceiling pair, priced at $199.99.",
+      "reference_item_ids": []
+    },
+    {
+      "stratum": "scenario",
+      "request": "I move project files between USB-C laptops and want a pocket-sized 1 TB external SSD. Can you find one for under $60?",
+      "query": {
+        "category": "storage",
+        "budget_usd": 60,
+        "budget_op": "lt",
+        "scenario": "portable project storage",
+        "must": [],
+        "preferences": [
+          "portable external SSD",
+          "1 TB",
+          "USB-C"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B0BB8JB7MC costs $51.99. The title explicitly says 1 TB portable external SSD, Type-C and ultra-light mini construction.",
+      "reference_item_ids": [
+        "B0BB8JB7MC"
+      ]
+    },
+    {
+      "stratum": "scenario",
+      "request": "I need to hand out separate copies of workshop files. Find a pack of at least five USB flash drives with 32 GB each for $20 or less.",
+      "query": {
+        "category": "storage",
+        "budget_usd": 20,
+        "budget_op": "lte",
+        "scenario": "workshop file handout",
+        "must": [],
+        "preferences": [
+          "USB flash drive multipack",
+          "at least five drives",
+          "32 GB each"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B0998X1F7G costs $15.99. The title lists a five-pack of 32 GB USB flash drives.",
+      "reference_item_ids": [
+        "B0998X1F7G"
+      ]
+    },
+    {
+      "stratum": "scenario",
+      "request": "I'd like to move some sensitive client documents on a USB stick that explicitly advertises AES 256-bit encryption. 16 GB is enough, and I can spend up to $25.",
+      "query": {
+        "category": "storage",
+        "budget_usd": 25,
+        "budget_op": "lte",
+        "scenario": "encrypted file transfer",
+        "must": [],
+        "preferences": [
+          "USB flash drive",
+          "AES 256-bit encryption",
+          "at least 16 GB"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B01H6KLFUK costs $23.89. The title identifies a 16 GB USB 3.0 flash drive with AES 256-bit encryption.",
+      "reference_item_ids": [
+        "B01H6KLFUK"
+      ]
+    },
+    {
+      "stratum": "exact",
+      "request": "Can you find WD My Passport for Mac model WDBP6A0040BBK-WESE, the 4 TB portable hard drive with USB-C and USB-A? My limit is under $205.",
+      "query": {
+        "category": "storage",
+        "budget_usd": 205,
+        "budget_op": "lt",
+        "scenario": "WD My Passport purchase",
+        "must": [],
+        "preferences": [
+          "WDBP6A0040BBK-WESE",
+          "4 TB",
+          "My Passport for Mac",
+          "USB-C and USB-A"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B0792GRZ2D costs $199.99. The title lists the exact model, 4 TB My Passport for Mac, and USB-C/USB-A.",
+      "reference_item_ids": [
+        "B0792GRZ2D"
+      ]
+    },
+    {
+      "stratum": "exact",
+      "request": "My spare laptop takes a short M.2 SATA drive. Please find the Gamerking 256 GB M.2 2242 SATA SSD for no more than $35.",
+      "query": {
+        "category": "storage",
+        "budget_usd": 35,
+        "budget_op": "lte",
+        "scenario": "short M.2 drive replacement",
+        "must": [],
+        "preferences": [
+          "Gamerking",
+          "256 GB",
+          "M.2 2242",
+          "SATA SSD"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B0C2H3ZP4V costs $33.99. The title identifies Gamerking 256 GB, M.2 2242, and SATA III solid state storage.",
+      "reference_item_ids": [
+        "B0C2H3ZP4V"
+      ]
+    },
+    {
+      "stratum": "no_solution_or_uncertain",
+      "request": "I'm looking for a populated WD 12 TB My Cloud EX2 Ultra NAS, SKU WDBVBZ0120JCH-NESN. Can you find that SKU below $475?",
+      "query": {
+        "category": "storage",
+        "budget_usd": 475,
+        "budget_op": "lt",
+        "scenario": "populated NAS purchase",
+        "must": [],
+        "preferences": [
+          "WD My Cloud EX2 Ultra",
+          "12 TB",
+          "WDBVBZ0120JCH-NESN"
+        ]
+      },
+      "solution_status": "verified_no_solution",
+      "verification_note": "Reviewed all 115 priced storage entries in the supplied snapshot. The only matching SKU is B0BF46QK8M, titled WD 12TB My Cloud EX2 Ultra Network Attached Storage, priced at $529.99.",
+      "reference_item_ids": []
+    },
+    {
+      "stratum": "scenario",
+      "request": "The Wi-Fi is weak in my upstairs room. Find me an inexpensive wireless-N range extender with external antennas for under $21.",
+      "query": {
+        "category": "networking",
+        "budget_usd": 21,
+        "budget_op": "lt",
+        "scenario": "upstairs Wi-Fi coverage",
+        "must": [],
+        "preferences": [
+          "wireless-N range extender",
+          "external antennas"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B01JOFIBV6 costs $19.99. The title says wireless-N 300 Mbps Wi-Fi range extender with dual external antennas.",
+      "reference_item_ids": [
+        "B01JOFIBV6"
+      ]
+    },
+    {
+      "stratum": "scenario",
+      "request": "I travel between short-term rentals and need a portable router that also offers access point and WISP modes. Keep it at $25 or less.",
+      "query": {
+        "category": "networking",
+        "budget_usd": 25,
+        "budget_op": "lte",
+        "scenario": "rental travel networking",
+        "must": [],
+        "preferences": [
+          "portable router",
+          "access point mode",
+          "WISP mode"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B00634PLTW costs $24.99. The title names a portable TP-Link router with Access Point/WISP/Router modes.",
+      "reference_item_ids": [
+        "B00634PLTW"
+      ]
+    },
+    {
+      "stratum": "scenario",
+      "request": "My MacBook has USB-C and I'd like to plug it into gigabit Ethernet at my desk. Can you find a USB-C to RJ45 gigabit adapter under $12?",
+      "query": {
+        "category": "networking",
+        "budget_usd": 12,
+        "budget_op": "lt",
+        "scenario": "wired laptop connection",
+        "must": [],
+        "preferences": [
+          "USB-C to RJ45",
+          "Gigabit Ethernet",
+          "MacBook support"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B092TPJG7S costs $8.99. The title lists USB-C to RJ45 gigabit Ethernet and MacBook compatibility.",
+      "reference_item_ids": [
+        "B092TPJG7S"
+      ]
+    },
+    {
+      "stratum": "exact",
+      "request": "I'm replacing a NETGEAR C3000-100NAS. Find that N300 Wi-Fi DOCSIS 3.0 cable modem router for no more than $145.",
+      "query": {
+        "category": "networking",
+        "budget_usd": 145,
+        "budget_op": "lte",
+        "scenario": "NETGEAR cable gateway replacement",
+        "must": [],
+        "preferences": [
+          "NETGEAR C3000-100NAS",
+          "N300 Wi-Fi",
+          "DOCSIS 3.0 modem router"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B00IF0JAIU costs $139.38. The title specifies NETGEAR C3000-100NAS, N300 WiFi and DOCSIS 3.0 cable modem router.",
+      "reference_item_ids": [
+        "B00IF0JAIU"
+      ]
+    },
+    {
+      "stratum": "exact",
+      "request": "I want the Meshforce M3s whole-home mesh Wi-Fi kit in Midnight Black, specifically the three-pack. Is there one below $95?",
+      "query": {
+        "category": "networking",
+        "budget_usd": 95,
+        "budget_op": "lt",
+        "scenario": "Meshforce kit purchase",
+        "must": [],
+        "preferences": [
+          "Meshforce M3s",
+          "Midnight Black",
+          "mesh Wi-Fi three-pack"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B09BKX5YTW costs $91.99. The title explicitly lists Meshforce M3s, Mesh WiFi, Midnight Black, and a three-pack.",
+      "reference_item_ids": [
+        "B09BKX5YTW"
+      ]
+    },
+    {
+      "stratum": "no_solution_or_uncertain",
+      "request": "I need to replace a NETGEAR ProSafe GS724TS with the same 24-port gigabit stackable smart switch. Do any matching units fit a $185 maximum?",
+      "query": {
+        "category": "networking",
+        "budget_usd": 185,
+        "budget_op": "lte",
+        "scenario": "rack switch replacement",
+        "must": [],
+        "preferences": [
+          "NETGEAR ProSafe GS724TS",
+          "24-port gigabit stackable smart switch"
+        ]
+      },
+      "solution_status": "verified_no_solution",
+      "verification_note": "Reviewed all 125 priced networking entries in the supplied snapshot. The only GS724TS entry is B000M101ZQ, the 24-port gigabit stackable smart switch at $197.15.",
+      "reference_item_ids": []
+    },
+    {
+      "stratum": "scenario",
+      "request": "My laptop camera is blurry in video calls. I'd like a plug-and-play USB webcam with 1080p, autofocus, and a privacy cover. Can you find one under $45?",
+      "query": {
+        "category": "cameras",
+        "budget_usd": 45,
+        "budget_op": "lt",
+        "scenario": "work video calls",
+        "must": [],
+        "preferences": [
+          "1080p USB webcam",
+          "autofocus",
+          "privacy cover",
+          "plug and play"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B091GG2T37 costs $41.99. The title explicitly lists 1080p, USB, autofocus, privacy cover, and plug and play.",
+      "reference_item_ids": [
+        "B091GG2T37"
+      ]
+    },
+    {
+      "stratum": "scenario",
+      "request": "There's no outlet by my back gate. Can you find a battery-powered outdoor Wi-Fi security camera with night vision for $50 or less?",
+      "query": {
+        "category": "cameras",
+        "budget_usd": 50,
+        "budget_op": "lte",
+        "scenario": "outdoor gate monitoring",
+        "must": [],
+        "preferences": [
+          "battery powered",
+          "outdoor Wi-Fi camera",
+          "night vision"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B0BF59V2F7 costs $42.47. The title specifies outdoor use, battery power, 2.4 GHz Wi-Fi and night vision. B0BKK8XN5Q costs $36.99. The title specifies a wireless outdoor battery camera with WiFi and color night vision.",
+      "reference_item_ids": [
+        "B0BF59V2F7",
+        "B0BKK8XN5Q"
+      ]
+    },
+    {
+      "stratum": "scenario",
+      "request": "I want an inexpensive digital still camera for a trip. It needs at least 8x optical zoom with stabilization and must cost less than $100.",
+      "query": {
+        "category": "cameras",
+        "budget_usd": 100,
+        "budget_op": "lt",
+        "scenario": "travel photography",
+        "must": [],
+        "preferences": [
+          "digital still camera",
+          "at least 8x optical zoom",
+          "image stabilization"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B003LL3CLY costs $89.99. The title advertises 8x optically stabilized zoom on a digital camera. B002IVVD8C costs $99.99. The title advertises 10x optically stabilized zoom on a digital camera.",
+      "reference_item_ids": [
+        "B003LL3CLY",
+        "B002IVVD8C"
+      ]
+    },
+    {
+      "stratum": "exact",
+      "request": "Find a Canon PowerShot D10 waterproof digital camera, the 12.1 MP model with 3x optical zoom. I'm willing to spend up to $150.",
+      "query": {
+        "category": "cameras",
+        "budget_usd": 150,
+        "budget_op": "lte",
+        "scenario": "Canon waterproof camera purchase",
+        "must": [],
+        "preferences": [
+          "Canon PowerShot D10",
+          "waterproof",
+          "12.1 MP",
+          "3x optical zoom"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B001SER460 costs $149.95. The title explicitly lists PowerShot D10, waterproof, 12.1 MP, and 3x optical zoom.",
+      "reference_item_ids": [
+        "B001SER460"
+      ]
+    },
+    {
+      "stratum": "exact",
+      "request": "Can you locate the certified-refurbished Nikon D3200 bundle that includes both the 18–55 mm and 55–200 mm lenses for under $510?",
+      "query": {
+        "category": "cameras",
+        "budget_usd": 510,
+        "budget_op": "lt",
+        "scenario": "two-lens DSLR kit purchase",
+        "must": [],
+        "preferences": [
+          "Nikon D3200",
+          "certified refurbished",
+          "18–55 mm and 55–200 mm lenses"
+        ]
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "B00PHRVHZS costs $499.00. The title explicitly identifies Nikon D3200, both requested zoom lenses, and certified refurbished.",
+      "reference_item_ids": [
+        "B00PHRVHZS"
+      ]
+    },
+    {
+      "stratum": "no_solution_or_uncertain",
+      "request": "Does this catalog have a Nikon D800E body on its own for $600 or less? The E model is required because I'm replacing a broken D800E.",
+      "query": {
+        "category": "cameras",
+        "budget_usd": 600,
+        "budget_op": "lte",
+        "scenario": "Nikon camera body replacement",
+        "must": [],
+        "preferences": [
+          "Nikon D800E",
+          "body only"
+        ]
+      },
+      "solution_status": "verified_no_solution",
+      "verification_note": "Reviewed all 125 priced cameras entries in the supplied snapshot. The only D800E listing is B005OL2ID2, identified as body only in the title and priced at $695.00.",
+      "reference_item_ids": []
+    }
+  ]
+}

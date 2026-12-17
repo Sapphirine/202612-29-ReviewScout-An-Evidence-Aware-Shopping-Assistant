@@ -1,0 +1,8 @@
+{
+  "sha256": "fec87b211824600e3b9061adde728efb2c57f2f61995e5a8c695d48187d6ae33",
+  "paths": [
+    "collaborative/artifacts/b-reviewed-20261210-v1/catalog/evidence.parquet",
+    "hybrid/artifacts/b-hybrid-20261210-v1/catalog/evidence.parquet",
+    "data/catalog/a-electronics-20261209-v2/catalog/evidence.parquet"
+  ]
+}

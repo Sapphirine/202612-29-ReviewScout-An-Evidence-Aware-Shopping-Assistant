@@ -1,0 +1,1777 @@
+{
+  "Q01": {
+    "query": {
+      "category": "headphones",
+      "scenario": "commuting",
+      "budget_usd": 80,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": []
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": [
+      "B0017NVNP0",
+      "B009G44PBQ",
+      "B00JYFT4PO",
+      "B00M95KNJW",
+      "B00N315ZLM",
+      "B00SLWZ2GG",
+      "B01AHYVJTO",
+      "B01K1W9S90",
+      "B07DD79G31",
+      "B07W85V728",
+      "B07WF9SLQP",
+      "B081RBT9HM",
+      "B082T33642",
+      "B08GFPM4ZL",
+      "B08VNLSM15",
+      "B09339W2T2",
+      "B09414PJ6Q",
+      "B094NGNFN6",
+      "B094ZNRZMD",
+      "B099WJ982B",
+      "B09GV2PSSP",
+      "B09HSL3QRG",
+      "B09WTY86N6",
+      "B0B6SQMZ4P",
+      "B0B8CY1MJ4",
+      "B0BB5B1H73",
+      "B0BF8JD579",
+      "B0BKSML7WW",
+      "B0BL78QGLK",
+      "B0BRMV85ZK",
+      "B0BRNCNSRT"
+    ]
+  },
+  "Q02": {
+    "query": {
+      "category": "headphones",
+      "scenario": "daily train ride",
+      "budget_usd": 80,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": [
+        "noise cancellation"
+      ]
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": [
+      "B0017NVNP0",
+      "B009G44PBQ",
+      "B00JYFT4PO",
+      "B00M95KNJW",
+      "B00N315ZLM",
+      "B00VA0HBDI",
+      "B01K1W9S90",
+      "B07DD79G31",
+      "B07WF9SLQP",
+      "B07XFDNQ98",
+      "B082T33642",
+      "B08DCF2CS5",
+      "B08GFPM4ZL",
+      "B08LYK6TV6",
+      "B08VNLSM15",
+      "B09339W2T2",
+      "B09414PJ6Q",
+      "B094ZNRZMD",
+      "B099WJ982B",
+      "B09GV2PSSP",
+      "B09HSL3QRG",
+      "B09WTY86N6",
+      "B0B6SQMZ4P",
+      "B0B8CY1MJ4",
+      "B0BB5B1H73",
+      "B0BF8JD579",
+      "B0BKSML7WW",
+      "B0BL78QGLK",
+      "B0BRMV85ZK",
+      "B0BRNCNSRT",
+      "B0BVLGGGBM"
+    ]
+  },
+  "Q03": {
+    "query": {
+      "category": "headphones",
+      "scenario": "conference calls",
+      "budget_usd": 100,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": [
+        "microphone"
+      ]
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": [
+      "B0017NVNP0",
+      "B009G44PBQ",
+      "B00JYFT4PO",
+      "B00M95KNJW",
+      "B00N315ZLM",
+      "B00R4ZVETA",
+      "B01K1W9S90",
+      "B01M31Q5XA",
+      "B07DD79G31",
+      "B07WF9SLQP",
+      "B07XFDNQ98",
+      "B082T33642",
+      "B08GFPM4ZL",
+      "B08LYK6TV6",
+      "B09339W2T2",
+      "B09414PJ6Q",
+      "B094NGNFN6",
+      "B094ZNRZMD",
+      "B099WJ982B",
+      "B09GV2PSSP",
+      "B09H41CDM8",
+      "B09HSL3QRG",
+      "B09WTY86N6",
+      "B09ZKKMMW8",
+      "B0B6SQMZ4P",
+      "B0BB5B1H73",
+      "B0BL78QGLK",
+      "B0BRMV85ZK",
+      "B0BRNCNSRT",
+      "B0BVLGGGBM"
+    ]
+  },
+  "Q04": {
+    "query": {
+      "category": "headphones",
+      "scenario": "working out",
+      "budget_usd": 80,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": [
+        "secure fit"
+      ]
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": [
+      "B0017NVNP0",
+      "B009G44PBQ",
+      "B00JYFT4PO",
+      "B00N315ZLM",
+      "B01K1W9S90",
+      "B073M5JCQ2",
+      "B07W85V728",
+      "B07WF9SLQP",
+      "B082T33642",
+      "B08GFPM4ZL",
+      "B08VNLSM15",
+      "B09339W2T2",
+      "B09414PJ6Q",
+      "B094NGNFN6",
+      "B094ZNRZMD",
+      "B0982SDRCF",
+      "B099WJ982B",
+      "B09GV2PSSP",
+      "B09WTY86N6",
+      "B0B6SQMZ4P",
+      "B0B8CY1MJ4",
+      "B0BB5B1H73",
+      "B0BF8JD579",
+      "B0BKSML7WW",
+      "B0BL78QGLK",
+      "B0BRMV85ZK",
+      "B0BRNCNSRT",
+      "B0BVLGGGBM"
+    ]
+  },
+  "Q05": {
+    "query": {
+      "category": "headphones",
+      "scenario": "sleeping on my side",
+      "budget_usd": 60,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": []
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": [
+      "B0017NVNP0",
+      "B009G44PBQ",
+      "B00JYFT4PO",
+      "B00M95KNJW",
+      "B00N315ZLM",
+      "B00R4ZVETA",
+      "B00SLWZ2GG",
+      "B01K1W9S90",
+      "B073M5JCQ2",
+      "B07DD79G31",
+      "B07WF9SLQP",
+      "B07XFDNQ98",
+      "B082T33642",
+      "B08VNLSM15",
+      "B09339W2T2",
+      "B09414PJ6Q",
+      "B094ZNRZMD",
+      "B0982SDRCF",
+      "B099WJ982B",
+      "B09H41CDM8",
+      "B09HSL3QRG",
+      "B09WTY86N6",
+      "B0B6SQMZ4P",
+      "B0BB5B1H73",
+      "B0BBZ2JGW4",
+      "B0BF8JD579",
+      "B0BKSML7WW",
+      "B0BL78QGLK",
+      "B0BRMV85ZK",
+      "B0BRNCNSRT"
+    ]
+  },
+  "Q06": {
+    "query": {
+      "category": "earbuds",
+      "scenario": "commuting",
+      "budget_usd": 60,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": [
+        "battery life"
+      ]
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": [
+      "B00DIOALWC",
+      "B06X3ZKHWY",
+      "B079ZNCN64",
+      "B07QKX28XR",
+      "B07S764D9V",
+      "B07TZX9X3K",
+      "B07W6J62C1",
+      "B08Y5LDGQB",
+      "B091Q39GV6",
+      "B093X84ZB8",
+      "B0987BZ4B2",
+      "B09DB8XK9Y",
+      "B09PN6YZVP",
+      "B09YDFRZ74",
+      "B09YRGYD9J",
+      "B0B37WTM91",
+      "B0B3MKYSFC",
+      "B0B5Y4FVYY",
+      "B0B6FQGNYR",
+      "B0BC82D47P",
+      "B0BFR3QPWR",
+      "B0BJVD8QH5",
+      "B0BKGXHMRW",
+      "B0BLCGPBDM",
+      "B0BQTKVGS8",
+      "B0BR3NC79H",
+      "B0BR5D1PY5",
+      "B0BZ6XH3LC",
+      "B0C1KX2J75",
+      "B0C5B85PDX"
+    ]
+  },
+  "Q07": {
+    "query": {
+      "category": "earbuds",
+      "scenario": "running at the gym",
+      "budget_usd": 60,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": [
+        "secure fit"
+      ]
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": [
+      "B00DIOALWC",
+      "B06X3ZKHWY",
+      "B079ZNCN64",
+      "B07RBC3KNG",
+      "B07S764D9V",
+      "B07W6J62C1",
+      "B0845ML6WD",
+      "B08Y5LDGQB",
+      "B08YKHW429",
+      "B093X44MP1",
+      "B09DB8XK9Y",
+      "B09DHSQZLF",
+      "B09GRW9KJW",
+      "B09Q8XXXXJ",
+      "B09YDFRZ74",
+      "B0B37WTM91",
+      "B0B3MKYSFC",
+      "B0BF45JLWL",
+      "B0BFR3QPWR",
+      "B0BGKNRD5K",
+      "B0BKGXHMRW",
+      "B0BKKC4JNY",
+      "B0BQTKVGS8",
+      "B0BR3NC79H",
+      "B0BR5D1PY5",
+      "B0BRXDR9GF",
+      "B0BVRNXFG2",
+      "B0BWH9Y3JS",
+      "B0BZ6XH3LC",
+      "B0C1KX2J75",
+      "B0C48TKVX7",
+      "B0C4FBB8LN",
+      "B0C5B85PDX"
+    ]
+  },
+  "Q08": {
+    "query": {
+      "category": "earbuds",
+      "scenario": "work phone calls",
+      "budget_usd": 80,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": [
+        "microphone"
+      ]
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": [
+      "B00DIOALWC",
+      "B0166R6H7A",
+      "B06X3ZKHWY",
+      "B079ZNCN64",
+      "B07S764D9V",
+      "B07YWWJ96X",
+      "B08Y5LDGQB",
+      "B091Q39GV6",
+      "B093X84ZB8",
+      "B09C8CMGFL",
+      "B09DB8XK9Y",
+      "B09GRW9KJW",
+      "B09MV384FL",
+      "B09ZDK214X",
+      "B0B37WTM91",
+      "B0B3MKYSFC",
+      "B0B5FYNZSJ",
+      "B0BKGXHMRW",
+      "B0BKKC4JNY",
+      "B0BL2875X8",
+      "B0BL7JMJ4M",
+      "B0BLCGPBDM",
+      "B0BQTKVGS8",
+      "B0BR3NC79H",
+      "B0BR5D1PY5",
+      "B0BVYFCKWW",
+      "B0BWH9Y3JS",
+      "B0BWSGJX4Q",
+      "B0BZ6XH3LC",
+      "B0C1KX2J75",
+      "B0C48TKVX7",
+      "B0C54QS7CM",
+      "B0C5B85PDX",
+      "B0C65FBHHL",
+      "B0C66M4DYY",
+      "B0C6F9TTDR"
+    ]
+  },
+  "Q09": {
+    "query": {
+      "category": "keyboard",
+      "scenario": "shared office",
+      "budget_usd": 60,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": [
+        "quiet"
+      ]
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": [
+      "B003EGY6Y8",
+      "B00O90HGKY",
+      "B00SK0FOHG",
+      "B01GZHU1EG",
+      "B075M92NQV",
+      "B077QGS9C6",
+      "B07BRX2XMV",
+      "B07XD8LRNN",
+      "B082R6MYX7",
+      "B08HJ6D2Y3",
+      "B095C8FYJ8",
+      "B09R6V6KLL",
+      "B09WHLTT9V",
+      "B09X983942",
+      "B0B12G5Z92",
+      "B0B12QGJ74",
+      "B0B7BFJ6NW",
+      "B0B7ZQKWVN",
+      "B0B913XQX7",
+      "B0BBDQRTWY",
+      "B0BF98QY7S",
+      "B0BFPNB37W",
+      "B0BJ2VD62T",
+      "B0BK7WCRHN",
+      "B0BKFX6FWW",
+      "B0BQYPFMBN",
+      "B0BR9N1PV4",
+      "B0BRQRS9BM",
+      "B0BVC2KQJC",
+      "B0BWYJJLSF",
+      "B0C3HCYF6Z"
+    ]
+  },
+  "Q10": {
+    "query": {
+      "category": "keyboard",
+      "scenario": "coding at a desk",
+      "budget_usd": 100,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": [
+        "comfortable typing"
+      ]
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": [
+      "B003EGY6Y8",
+      "B00O90HGKY",
+      "B00SK0FOHG",
+      "B01J686A2S",
+      "B075M92NQV",
+      "B077QGS9C6",
+      "B07BRX2XMV",
+      "B07Q9KFBP2",
+      "B07VRBB2XD",
+      "B07XD8LRNN",
+      "B082R6MYX7",
+      "B08HJ6D2Y3",
+      "B08YJWHM76",
+      "B095C8FYJ8",
+      "B09KXMCQJW",
+      "B09R6V6KLL",
+      "B09X983942",
+      "B0B12G5Z92",
+      "B0B7BFJ6NW",
+      "B0B913XQX7",
+      "B0BBDQRTWY",
+      "B0BF98QY7S",
+      "B0BFPNB37W",
+      "B0BJ2VD62T",
+      "B0BK7WCRHN",
+      "B0BKFX6FWW",
+      "B0BQYPFMBN",
+      "B0BR9N1PV4",
+      "B0BRQRS9BM",
+      "B0BVC2KQJC",
+      "B0BWYJJLSF",
+      "B0C3HCYF6Z"
+    ]
+  },
+  "Q11": {
+    "query": {
+      "category": "keyboard",
+      "scenario": "travel with a laptop",
+      "budget_usd": 50,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": [
+        "portable"
+      ]
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": [
+      "B00O90HGKY",
+      "B00SK0FOHG",
+      "B013VORRFC",
+      "B075M92NQV",
+      "B077QGS9C6",
+      "B07BRX2XMV",
+      "B07PNSGSGK",
+      "B07Q9KFBP2",
+      "B07XD8LRNN",
+      "B084WNB179",
+      "B088TG3TKZ",
+      "B08HJ6D2Y3",
+      "B08YRKL1FF",
+      "B095C8FYJ8",
+      "B09KXMCQJW",
+      "B09R6V6KLL",
+      "B09X983942",
+      "B0B12G5Z92",
+      "B0B12QGJ74",
+      "B0B3197C4B",
+      "B0B7BFJ6NW",
+      "B0B913XQX7",
+      "B0BBDQRTWY",
+      "B0BCFSRJ1T",
+      "B0BJ2VD62T",
+      "B0BK7WCRHN",
+      "B0BKFX6FWW",
+      "B0BQYPFMBN",
+      "B0BRQRS9BM",
+      "B0BVC2KQJC",
+      "B0BWYJJLSF",
+      "B0C3HCYF6Z"
+    ]
+  },
+  "Q12": {
+    "query": {
+      "category": "monitors",
+      "scenario": "office spreadsheets",
+      "budget_usd": 200,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": [
+        "large display"
+      ]
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": [
+      "B0036QJT2U",
+      "B006PWULWY",
+      "B00BH88LVE",
+      "B00MJA4UB4",
+      "B00W0CLQZO",
+      "B014VUIBGY",
+      "B07H8P9QX2",
+      "B07V9WW96D",
+      "B08CND38PN",
+      "B08FNQCS9Z",
+      "B08KSBCDK5",
+      "B09BJXGHRM",
+      "B09BKK2FXR",
+      "B09SJ9192T",
+      "B09STFMHTP",
+      "B09WV3G1D7",
+      "B0B2D6Z7P9",
+      "B0B97BKQJV",
+      "B0BGHZ4B2D",
+      "B0BRQDRVHB",
+      "B0BXTHNR2K",
+      "B0BYRMDDCP"
+    ]
+  },
+  "Q13": {
+    "query": {
+      "category": "monitors",
+      "scenario": "gaming",
+      "budget_usd": 250,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": [
+        "smooth motion"
+      ]
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": [
+      "B0036QJT2U",
+      "B006PWULWY",
+      "B00BH88LVE",
+      "B00INCA1JC",
+      "B00MJA4UB4",
+      "B00W0CLQZO",
+      "B014VUIBGY",
+      "B07H8P9QX2",
+      "B08CND38PN",
+      "B08FNQCS9Z",
+      "B08KSBCDK5",
+      "B09BJXGHRM",
+      "B09BKK2FXR",
+      "B09SJ9192T",
+      "B09STFMHTP",
+      "B09VRX8WL9",
+      "B09WV3G1D7",
+      "B0B2D6Z7P9",
+      "B0B97BKQJV",
+      "B0BGHZ4B2D",
+      "B0BRQDRVHB",
+      "B0BXTHNR2K",
+      "B0BYRMDDCP"
+    ]
+  },
+  "Q14": {
+    "query": {
+      "category": "speakers",
+      "scenario": "desk in a small room",
+      "budget_usd": 80,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": [
+        "clear sound"
+      ]
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": [
+      "B008QQ9SB2",
+      "B00XJB88OW",
+      "B07GCK66HL",
+      "B07RCCCK5G",
+      "B07THRBHPG",
+      "B07TJLM1YM",
+      "B07W5ZDHDH",
+      "B087Q8ZJGD",
+      "B08MQ8KLMF",
+      "B093D875M2",
+      "B0967MXGRH",
+      "B098TVM598",
+      "B09JK542L2",
+      "B09YJYTWHJ",
+      "B0B2CX6JQJ",
+      "B0B5XKDZTB",
+      "B0B786PFYJ",
+      "B0B7KX5NZ8",
+      "B0B96VV6BJ",
+      "B0BFYKNH6S",
+      "B0BHX66DJM",
+      "B0BJVP2YDL",
+      "B0BLBJFTVR",
+      "B0BNY1L4JP",
+      "B0BNYV9SPD",
+      "B0BR5KBYQH",
+      "B0C3GVT7KY",
+      "B0C4P42WZ1",
+      "B0C61S63G4"
+    ]
+  },
+  "Q15": {
+    "query": {
+      "category": "speakers",
+      "scenario": "outdoor picnic",
+      "budget_usd": 80,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": [
+        "portable"
+      ]
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": [
+      "B008QQ9SB2",
+      "B00XJB88OW",
+      "B013QFKUSM",
+      "B01J4HCBZG",
+      "B078W4XPJT",
+      "B07GCK66HL",
+      "B07RCCCK5G",
+      "B07T9GCD14",
+      "B07THRBHPG",
+      "B07TJLM1YM",
+      "B07W5ZDHDH",
+      "B0845R258C",
+      "B087Q8ZJGD",
+      "B08MQ8KLMF",
+      "B093D875M2",
+      "B0967MXGRH",
+      "B098TVM598",
+      "B09JK542L2",
+      "B09YJYTWHJ",
+      "B0B1TP23DX",
+      "B0B2CX6JQJ",
+      "B0B786PFYJ",
+      "B0B96VV6BJ",
+      "B0BDQK1TN3",
+      "B0BHX66DJM",
+      "B0BJVP2YDL",
+      "B0BLBJFTVR",
+      "B0BNY1L4JP",
+      "B0BNYV9SPD",
+      "B0BQDCPLJC",
+      "B0BR5KBYQH",
+      "B0C1QWKBT5",
+      "B0C22RVP35"
+    ]
+  },
+  "Q16": {
+    "query": {
+      "category": "networking",
+      "scenario": "WiFi in an apartment",
+      "budget_usd": 100,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": [
+        "reliable connection"
+      ]
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": [
+      "B00006HXM0",
+      "B00008SCFL",
+      "B00008Y1BX",
+      "B000YA1XU2",
+      "B00634PLTW",
+      "B00A8GVNNY",
+      "B00LP3E05C",
+      "B00MI7JU72",
+      "B00TLEXZ8K",
+      "B01JOFIBV6",
+      "B01M15OXEW",
+      "B07PKRTZLR",
+      "B07QM33Y51",
+      "B07VRMWST8",
+      "B084BT8WP1",
+      "B08LL6W1M8",
+      "B092TPJG7S",
+      "B09BKX5YTW",
+      "B09P4NGVWB",
+      "B09TKRPQ1J",
+      "B09V6VVZ4N",
+      "B0B216XWMZ",
+      "B0B3F8CHYV",
+      "B0BMZQVNLV",
+      "B0BP2P85WF",
+      "B0BTVS8SNS",
+      "B0BWY5MNCR",
+      "B0BX977PC7",
+      "B0BZLMCK51",
+      "B0C4J61JNK"
+    ]
+  },
+  "Q17": {
+    "query": {
+      "category": "storage",
+      "scenario": "backing up family photos",
+      "budget_usd": 100,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": [
+        "portable"
+      ]
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": [
+      "B00H97YVBG",
+      "B00HF9GZWG",
+      "B00VBTJCJE",
+      "B0198QE5MA",
+      "B01CGXL2UK",
+      "B078TJ17QF",
+      "B07CNFQ612",
+      "B07H7BN13K",
+      "B07NVJ7J7T",
+      "B07PGLCMPG",
+      "B07SZVD36K",
+      "B07Y6K1PRB",
+      "B083JB84Y7",
+      "B08N6WN124",
+      "B08VN653C5",
+      "B08YRKRXVY",
+      "B097XYJYTD",
+      "B098D94F83",
+      "B098QNN7N2",
+      "B0998X1F7G",
+      "B09DXXSS9Z",
+      "B09GY8H92J",
+      "B09JMD668H",
+      "B09LCD71L6",
+      "B09P9SNNX5",
+      "B09QSQHN3R",
+      "B09T9M52L2",
+      "B09WGRN4FV",
+      "B0B97Q3ZGH",
+      "B0BB8JB7MC",
+      "B0BQVS2LNT",
+      "B0BTM5XKGC",
+      "B0BWJ4MWZY",
+      "B0C23SCK58",
+      "B0C3YTPTH8",
+      "B0C6FDCK21"
+    ]
+  },
+  "Q18": {
+    "query": {
+      "category": "storage",
+      "scenario": "speed up an old laptop",
+      "budget_usd": 100,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": [
+        "fast"
+      ]
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": [
+      "B01CGXL2UK",
+      "B01CHT70KE",
+      "B072V1RP5L",
+      "B078TJ17QF",
+      "B07H7BN13K",
+      "B07PGLCMPG",
+      "B07SZVD36K",
+      "B083JB84Y7",
+      "B08B1WQY3D",
+      "B08N6WN124",
+      "B08QJSYKH7",
+      "B08VN653C5",
+      "B08YRKRXVY",
+      "B092TJJ5QB",
+      "B097XYJYTD",
+      "B098D94F83",
+      "B098QNN7N2",
+      "B098R451N7",
+      "B0998X1F7G",
+      "B09DXXSS9Z",
+      "B09FJMGHCW",
+      "B09GY8H92J",
+      "B09P9SNNX5",
+      "B09QSQHN3R",
+      "B09T9M52L2",
+      "B09WGRN4FV",
+      "B0B541WZC2",
+      "B0B97Q3ZGH",
+      "B0BB8JB7MC",
+      "B0BMKDVTZG",
+      "B0BQVS2LNT",
+      "B0BSMH71XL",
+      "B0C2H3ZP4V",
+      "B0C3YTPTH8",
+      "B0C6FDCK21"
+    ]
+  },
+  "Q19": {
+    "query": {
+      "category": "cameras",
+      "scenario": "video meetings",
+      "budget_usd": 100,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": [
+        "clear picture"
+      ]
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": [
+      "B00004UDQ3",
+      "B000VN30GW",
+      "B0021XW3YU",
+      "B002IVVD8C",
+      "B004ABQAFO",
+      "B00V3D68CM",
+      "B072QW2X9P",
+      "B07HGGHZ46",
+      "B07P7Q4N6Q",
+      "B0829KDY9X",
+      "B0875QD8F8",
+      "B0886GP91K",
+      "B08CHFF763",
+      "B08F9VKP1X",
+      "B08G1B72TF",
+      "B08JWXCKS2",
+      "B091GG2T37",
+      "B09GLHW26D",
+      "B09KN73TXM",
+      "B09QX5TJPZ",
+      "B09SH1CRD5",
+      "B09V28P31X",
+      "B09YNCMX7X",
+      "B0B97CMMRT",
+      "B0BCWBK73G",
+      "B0BF59V2F7",
+      "B0BFF7418N",
+      "B0BKZLG5NM",
+      "B0BKZYDR3L",
+      "B0BLVS2ZBS",
+      "B0BPB3J1TS",
+      "B0BRB63HHY",
+      "B0BT4QXVZ5",
+      "B0C628GYKP",
+      "B0C646DKWC"
+    ]
+  },
+  "Q20": {
+    "query": {
+      "category": "wearables",
+      "scenario": "tracking exercise",
+      "budget_usd": 100,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": [
+        "battery"
+      ]
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": [
+      "B08DK421GN",
+      "B08FMDCY4B",
+      "B08M5M3XKP",
+      "B08MVYQTRR",
+      "B0923617TC",
+      "B09JFKH33C",
+      "B09JSDGVKD",
+      "B09LD325T8",
+      "B09MJRJQBJ",
+      "B09MSKVQWW",
+      "B09QVJ927C",
+      "B09WN1R8Y7",
+      "B09YNNQZD5",
+      "B0B57LHLCP",
+      "B0B61FP3H9",
+      "B0B6HWVH4D",
+      "B0B9XSP8V6",
+      "B0BHHXCCCM",
+      "B0BHNTQ752",
+      "B0BHQV88HC",
+      "B0BJQ759G9",
+      "B0BJTBFY5B",
+      "B0BM9MTSH2",
+      "B0BN2T97YR",
+      "B0BPLK6LXW",
+      "B0BT9SRHFD",
+      "B0BVTGVS3M",
+      "B0BWRPM57L",
+      "B0BX4HM3Z6",
+      "B0C3WF3W29",
+      "B0C6F9KM7R"
+    ]
+  },
+  "Q21": {
+    "query": {
+      "category": "computers",
+      "scenario": "studying and writing essays",
+      "budget_usd": 400,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": []
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": [
+      "B003VN2Q5A",
+      "B00HARCHZ2",
+      "B00K6ZIGG4",
+      "B0174X43LM",
+      "B01MF6AA6D",
+      "B075J5ZLPY",
+      "B076DH2CHK",
+      "B07LHD8WN4",
+      "B07XLTLV5M",
+      "B081VN7GQN",
+      "B082VZP76P",
+      "B08M2BTHQ7",
+      "B08Q3KQ3KM",
+      "B08TWJZ5HC",
+      "B094YNM4J1",
+      "B09CLTRWJM",
+      "B09JRV9PP4",
+      "B09TSQXTYZ",
+      "B09V49FS42",
+      "B09WYFWH2Y",
+      "B09YRY6QCX",
+      "B0B3QGL9C9",
+      "B0B4MYL957",
+      "B0B8VH5WBR",
+      "B0B8VH98G3",
+      "B0BCF5DLWV",
+      "B0BG8HCS3Y",
+      "B0BN84C552",
+      "B0BS6TW18N",
+      "B0BYMW3PHT",
+      "B0BZ49N95W",
+      "B0C1N9TKHL",
+      "B0C33LYJ78",
+      "B0C4P4KYML",
+      "B0C54Y4XG7",
+      "B0C697WS8L"
+    ]
+  },
+  "Q22": {
+    "query": {
+      "category": "ebook_readers",
+      "scenario": "reading books while traveling",
+      "budget_usd": 150,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": []
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": [
+      "1450559883",
+      "B09V8F3P91"
+    ]
+  },
+  "Q23": {
+    "query": {
+      "category": "computer_peripherals",
+      "scenario": "comfortable desk work",
+      "budget_usd": 60,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": [
+        "ergonomic mouse"
+      ]
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": [
+      "B00113ZBYA",
+      "B01M5I6GYA",
+      "B01N5E8E4U",
+      "B07DD8JCQY",
+      "B07KXNYX1L",
+      "B07QDG9QB1",
+      "B07R32PZZ6",
+      "B07XYSR58C",
+      "B081DJHGX2",
+      "B083DTJ8NR",
+      "B087D46188",
+      "B08GQ1DG75",
+      "B08P664SGP",
+      "B08RB1DBQY",
+      "B094N7SBDG",
+      "B094QW333V",
+      "B0995Y6G6H",
+      "B09BNZ6D8N",
+      "B09CWQ3NHD",
+      "B09MDZKG46",
+      "B09NNFJMKC",
+      "B09SBMZMFQ",
+      "B09W4DTMQX",
+      "B09ZTC6LGP",
+      "B09ZV82ZY4",
+      "B0B3TRT8WM",
+      "B0BG5F61X6",
+      "B0BJPYL2NX",
+      "B0BLTJP1C1",
+      "B0BN3CCZB2",
+      "B0BSVDD3RR",
+      "B0BY6CLBWM",
+      "B0C2VJTSDG",
+      "B0C53FSP9J"
+    ]
+  },
+  "Q24": {
+    "query": {
+      "category": "audio",
+      "scenario": "listening to music at home",
+      "budget_usd": 100,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": []
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": [
+      "B004E2P8HA",
+      "B00BSYCZZ0",
+      "B00BX8UK30",
+      "B00MHKW4K0",
+      "B00R12IGDS",
+      "B00S92C4YG",
+      "B00U5ZT1UA",
+      "B018ILAA2K",
+      "B01ARN28SQ",
+      "B074P4MG1Q",
+      "B07DQCDY9M",
+      "B07W4PJ469",
+      "B07XNTHHBP",
+      "B081RBXJ11",
+      "B086DHMCSY",
+      "B096KNPTPM",
+      "B096MMN1XK",
+      "B09BDX2C9X",
+      "B09FQMRHKT",
+      "B09K3G1S37",
+      "B09V9MMPQ4",
+      "B0B6RKJ4VV",
+      "B0BF9BNWKC",
+      "B0BGLF3HMJ",
+      "B0BHT1MV95",
+      "B0BK3HL3G3",
+      "B0BN9YWGM9",
+      "B0BQJ4PTH3",
+      "B0BSF3CYHH",
+      "B0BT6XSLHS",
+      "B0BZHYH5TM",
+      "B0C36GZY8R",
+      "B0C4FF1967",
+      "B0C5D7Y5DS",
+      "B0C6D2TBZ7"
+    ]
+  },
+  "E01": {
+    "query": {
+      "category": "headphones",
+      "budget_usd": 0,
+      "budget_op": "lt",
+      "scenario": "commuting",
+      "must": [],
+      "preferences": []
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": []
+  },
+  "E02": {
+    "query": {
+      "category": "gps",
+      "scenario": "",
+      "must": [],
+      "preferences": []
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": []
+  },
+  "E03": {
+    "query": {
+      "category": "not_a_category",
+      "scenario": "",
+      "must": [],
+      "preferences": []
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": []
+  },
+  "E04": {
+    "query": {
+      "category": "keyboard",
+      "budget_usd": 60,
+      "budget_op": "lt",
+      "scenario": "shared office",
+      "must": [
+        {
+          "field": "number_pad",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "preferences": [
+        "quiet"
+      ]
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": [
+      "B075M92NQV",
+      "B09KXMCQJW",
+      "B09X983942",
+      "B0B12QGJ74",
+      "B0B913XQX7",
+      "B0BBDQRTWY",
+      "B0BG66M7B5",
+      "B0BJ2VD62T",
+      "B0C3HCYF6Z"
+    ]
+  },
+  "E05": {
+    "query": {
+      "category": "headphones",
+      "scenario": "commuting",
+      "must": [
+        {
+          "field": "unverified_waterproof",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "preferences": []
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": []
+  },
+  "E06": {
+    "query": {
+      "category": "headphones",
+      "budget_usd": 80,
+      "budget_op": "lt",
+      "scenario": "commuting",
+      "must": [
+        {
+          "field": "wireless",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "preferences": []
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": [
+      "B00M95KNJW",
+      "B073M5JCQ2",
+      "B07RYZ6SX4",
+      "B07WF9SLQP",
+      "B07XFDNQ98",
+      "B08DCF2CS5",
+      "B08LYK6TV6",
+      "B08VNLSM15",
+      "B09339W2T2",
+      "B09414PJ6Q",
+      "B094ZNRZMD",
+      "B099WJ982B",
+      "B09DYWVSK9",
+      "B09GV2PSSP",
+      "B09HSL3QRG",
+      "B0B8CY1MJ4",
+      "B0BBZ2JGW4",
+      "B0BKSML7WW",
+      "B0BL78QGLK",
+      "B0BRMV85ZK",
+      "B0BVLGGGBM",
+      "B0C23TJ1Z9"
+    ]
+  },
+  "E07": {
+    "query": {
+      "category": "headphones",
+      "budget_usd": 80,
+      "budget_op": "lte",
+      "scenario": "commuting",
+      "must": [],
+      "preferences": []
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": [
+      "B0017NVNP0",
+      "B009G44PBQ",
+      "B00JYFT4PO",
+      "B00M95KNJW",
+      "B00N315ZLM",
+      "B00SLWZ2GG",
+      "B01AHYVJTO",
+      "B01K1W9S90",
+      "B07DD79G31",
+      "B07W85V728",
+      "B07WF9SLQP",
+      "B081RBT9HM",
+      "B082T33642",
+      "B08GFPM4ZL",
+      "B08VNLSM15",
+      "B09339W2T2",
+      "B09414PJ6Q",
+      "B094NGNFN6",
+      "B094ZNRZMD",
+      "B099WJ982B",
+      "B09GV2PSSP",
+      "B09HSL3QRG",
+      "B09WTY86N6",
+      "B0B6SQMZ4P",
+      "B0B8CY1MJ4",
+      "B0BB5B1H73",
+      "B0BF8JD579",
+      "B0BKSML7WW",
+      "B0BL78QGLK",
+      "B0BRMV85ZK",
+      "B0BRNCNSRT"
+    ]
+  },
+  "E08": {
+    "query": {
+      "category": "keyboard",
+      "min_price_usd": 20,
+      "min_price_op": "gt",
+      "budget_usd": 60,
+      "budget_op": "lte",
+      "scenario": "office",
+      "must": [],
+      "preferences": []
+    },
+    "profile": {
+      "kind": "anonymous"
+    },
+    "item_ids": [
+      "B001QT6V7A",
+      "B003EGY6Y8",
+      "B00O90HGKY",
+      "B00SK0FOHG",
+      "B075M92NQV",
+      "B077QGS9C6",
+      "B07BRX2XMV",
+      "B07XD8LRNN",
+      "B085V73XNB",
+      "B08HJ6D2Y3",
+      "B08MC3HBWR",
+      "B08YJWHM76",
+      "B09H2JQD48",
+      "B09R6V6KLL",
+      "B09WHLTT9V",
+      "B0B12G5Z92",
+      "B0B12QGJ74",
+      "B0B3197C4B",
+      "B0B7ZQKWVN",
+      "B0BFPNB37W",
+      "B0BJ2VD62T",
+      "B0BK7WCRHN",
+      "B0BQYPFMBN",
+      "B0BR9N1PV4",
+      "B0BRQRS9BM",
+      "B0BWYJJLSF",
+      "B0C3HCYF6Z"
+    ]
+  },
+  "Q01_demo_15": {
+    "query": {
+      "category": "headphones",
+      "scenario": "commuting",
+      "budget_usd": 80,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": []
+    },
+    "profile": {
+      "kind": "demo",
+      "profile_id": "demo_15"
+    },
+    "item_ids": [
+      "B0017NVNP0",
+      "B009G44PBQ",
+      "B00JYFT4PO",
+      "B00M95KNJW",
+      "B00N315ZLM",
+      "B00SLWZ2GG",
+      "B01AHYVJTO",
+      "B01K1W9S90",
+      "B07DD79G31",
+      "B07W85V728",
+      "B07WF9SLQP",
+      "B081RBT9HM",
+      "B082T33642",
+      "B08GFPM4ZL",
+      "B08VNLSM15",
+      "B09339W2T2",
+      "B09414PJ6Q",
+      "B094NGNFN6",
+      "B094ZNRZMD",
+      "B099WJ982B",
+      "B09GV2PSSP",
+      "B09HSL3QRG",
+      "B09WTY86N6",
+      "B0B6SQMZ4P",
+      "B0B8CY1MJ4",
+      "B0BB5B1H73",
+      "B0BF8JD579",
+      "B0BKSML7WW",
+      "B0BL78QGLK",
+      "B0BRMV85ZK",
+      "B0BRNCNSRT"
+    ]
+  },
+  "Q01_demo_04": {
+    "query": {
+      "category": "headphones",
+      "scenario": "commuting",
+      "budget_usd": 80,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": []
+    },
+    "profile": {
+      "kind": "demo",
+      "profile_id": "demo_04"
+    },
+    "item_ids": [
+      "B0017NVNP0",
+      "B009G44PBQ",
+      "B00JYFT4PO",
+      "B00M95KNJW",
+      "B00N315ZLM",
+      "B00SLWZ2GG",
+      "B01AHYVJTO",
+      "B01K1W9S90",
+      "B07DD79G31",
+      "B07W85V728",
+      "B07WF9SLQP",
+      "B081RBT9HM",
+      "B082T33642",
+      "B08GFPM4ZL",
+      "B08VNLSM15",
+      "B09339W2T2",
+      "B09414PJ6Q",
+      "B094NGNFN6",
+      "B094ZNRZMD",
+      "B099WJ982B",
+      "B09GV2PSSP",
+      "B09HSL3QRG",
+      "B09WTY86N6",
+      "B0B6SQMZ4P",
+      "B0B8CY1MJ4",
+      "B0BB5B1H73",
+      "B0BF8JD579",
+      "B0BKSML7WW",
+      "B0BL78QGLK",
+      "B0BRMV85ZK",
+      "B0BRNCNSRT"
+    ]
+  },
+  "Q01_demo_01": {
+    "query": {
+      "category": "headphones",
+      "scenario": "commuting",
+      "budget_usd": 80,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": []
+    },
+    "profile": {
+      "kind": "demo",
+      "profile_id": "demo_01"
+    },
+    "item_ids": [
+      "B0017NVNP0",
+      "B009G44PBQ",
+      "B00M95KNJW",
+      "B00N315ZLM",
+      "B00SLWZ2GG",
+      "B01AHYVJTO",
+      "B01K1W9S90",
+      "B07DD79G31",
+      "B07W85V728",
+      "B07WF9SLQP",
+      "B081RBT9HM",
+      "B082T33642",
+      "B08GFPM4ZL",
+      "B08VNLSM15",
+      "B09339W2T2",
+      "B09414PJ6Q",
+      "B094NGNFN6",
+      "B094ZNRZMD",
+      "B099WJ982B",
+      "B09GV2PSSP",
+      "B09HSL3QRG",
+      "B09WTY86N6",
+      "B0B6SQMZ4P",
+      "B0B8CY1MJ4",
+      "B0BB5B1H73",
+      "B0BBZ2JGW4",
+      "B0BF8JD579",
+      "B0BKSML7WW",
+      "B0BL78QGLK",
+      "B0BRMV85ZK",
+      "B0BRNCNSRT"
+    ]
+  },
+  "Q02_demo_15": {
+    "query": {
+      "category": "headphones",
+      "scenario": "daily train ride",
+      "budget_usd": 80,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": [
+        "noise cancellation"
+      ]
+    },
+    "profile": {
+      "kind": "demo",
+      "profile_id": "demo_15"
+    },
+    "item_ids": [
+      "B0017NVNP0",
+      "B009G44PBQ",
+      "B00JYFT4PO",
+      "B00M95KNJW",
+      "B00N315ZLM",
+      "B00VA0HBDI",
+      "B01K1W9S90",
+      "B07DD79G31",
+      "B07WF9SLQP",
+      "B07XFDNQ98",
+      "B082T33642",
+      "B08DCF2CS5",
+      "B08GFPM4ZL",
+      "B08LYK6TV6",
+      "B08VNLSM15",
+      "B09339W2T2",
+      "B09414PJ6Q",
+      "B094ZNRZMD",
+      "B099WJ982B",
+      "B09GV2PSSP",
+      "B09HSL3QRG",
+      "B09WTY86N6",
+      "B0B6SQMZ4P",
+      "B0B8CY1MJ4",
+      "B0BB5B1H73",
+      "B0BF8JD579",
+      "B0BKSML7WW",
+      "B0BL78QGLK",
+      "B0BRMV85ZK",
+      "B0BRNCNSRT",
+      "B0BVLGGGBM"
+    ]
+  },
+  "Q02_demo_04": {
+    "query": {
+      "category": "headphones",
+      "scenario": "daily train ride",
+      "budget_usd": 80,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": [
+        "noise cancellation"
+      ]
+    },
+    "profile": {
+      "kind": "demo",
+      "profile_id": "demo_04"
+    },
+    "item_ids": [
+      "B0017NVNP0",
+      "B009G44PBQ",
+      "B00JYFT4PO",
+      "B00M95KNJW",
+      "B00N315ZLM",
+      "B00VA0HBDI",
+      "B01K1W9S90",
+      "B07DD79G31",
+      "B07WF9SLQP",
+      "B07XFDNQ98",
+      "B082T33642",
+      "B08DCF2CS5",
+      "B08GFPM4ZL",
+      "B08LYK6TV6",
+      "B08VNLSM15",
+      "B09339W2T2",
+      "B09414PJ6Q",
+      "B094ZNRZMD",
+      "B099WJ982B",
+      "B09GV2PSSP",
+      "B09HSL3QRG",
+      "B09WTY86N6",
+      "B0B6SQMZ4P",
+      "B0B8CY1MJ4",
+      "B0BB5B1H73",
+      "B0BF8JD579",
+      "B0BKSML7WW",
+      "B0BL78QGLK",
+      "B0BRMV85ZK",
+      "B0BRNCNSRT",
+      "B0BVLGGGBM"
+    ]
+  },
+  "Q02_demo_01": {
+    "query": {
+      "category": "headphones",
+      "scenario": "daily train ride",
+      "budget_usd": 80,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": [
+        "noise cancellation"
+      ]
+    },
+    "profile": {
+      "kind": "demo",
+      "profile_id": "demo_01"
+    },
+    "item_ids": [
+      "B0017NVNP0",
+      "B009G44PBQ",
+      "B00M95KNJW",
+      "B00N315ZLM",
+      "B00VA0HBDI",
+      "B01K1W9S90",
+      "B07DD79G31",
+      "B07WF9SLQP",
+      "B07XFDNQ98",
+      "B082T33642",
+      "B08DCF2CS5",
+      "B08GFPM4ZL",
+      "B08LYK6TV6",
+      "B08VNLSM15",
+      "B09339W2T2",
+      "B09414PJ6Q",
+      "B094ZNRZMD",
+      "B099WJ982B",
+      "B09GV2PSSP",
+      "B09HSL3QRG",
+      "B09WTY86N6",
+      "B0B6SQMZ4P",
+      "B0B8CY1MJ4",
+      "B0BB5B1H73",
+      "B0BF8JD579",
+      "B0BKSML7WW",
+      "B0BL78QGLK",
+      "B0BRMV85ZK",
+      "B0BRNCNSRT",
+      "B0BVLGGGBM"
+    ]
+  },
+  "Q03_demo_15": {
+    "query": {
+      "category": "headphones",
+      "scenario": "conference calls",
+      "budget_usd": 100,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": [
+        "microphone"
+      ]
+    },
+    "profile": {
+      "kind": "demo",
+      "profile_id": "demo_15"
+    },
+    "item_ids": [
+      "B0017NVNP0",
+      "B009G44PBQ",
+      "B00JYFT4PO",
+      "B00M95KNJW",
+      "B00N315ZLM",
+      "B00R4ZVETA",
+      "B01K1W9S90",
+      "B01M31Q5XA",
+      "B07DD79G31",
+      "B07WF9SLQP",
+      "B07XFDNQ98",
+      "B082T33642",
+      "B08GFPM4ZL",
+      "B08LYK6TV6",
+      "B09339W2T2",
+      "B09414PJ6Q",
+      "B094NGNFN6",
+      "B094ZNRZMD",
+      "B099WJ982B",
+      "B09GV2PSSP",
+      "B09H41CDM8",
+      "B09HSL3QRG",
+      "B09WTY86N6",
+      "B09ZKKMMW8",
+      "B0B6SQMZ4P",
+      "B0BB5B1H73",
+      "B0BL78QGLK",
+      "B0BRMV85ZK",
+      "B0BRNCNSRT",
+      "B0BVLGGGBM"
+    ]
+  },
+  "Q03_demo_04": {
+    "query": {
+      "category": "headphones",
+      "scenario": "conference calls",
+      "budget_usd": 100,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": [
+        "microphone"
+      ]
+    },
+    "profile": {
+      "kind": "demo",
+      "profile_id": "demo_04"
+    },
+    "item_ids": [
+      "B0017NVNP0",
+      "B009G44PBQ",
+      "B00JYFT4PO",
+      "B00M95KNJW",
+      "B00N315ZLM",
+      "B00R4ZVETA",
+      "B01K1W9S90",
+      "B01M31Q5XA",
+      "B07DD79G31",
+      "B07WF9SLQP",
+      "B07XFDNQ98",
+      "B082T33642",
+      "B08GFPM4ZL",
+      "B08LYK6TV6",
+      "B09339W2T2",
+      "B09414PJ6Q",
+      "B094NGNFN6",
+      "B094ZNRZMD",
+      "B099WJ982B",
+      "B09GV2PSSP",
+      "B09H41CDM8",
+      "B09HSL3QRG",
+      "B09WTY86N6",
+      "B09ZKKMMW8",
+      "B0B6SQMZ4P",
+      "B0BB5B1H73",
+      "B0BL78QGLK",
+      "B0BRMV85ZK",
+      "B0BRNCNSRT",
+      "B0BVLGGGBM"
+    ]
+  },
+  "Q03_demo_01": {
+    "query": {
+      "category": "headphones",
+      "scenario": "conference calls",
+      "budget_usd": 100,
+      "budget_op": "lt",
+      "must": [],
+      "preferences": [
+        "microphone"
+      ]
+    },
+    "profile": {
+      "kind": "demo",
+      "profile_id": "demo_01"
+    },
+    "item_ids": [
+      "B0017NVNP0",
+      "B009G44PBQ",
+      "B00M95KNJW",
+      "B00N315ZLM",
+      "B00R4ZVETA",
+      "B01K1W9S90",
+      "B01M31Q5XA",
+      "B07DD79G31",
+      "B07WF9SLQP",
+      "B07XFDNQ98",
+      "B082T33642",
+      "B08GFPM4ZL",
+      "B08LYK6TV6",
+      "B08VNLSM15",
+      "B09339W2T2",
+      "B09414PJ6Q",
+      "B094NGNFN6",
+      "B094ZNRZMD",
+      "B099WJ982B",
+      "B09GV2PSSP",
+      "B09H41CDM8",
+      "B09HSL3QRG",
+      "B09WTY86N6",
+      "B09ZKKMMW8",
+      "B0B6SQMZ4P",
+      "B0BB5B1H73",
+      "B0BL78QGLK",
+      "B0BRMV85ZK",
+      "B0BRNCNSRT",
+      "B0BVLGGGBM"
+    ]
+  }
+}

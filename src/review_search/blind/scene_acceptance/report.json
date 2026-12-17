@@ -1,0 +1,172 @@
+{
+  "ranking_and_citation_status": "not_passed",
+  "stats": {
+    "lexical": {
+      "overall": {
+        "requests": 24,
+        "cards": 72,
+        "scenes_with_qualified_top3": 23,
+        "citation_slots": 72,
+        "supported_citations": 23,
+        "unsupported_citations": 33,
+        "uncertain_citations": 16,
+        "requests_with_citation": 24,
+        "requests_with_supported_citation": 19
+      },
+      "by_aspect": {
+        "quiet_typing": {
+          "requests": 12,
+          "cards": 36,
+          "scenes_with_qualified_top3": 12,
+          "citation_slots": 36,
+          "supported_citations": 13,
+          "unsupported_citations": 19,
+          "uncertain_citations": 4,
+          "requests_with_citation": 12,
+          "requests_with_supported_citation": 9
+        },
+        "call_microphone": {
+          "requests": 12,
+          "cards": 36,
+          "scenes_with_qualified_top3": 11,
+          "citation_slots": 36,
+          "supported_citations": 10,
+          "unsupported_citations": 14,
+          "uncertain_citations": 12,
+          "requests_with_citation": 12,
+          "requests_with_supported_citation": 10
+        }
+      },
+      "supported_citation_rate": 0.3194444444444444,
+      "request_supported_citation_coverage": 0.7916666666666666,
+      "request_qualified_top3_rate": 0.9583333333333334
+    },
+    "current_b3": {
+      "overall": {
+        "requests": 24,
+        "cards": 72,
+        "scenes_with_qualified_top3": 22,
+        "citation_slots": 72,
+        "supported_citations": 15,
+        "unsupported_citations": 51,
+        "uncertain_citations": 6,
+        "requests_with_citation": 24,
+        "requests_with_supported_citation": 13
+      },
+      "by_aspect": {
+        "quiet_typing": {
+          "requests": 12,
+          "cards": 36,
+          "scenes_with_qualified_top3": 12,
+          "citation_slots": 36,
+          "supported_citations": 11,
+          "unsupported_citations": 25,
+          "uncertain_citations": 0,
+          "requests_with_citation": 12,
+          "requests_with_supported_citation": 9
+        },
+        "call_microphone": {
+          "requests": 12,
+          "cards": 36,
+          "scenes_with_qualified_top3": 10,
+          "citation_slots": 36,
+          "supported_citations": 4,
+          "unsupported_citations": 26,
+          "uncertain_citations": 6,
+          "requests_with_citation": 12,
+          "requests_with_supported_citation": 4
+        }
+      },
+      "supported_citation_rate": 0.20833333333333334,
+      "request_supported_citation_coverage": 0.5416666666666666,
+      "request_qualified_top3_rate": 0.9166666666666666
+    },
+    "gated_b3": {
+      "overall": {
+        "requests": 24,
+        "cards": 72,
+        "scenes_with_qualified_top3": 22,
+        "citation_slots": 32,
+        "supported_citations": 26,
+        "unsupported_citations": 6,
+        "uncertain_citations": 0,
+        "requests_with_citation": 18,
+        "requests_with_supported_citation": 14
+      },
+      "by_aspect": {
+        "quiet_typing": {
+          "requests": 12,
+          "cards": 36,
+          "scenes_with_qualified_top3": 12,
+          "citation_slots": 26,
+          "supported_citations": 20,
+          "unsupported_citations": 6,
+          "uncertain_citations": 0,
+          "requests_with_citation": 12,
+          "requests_with_supported_citation": 8
+        },
+        "call_microphone": {
+          "requests": 12,
+          "cards": 36,
+          "scenes_with_qualified_top3": 10,
+          "citation_slots": 6,
+          "supported_citations": 6,
+          "unsupported_citations": 0,
+          "uncertain_citations": 0,
+          "requests_with_citation": 6,
+          "requests_with_supported_citation": 6
+        }
+      },
+      "supported_citation_rate": 0.8125,
+      "request_supported_citation_coverage": 0.5833333333333334,
+      "request_qualified_top3_rate": 0.9166666666666666
+    }
+  },
+  "gain_vs_current_b3": 0.0,
+  "paired_ci95": [
+    -0.16666666666666666,
+    0.16666666666666666
+  ],
+  "wins": 2,
+  "ties": 20,
+  "losses": 2,
+  "latency_ms": {
+    "lexical": {
+      "p50": 30.785849998210324,
+      "p95": 34.30584999950952,
+      "n": 24
+    },
+    "current_b3": {
+      "p50": 48.4814000010374,
+      "p95": 55.98649999956251,
+      "n": 24
+    },
+    "gated_b3": {
+      "p50": 76.76115000140271,
+      "p95": 87.31226000018069,
+      "n": 24
+    }
+  },
+  "frozen_regression": {
+    "lexical_cases": 48,
+    "lexical_cards": 90,
+    "current_b3_cases": 48,
+    "current_b3_cards": 90,
+    "gated_b3_cases": 48,
+    "gated_b3_cards": 90,
+    "lexical_clean_no_solution": 8,
+    "current_b3_clean_no_solution": 8,
+    "gated_b3_clean_no_solution": 8
+  },
+  "judger_inputs": {
+    "1": {
+      "packet": "b623544ee16579f3b68ba839b407c19e7a12c9d8ec469f4b9540fde20df893ca",
+      "labels": "a2f3ef1bd59e78a64c5d7338abc8280eaa94b4227ae39fb0cb2ae97a64bc60df"
+    },
+    "2": {
+      "packet": "0fab3bd49e555246c7a7937054b66e7cfac420e9d4a54ca3606841fff09436b4",
+      "labels": "76dd5c68cdbf89a825c22bb90c2e9619d63872851f7dab2dcb56fcd2800f5878"
+    }
+  },
+  "scope": "Top-three candidate pool with a common AI grade per product. Citation first review slot as seen in offline Demo, no live generated claims."
+}

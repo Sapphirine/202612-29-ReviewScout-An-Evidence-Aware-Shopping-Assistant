@@ -1,0 +1,125 @@
+{
+  "version": "electronics-v2",
+  "scope": "All categories in the Electronics source file, including accessories; bounded records, not full dataset",
+  "allowed_values": [
+    "earbuds",
+    "keyboard",
+    "headphones",
+    "speakers",
+    "computers",
+    "monitors",
+    "mobile_phones",
+    "cameras",
+    "networking",
+    "storage",
+    "accessories",
+    "computer_components",
+    "computer_peripherals",
+    "television_video",
+    "audio",
+    "wearables",
+    "camera_photo",
+    "gps",
+    "car_electronics",
+    "ebook_readers",
+    "other_electronics"
+  ],
+  "source_labels": {
+    "earbuds": [
+      "Earbud Headphones"
+    ],
+    "keyboard": [
+      "Keyboards",
+      "Computer Keyboards",
+      "Keyboard & Mouse Combos"
+    ],
+    "headphones": [
+      "Over-Ear Headphones",
+      "On-Ear Headphones",
+      "Open-Ear Headphones"
+    ],
+    "speakers": [
+      "Speakers",
+      "Portable Bluetooth Speakers",
+      "Computer Speakers",
+      "Sound Bars"
+    ],
+    "computers": [
+      "Computers & Tablets"
+    ],
+    "monitors": [
+      "Monitors"
+    ],
+    "mobile_phones": [
+      "Cell Phones",
+      "Smartphones"
+    ],
+    "cameras": [
+      "Digital Cameras",
+      "Video Cameras",
+      "Camcorders",
+      "Surveillance Cameras",
+      "Webcams"
+    ],
+    "networking": [
+      "Networking Products"
+    ],
+    "storage": [
+      "Data Storage"
+    ],
+    "accessories": [
+      "Accessories",
+      "Cases",
+      "Bags & Cases",
+      "Bags, Cases & Sleeves",
+      "Covers",
+      "Earpads",
+      "Adapters",
+      "Power Accessories",
+      "Laptop Accessories",
+      "Tablet Accessories",
+      "Headphone Accessories",
+      "Earbud Headphone Accessories",
+      "Arm & Wristband Accessories",
+      "Cables & Accessories",
+      "Keyboard & Mice Accessories",
+      "Camera & Photo Accessories",
+      "Home Audio Accessories",
+      "MP3 & MP4 Player Accessories",
+      "Clips, Arm & Wristbands"
+    ],
+    "computer_components": [
+      "Computer Components",
+      "Laptop Replacement Parts"
+    ],
+    "computer_peripherals": [
+      "Computer Accessories & Peripherals"
+    ],
+    "television_video": [
+      "Television & Video"
+    ],
+    "audio": [
+      "Home Audio",
+      "Portable Audio & Video"
+    ],
+    "wearables": [
+      "Wearable Technology"
+    ],
+    "camera_photo": [
+      "Camera & Photo"
+    ],
+    "gps": [
+      "GPS & Navigation"
+    ],
+    "car_electronics": [
+      "Car & Vehicle Electronics",
+      "Car Electronics"
+    ],
+    "ebook_readers": [
+      "eBook Readers"
+    ],
+    "other_electronics": []
+  },
+  "policy": "Deepest exact case-insensitive source category label wins; no title guesses; unmatched paths map to other_electronics",
+  "attributes_policy": "Existing boolean evidence-backed schema; empty means unknown, not false"
+}

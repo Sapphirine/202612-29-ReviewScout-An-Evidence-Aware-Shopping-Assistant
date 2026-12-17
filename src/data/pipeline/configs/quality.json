@@ -1,0 +1,14 @@
+{
+  "release_id": "a-data-20261208-v2",
+  "metadata": "../../local_work/a_raw_v2/metadata.jsonl",
+  "reviews": "../../local_work/a_raw_v2/reviews.jsonl",
+  "seed": 42,
+  "cold_fraction": 0.2,
+  "spark_master": "local[2]",
+  "evidence_max_chars": 600,
+  "verified_variants": {},
+  "quality_audit": "../../local_work/a_quality_v2/catalog_audit.json",
+  "model_resolution": "model_resolution.json",
+  "train_end_ms_exclusive": 1600042806133,
+  "valid_end_ms_exclusive": 1637537490252
+}

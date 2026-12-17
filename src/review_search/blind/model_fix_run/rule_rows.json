@@ -1,0 +1,3270 @@
+[
+  {
+    "case_id": "Q01",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B094ZNRZMD",
+      "B082T33642",
+      "B09WTY86N6"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 23 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q01",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B094ZNRZMD",
+        "B082T33642",
+        "B09WTY86N6"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 23 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q01",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B094ZNRZMD",
+      "B09WTY86N6",
+      "B082T33642"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 23 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q01",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B094ZNRZMD",
+        "B09WTY86N6",
+        "B082T33642"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 23 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q02",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B09GV2PSSP",
+      "B08VNLSM15",
+      "B094ZNRZMD"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 48 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q02",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B09GV2PSSP",
+        "B08VNLSM15",
+        "B094ZNRZMD"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 48 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q02",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B08VNLSM15",
+      "B094ZNRZMD",
+      "B09GV2PSSP"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 48 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q02",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B08VNLSM15",
+        "B094ZNRZMD",
+        "B09GV2PSSP"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 48 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q03",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B094ZNRZMD",
+      "B0017NVNP0",
+      "B00VA0HBDI"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 52 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q03",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B094ZNRZMD",
+        "B0017NVNP0",
+        "B00VA0HBDI"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 52 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q03",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0BL78QGLK",
+      "B094ZNRZMD",
+      "B00VA0HBDI"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 52 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q03",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B0BL78QGLK",
+        "B094ZNRZMD",
+        "B00VA0HBDI"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 52 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q04",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B00N315ZLM"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 1 products meeting the available filters. Showing 1. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q04",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": "JBL E30",
+      "model_mismatch": [
+        "B0BB5B1H73",
+        "B09WTY86N6"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B00N315ZLM"
+      ],
+      "no_solution": false,
+      "display": [
+        "B00N315ZLM",
+        "B0BB5B1H73",
+        "B09WTY86N6"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 30 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q04",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B00N315ZLM"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 1 products meeting the available filters. Showing 1. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q04",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": "JBL E30",
+      "model_mismatch": [
+        "B0BB5B1H73",
+        "B09WTY86N6"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B00N315ZLM"
+      ],
+      "no_solution": false,
+      "display": [
+        "B0BB5B1H73",
+        "B00N315ZLM",
+        "B09WTY86N6"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 30 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q05",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B07DD79G31"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 1 products meeting the available filters. Showing 1. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q05",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": "HASR185A",
+      "model_mismatch": [
+        "B0BL78QGLK",
+        "B082T33642"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B07DD79G31"
+      ],
+      "no_solution": false,
+      "display": [
+        "B07DD79G31",
+        "B0BL78QGLK",
+        "B082T33642"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 16 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q05",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B07DD79G31"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 1 products meeting the available filters. Showing 1. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q05",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": "HASR185A",
+      "model_mismatch": [
+        "B0BL78QGLK",
+        "B082T33642"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B07DD79G31"
+      ],
+      "no_solution": false,
+      "display": [
+        "B07DD79G31",
+        "B0BL78QGLK",
+        "B082T33642"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 16 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q06",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": true,
+    "after_items": [],
+    "after_status": "no_matches",
+    "after_text": "The exact model Xtrainerz is in this catalog, but none has a verified price within your budget. Would you like to change the budget or allow a different model?",
+    "backend_invoked": false,
+    "before": {
+      "case_id": "Q06",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": "Xtrainerz",
+      "model_mismatch": [
+        "B00JYFT4PO",
+        "B09WTY86N6",
+        "B071RBLY8S"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": true,
+      "display": [
+        "B00JYFT4PO",
+        "B09WTY86N6",
+        "B071RBLY8S"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 55 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q06",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": true,
+    "after_items": [],
+    "after_status": "no_matches",
+    "after_text": "The exact model Xtrainerz is in this catalog, but none has a verified price within your budget. Would you like to change the budget or allow a different model?",
+    "backend_invoked": false,
+    "before": {
+      "case_id": "Q06",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": "Xtrainerz",
+      "model_mismatch": [
+        "B00JYFT4PO",
+        "B09WTY86N6",
+        "B0BL78QGLK"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": true,
+      "display": [
+        "B00JYFT4PO",
+        "B09WTY86N6",
+        "B0BL78QGLK"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 55 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q07",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0BZ6XH3LC",
+      "B0C4FBB8LN",
+      "B0BWH9Y3JS"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 85 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q07",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B0BZ6XH3LC",
+        "B0C4FBB8LN",
+        "B0BWH9Y3JS"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 85 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q07",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0C4FBB8LN",
+      "B0BZ6XH3LC",
+      "B0BWH9Y3JS"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 85 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q07",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B0C4FBB8LN",
+        "B0BZ6XH3LC",
+        "B0BWH9Y3JS"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 85 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q08",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0C48TKVX7",
+      "B08Y5LDGQB",
+      "B0BZ6XH3LC"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 58 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q08",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B0C48TKVX7",
+        "B08Y5LDGQB",
+        "B0BZ6XH3LC"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 58 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q08",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0C48TKVX7",
+      "B08Y5LDGQB",
+      "B0BZ6XH3LC"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 58 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q08",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B0C48TKVX7",
+        "B08Y5LDGQB",
+        "B0BZ6XH3LC"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 58 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q09",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0BZ6XH3LC",
+      "B0B37WTM91",
+      "B0BLCGPBDM"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 86 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q09",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B0BZ6XH3LC",
+        "B0B37WTM91",
+        "B0BLCGPBDM"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 86 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q09",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0BZ6XH3LC",
+      "B0B37WTM91",
+      "B079ZNCN64"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 86 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q09",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B0BZ6XH3LC",
+        "B0B37WTM91",
+        "B079ZNCN64"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 86 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q10",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B07QKX28XR",
+      "B08S7D289N"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 2 products meeting the available filters. Showing 2. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q10",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": "KZ ZS10 Pro",
+      "model_mismatch": [
+        "B079ZNCN64"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B07QKX28XR",
+        "B08S7D289N"
+      ],
+      "no_solution": false,
+      "display": [
+        "B07QKX28XR",
+        "B079ZNCN64",
+        "B08S7D289N"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 95 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q10",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B08S7D289N",
+      "B07QKX28XR"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 2 products meeting the available filters. Showing 2. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q10",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": "KZ ZS10 Pro",
+      "model_mismatch": [
+        "B079ZNCN64",
+        "B0B76TJ8LS"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B07QKX28XR",
+        "B08S7D289N"
+      ],
+      "no_solution": false,
+      "display": [
+        "B07QKX28XR",
+        "B079ZNCN64",
+        "B0B76TJ8LS"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 95 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q11",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0913F9PD5",
+      "B092MP13M6"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 2 products meeting the available filters. Showing 2. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q11",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": "Galaxy Buds Pro",
+      "model_mismatch": [
+        "B0BZ6XH3LC",
+        "B09DB8XK9Y"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B0913F9PD5",
+        "B092MP13M6"
+      ],
+      "no_solution": false,
+      "display": [
+        "B0913F9PD5",
+        "B0BZ6XH3LC",
+        "B09DB8XK9Y"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 124 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q11",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0913F9PD5",
+      "B092MP13M6"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 2 products meeting the available filters. Showing 2. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q11",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": "Galaxy Buds Pro",
+      "model_mismatch": [
+        "B0BZ6XH3LC",
+        "B09DB8XK9Y",
+        "B079ZNCN64"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B0913F9PD5",
+        "B092MP13M6"
+      ],
+      "no_solution": false,
+      "display": [
+        "B0BZ6XH3LC",
+        "B09DB8XK9Y",
+        "B079ZNCN64"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 124 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q12",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": true,
+    "after_items": [],
+    "after_status": "no_matches",
+    "after_text": "The exact model W240TN is in this catalog, but none has a verified price within your budget. Would you like to change the budget or allow a different model?",
+    "backend_invoked": false,
+    "before": {
+      "case_id": "Q12",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": "W240TN",
+      "model_mismatch": [
+        "B09DB8XK9Y",
+        "B0BKGXHMRW",
+        "B0B3MKYSFC"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": true,
+      "display": [
+        "B09DB8XK9Y",
+        "B0BKGXHMRW",
+        "B0B3MKYSFC"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 101 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q12",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": true,
+    "after_items": [],
+    "after_status": "no_matches",
+    "after_text": "The exact model W240TN is in this catalog, but none has a verified price within your budget. Would you like to change the budget or allow a different model?",
+    "backend_invoked": false,
+    "before": {
+      "case_id": "Q12",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": "W240TN",
+      "model_mismatch": [
+        "B09DB8XK9Y",
+        "B0BKGXHMRW",
+        "B0B3MKYSFC"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": true,
+      "display": [
+        "B09DB8XK9Y",
+        "B0BKGXHMRW",
+        "B0B3MKYSFC"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 101 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q13",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0BBDQRTWY",
+      "B0B913XQX7",
+      "B09KXMCQJW"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 3 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q13",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B0BBDQRTWY",
+        "B0B913XQX7",
+        "B09KXMCQJW"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 3 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q13",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0B913XQX7",
+      "B0BBDQRTWY",
+      "B09KXMCQJW"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 3 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q13",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B0B913XQX7",
+        "B0BBDQRTWY",
+        "B09KXMCQJW"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 3 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q14",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B00SK0FOHG",
+      "B09X983942",
+      "B0B913XQX7"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 40 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q14",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B00SK0FOHG",
+        "B09X983942",
+        "B0B913XQX7"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 40 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q14",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B09X983942",
+      "B00SK0FOHG",
+      "B0BKFX6FWW"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 40 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q14",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B09X983942",
+        "B00SK0FOHG",
+        "B0BKFX6FWW"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 40 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q15",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0C3HCYF6Z",
+      "B075M92NQV",
+      "B0BBDQRTWY"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 72 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q15",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B0C3HCYF6Z",
+        "B075M92NQV",
+        "B0BBDQRTWY"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 72 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q15",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B003EGY6Y8",
+      "B0C3HCYF6Z",
+      "B075M92NQV"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 72 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q15",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B003EGY6Y8",
+        "B0C3HCYF6Z",
+        "B075M92NQV"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 72 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q16",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B09KXMCQJW"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 1 products meeting the available filters. Showing 1. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q16",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": "Keluowan",
+      "model_mismatch": [
+        "B0B913XQX7",
+        "B0BBDQRTWY"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B09KXMCQJW"
+      ],
+      "no_solution": false,
+      "display": [
+        "B0B913XQX7",
+        "B0BBDQRTWY",
+        "B09KXMCQJW"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 3 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q16",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B09KXMCQJW"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 1 products meeting the available filters. Showing 1. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q16",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": "Keluowan",
+      "model_mismatch": [
+        "B0BBDQRTWY",
+        "B0B913XQX7"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B09KXMCQJW"
+      ],
+      "no_solution": false,
+      "display": [
+        "B0BBDQRTWY",
+        "B0B913XQX7",
+        "B09KXMCQJW"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 3 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q17",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B009KZJ27S"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 1 products meeting the available filters. Showing 1. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q17",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": "KBIN87KB",
+      "model_mismatch": [
+        "B077QGS9C6",
+        "B09X983942",
+        "B0BKFX6FWW"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B009KZJ27S"
+      ],
+      "no_solution": false,
+      "display": [
+        "B077QGS9C6",
+        "B09X983942",
+        "B0BKFX6FWW"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 79 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q17",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B009KZJ27S"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 1 products meeting the available filters. Showing 1. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q17",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": "KBIN87KB",
+      "model_mismatch": [
+        "B077QGS9C6",
+        "B09X983942",
+        "B0BKFX6FWW"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B009KZJ27S"
+      ],
+      "no_solution": false,
+      "display": [
+        "B077QGS9C6",
+        "B09X983942",
+        "B0BKFX6FWW"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 79 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q18",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": true,
+    "after_items": [],
+    "after_status": "no_matches",
+    "after_text": "The exact model 99201 is in this catalog, but none has a verified price within your budget. Would you like to change the budget or allow a different model?",
+    "backend_invoked": false,
+    "before": {
+      "case_id": "Q18",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": "99201",
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": true,
+      "display": [],
+      "c_status": "no_matches",
+      "c_text": "No products meet your current filters and price limits."
+    }
+  },
+  {
+    "case_id": "Q18",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": true,
+    "after_items": [],
+    "after_status": "no_matches",
+    "after_text": "The exact model 99201 is in this catalog, but none has a verified price within your budget. Would you like to change the budget or allow a different model?",
+    "backend_invoked": false,
+    "before": {
+      "case_id": "Q18",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": "99201",
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": true,
+      "display": [],
+      "c_status": "no_matches",
+      "c_text": "No products meet your current filters and price limits."
+    }
+  },
+  {
+    "case_id": "Q19",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0B97BKQJV",
+      "B07H8P9QX2",
+      "B0BYRMDDCP"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 10 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q19",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B0B97BKQJV",
+        "B07H8P9QX2",
+        "B0BYRMDDCP"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 10 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q19",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B07H8P9QX2",
+      "B0B97BKQJV",
+      "B0BYRMDDCP"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 10 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q19",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B07H8P9QX2",
+        "B0B97BKQJV",
+        "B0BYRMDDCP"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 10 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q20",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B07H8P9QX2",
+      "B0B97BKQJV",
+      "B0BXTHNR2K"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 13 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q20",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B07H8P9QX2",
+        "B0B97BKQJV",
+        "B0BXTHNR2K"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 13 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q20",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B07H8P9QX2",
+      "B0B97BKQJV",
+      "B0BXTHNR2K"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 13 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q20",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B07H8P9QX2",
+        "B0B97BKQJV",
+        "B0BXTHNR2K"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 13 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q21",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B00BH88LVE",
+      "B00W0CLQZO",
+      "B00MJA4UB4"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 5 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q21",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B00BH88LVE",
+        "B00W0CLQZO",
+        "B00MJA4UB4"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 5 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q21",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B00BH88LVE",
+      "B00W0CLQZO",
+      "B00MJA4UB4"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 5 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q21",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B00BH88LVE",
+        "B00W0CLQZO",
+        "B00MJA4UB4"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 5 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q22",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B08WTKY535"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 1 products meeting the available filters. Showing 1. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q22",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": "38BN95C-W",
+      "model_mismatch": [
+        "B0BYSXD4DZ",
+        "B09SJ9192T",
+        "B07H8P9QX2"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B08WTKY535"
+      ],
+      "no_solution": false,
+      "display": [
+        "B0BYSXD4DZ",
+        "B09SJ9192T",
+        "B07H8P9QX2"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 41 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q22",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B08WTKY535"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 1 products meeting the available filters. Showing 1. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q22",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": "38BN95C-W",
+      "model_mismatch": [
+        "B0BYSXD4DZ",
+        "B09SJ9192T",
+        "B07H8P9QX2"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B08WTKY535"
+      ],
+      "no_solution": false,
+      "display": [
+        "B0BYSXD4DZ",
+        "B09SJ9192T",
+        "B07H8P9QX2"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 41 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q23",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0BKTFD71R"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 1 products meeting the available filters. Showing 1. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q23",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": "PD3205U",
+      "model_mismatch": [
+        "B0BYSXD4DZ",
+        "B0BNT11NYH"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B0BKTFD71R"
+      ],
+      "no_solution": false,
+      "display": [
+        "B0BKTFD71R",
+        "B0BYSXD4DZ",
+        "B0BNT11NYH"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 38 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q23",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0BKTFD71R"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 1 products meeting the available filters. Showing 1. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q23",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": "PD3205U",
+      "model_mismatch": [
+        "B0BYSXD4DZ",
+        "B0BNT11NYH"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B0BKTFD71R"
+      ],
+      "no_solution": false,
+      "display": [
+        "B0BYSXD4DZ",
+        "B0BKTFD71R",
+        "B0BNT11NYH"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 38 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q24",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": true,
+    "after_items": [],
+    "after_status": "no_matches",
+    "after_text": "The exact model EX3210U is in this catalog, but none has a verified price within your budget. Would you like to change the budget or allow a different model?",
+    "backend_invoked": false,
+    "before": {
+      "case_id": "Q24",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": "EX3210U",
+      "model_mismatch": [
+        "B0BYSXD4DZ",
+        "B0BNT11NYH",
+        "B0BXTHNR2K"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": true,
+      "display": [
+        "B0BYSXD4DZ",
+        "B0BNT11NYH",
+        "B0BXTHNR2K"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 37 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q24",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": true,
+    "after_items": [],
+    "after_status": "no_matches",
+    "after_text": "The exact model EX3210U is in this catalog, but none has a verified price within your budget. Would you like to change the budget or allow a different model?",
+    "backend_invoked": false,
+    "before": {
+      "case_id": "Q24",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": "EX3210U",
+      "model_mismatch": [
+        "B0BYSXD4DZ",
+        "B0BNT11NYH",
+        "B0BXTHNR2K"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": true,
+      "display": [
+        "B0BYSXD4DZ",
+        "B0BNT11NYH",
+        "B0BXTHNR2K"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 37 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q25",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0B786PFYJ",
+      "B0BNY1L4JP",
+      "B07THRBHPG"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 35 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q25",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B0B786PFYJ",
+        "B0BNY1L4JP",
+        "B07THRBHPG"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 35 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q25",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0B786PFYJ",
+      "B0BNY1L4JP",
+      "B07THRBHPG"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 35 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q25",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B0B786PFYJ",
+        "B0BNY1L4JP",
+        "B07THRBHPG"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 35 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q26",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B07X2586Y5",
+      "B09JK542L2",
+      "B0B786PFYJ"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 109 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q26",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B07X2586Y5",
+        "B09JK542L2",
+        "B0B786PFYJ"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 109 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q26",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B07X2586Y5",
+      "B07TJLM1YM",
+      "B08MQ8KLMF"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 109 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q26",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B07X2586Y5",
+        "B07TJLM1YM",
+        "B08MQ8KLMF"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 109 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q27",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0BV2M6H6H",
+      "B00IN2WJUG",
+      "B0C4P42WZ1"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 123 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q27",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B0BV2M6H6H",
+        "B00IN2WJUG",
+        "B0C4P42WZ1"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 123 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q27",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0BV2M6H6H",
+      "B00IN2WJUG",
+      "B0C4P42WZ1"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 123 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q27",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B0BV2M6H6H",
+        "B00IN2WJUG",
+        "B0C4P42WZ1"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 123 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q28",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B000I7VWKC"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 1 products meeting the available filters. Showing 1. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q28",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": "SAT-BK",
+      "model_mismatch": [
+        "B07RCCCK5G",
+        "B09JK542L2",
+        "B07GCK66HL"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B000I7VWKC"
+      ],
+      "no_solution": false,
+      "display": [
+        "B07RCCCK5G",
+        "B09JK542L2",
+        "B07GCK66HL"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 85 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q28",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B000I7VWKC"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 1 products meeting the available filters. Showing 1. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q28",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": "SAT-BK",
+      "model_mismatch": [
+        "B07RCCCK5G",
+        "B0C22RVP35",
+        "B0BNY1L4JP"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B000I7VWKC"
+      ],
+      "no_solution": false,
+      "display": [
+        "B07RCCCK5G",
+        "B0C22RVP35",
+        "B0BNY1L4JP"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 85 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q29",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0C1QWKBT5"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 1 products meeting the available filters. Showing 1. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q29",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": "PDWR35WT",
+      "model_mismatch": [
+        "B07GCK66HL",
+        "B0B786PFYJ",
+        "B0BNY1L4JP"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B0C1QWKBT5"
+      ],
+      "no_solution": false,
+      "display": [
+        "B07GCK66HL",
+        "B0B786PFYJ",
+        "B0BNY1L4JP"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 55 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q29",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0C1QWKBT5"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 1 products meeting the available filters. Showing 1. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q29",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": "PDWR35WT",
+      "model_mismatch": [
+        "B07GCK66HL",
+        "B0B786PFYJ",
+        "B0BNY1L4JP"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B0C1QWKBT5"
+      ],
+      "no_solution": false,
+      "display": [
+        "B07GCK66HL",
+        "B0B786PFYJ",
+        "B0BNY1L4JP"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 55 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q30",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": true,
+    "after_items": [],
+    "after_status": "no_matches",
+    "after_text": "The exact model Jamo 8.5CS is in this catalog, but none has a verified price within your budget. Would you like to change the budget or allow a different model?",
+    "backend_invoked": false,
+    "before": {
+      "case_id": "Q30",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": "Jamo 8.5CS",
+      "model_mismatch": [
+        "B008QQ9SB2",
+        "B07RCCCK5G",
+        "B0BNYV9SPD"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": true,
+      "display": [
+        "B008QQ9SB2",
+        "B07RCCCK5G",
+        "B0BNYV9SPD"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 116 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q30",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": true,
+    "after_items": [],
+    "after_status": "no_matches",
+    "after_text": "The exact model Jamo 8.5CS is in this catalog, but none has a verified price within your budget. Would you like to change the budget or allow a different model?",
+    "backend_invoked": false,
+    "before": {
+      "case_id": "Q30",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": "Jamo 8.5CS",
+      "model_mismatch": [
+        "B008QQ9SB2",
+        "B07RCCCK5G",
+        "B0C22RVP35"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": true,
+      "display": [
+        "B008QQ9SB2",
+        "B07RCCCK5G",
+        "B0C22RVP35"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 116 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q31",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0BB8JB7MC",
+      "B098D94F83",
+      "B09DXXSS9Z"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 68 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q31",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B0BB8JB7MC",
+        "B098D94F83",
+        "B09DXXSS9Z"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 68 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q31",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B09DXXSS9Z",
+      "B098D94F83",
+      "B0BSMH71XL"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 68 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q31",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B09DXXSS9Z",
+        "B098D94F83",
+        "B0BSMH71XL"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 68 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q32",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B098D94F83",
+      "B092TJJ5QB",
+      "B0C3YTPTH8"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 31 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q32",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B098D94F83",
+        "B092TJJ5QB",
+        "B0C3YTPTH8"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 31 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q32",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B098D94F83",
+      "B0C3YTPTH8",
+      "B0998X1F7G"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 31 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q32",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B098D94F83",
+        "B0C3YTPTH8",
+        "B0998X1F7G"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 31 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q33",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0998X1F7G",
+      "B098D94F83",
+      "B0057XCUXK"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 37 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q33",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B0998X1F7G",
+        "B098D94F83",
+        "B0057XCUXK"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 37 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q33",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0998X1F7G",
+      "B098D94F83",
+      "B0C3YTPTH8"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 37 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q33",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B0998X1F7G",
+        "B098D94F83",
+        "B0C3YTPTH8"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 37 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q34",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0792GRZ2D"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 1 products meeting the available filters. Showing 1. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q34",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": "WDBP6A0040BBK-WESE",
+      "model_mismatch": [
+        "B007TISRBK",
+        "B0B1TXQSBV",
+        "B005DP9SQO"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B0792GRZ2D"
+      ],
+      "no_solution": false,
+      "display": [
+        "B007TISRBK",
+        "B0B1TXQSBV",
+        "B005DP9SQO"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 104 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q34",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0792GRZ2D"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 1 products meeting the available filters. Showing 1. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q34",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": "WDBP6A0040BBK-WESE",
+      "model_mismatch": [
+        "B007TISRBK",
+        "B005DP9SQO",
+        "B0B1TXQSBV"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B0792GRZ2D"
+      ],
+      "no_solution": false,
+      "display": [
+        "B007TISRBK",
+        "B005DP9SQO",
+        "B0B1TXQSBV"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 104 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q35",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0C2H3ZP4V"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 1 products meeting the available filters. Showing 1. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q35",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": "Gamerking",
+      "model_mismatch": [
+        "B098D94F83",
+        "B0C3YTPTH8",
+        "B0057XCUXK"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B0C2H3ZP4V"
+      ],
+      "no_solution": false,
+      "display": [
+        "B098D94F83",
+        "B0C3YTPTH8",
+        "B0057XCUXK"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 47 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q35",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0C2H3ZP4V"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 1 products meeting the available filters. Showing 1. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q35",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": "Gamerking",
+      "model_mismatch": [
+        "B098D94F83",
+        "B0C3YTPTH8",
+        "B097XYJYTD"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B0C2H3ZP4V"
+      ],
+      "no_solution": false,
+      "display": [
+        "B098D94F83",
+        "B0C3YTPTH8",
+        "B097XYJYTD"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 47 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q36",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": true,
+    "after_items": [],
+    "after_status": "no_matches",
+    "after_text": "The exact model WDBVBZ0120JCH-NESN is in this catalog, but none has a verified price within your budget. Would you like to change the budget or allow a different model?",
+    "backend_invoked": false,
+    "before": {
+      "case_id": "Q36",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": "WDBVBZ0120JCH-NESN",
+      "model_mismatch": [
+        "B0B1TXQSBV",
+        "B007TISRBK",
+        "B0C2VZS9YP"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": true,
+      "display": [
+        "B0B1TXQSBV",
+        "B007TISRBK",
+        "B0C2VZS9YP"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 112 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q36",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": true,
+    "after_items": [],
+    "after_status": "no_matches",
+    "after_text": "The exact model WDBVBZ0120JCH-NESN is in this catalog, but none has a verified price within your budget. Would you like to change the budget or allow a different model?",
+    "backend_invoked": false,
+    "before": {
+      "case_id": "Q36",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": "WDBVBZ0120JCH-NESN",
+      "model_mismatch": [
+        "B0B1TXQSBV",
+        "B007TISRBK",
+        "B0C2VZS9YP"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": true,
+      "display": [
+        "B0B1TXQSBV",
+        "B007TISRBK",
+        "B0C2VZS9YP"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 112 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q37",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0B216XWMZ",
+      "B01JOFIBV6",
+      "B0BX977PC7"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 30 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q37",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B0B216XWMZ",
+        "B01JOFIBV6",
+        "B0BX977PC7"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 30 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q37",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0B216XWMZ",
+      "B01JOFIBV6",
+      "B0BX977PC7"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 30 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q37",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B0B216XWMZ",
+        "B01JOFIBV6",
+        "B0BX977PC7"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 30 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q38",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B00634PLTW",
+      "B0B216XWMZ",
+      "B01JOFIBV6"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 37 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q38",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B00634PLTW",
+        "B0B216XWMZ",
+        "B01JOFIBV6"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 37 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q38",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B00634PLTW",
+      "B0B216XWMZ",
+      "B01JOFIBV6"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 37 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q38",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B00634PLTW",
+        "B0B216XWMZ",
+        "B01JOFIBV6"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 37 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q39",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B092TPJG7S",
+      "B09VXSG598",
+      "B000NSBBJI"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 13 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q39",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B092TPJG7S",
+        "B09VXSG598",
+        "B000NSBBJI"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 13 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q39",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B09VXSG598",
+      "B092TPJG7S",
+      "B000NSBBJI"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 13 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q39",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B09VXSG598",
+        "B092TPJG7S",
+        "B000NSBBJI"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 13 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q40",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B00IF0JAIU"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 1 products meeting the available filters. Showing 1. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q40",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": "C3000-100NAS",
+      "model_mismatch": [
+        "B01FB654PI",
+        "B09P4NGVWB"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B00IF0JAIU"
+      ],
+      "no_solution": false,
+      "display": [
+        "B00IF0JAIU",
+        "B01FB654PI",
+        "B09P4NGVWB"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 100 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q40",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B00IF0JAIU"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 1 products meeting the available filters. Showing 1. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q40",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": "C3000-100NAS",
+      "model_mismatch": [
+        "B01FB654PI",
+        "B09P4NGVWB"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B00IF0JAIU"
+      ],
+      "no_solution": false,
+      "display": [
+        "B00IF0JAIU",
+        "B01FB654PI",
+        "B09P4NGVWB"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 100 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q41",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B09BKX5YTW"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 1 products meeting the available filters. Showing 1. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q41",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": "Meshforce M3s",
+      "model_mismatch": [
+        "B0BWY5MNCR",
+        "B00TLEXZ8K"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B09BKX5YTW"
+      ],
+      "no_solution": false,
+      "display": [
+        "B09BKX5YTW",
+        "B0BWY5MNCR",
+        "B00TLEXZ8K"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 85 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q41",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B09BKX5YTW"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 1 products meeting the available filters. Showing 1. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q41",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": "Meshforce M3s",
+      "model_mismatch": [
+        "B00TLEXZ8K",
+        "B0BWY5MNCR"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B09BKX5YTW"
+      ],
+      "no_solution": false,
+      "display": [
+        "B09BKX5YTW",
+        "B00TLEXZ8K",
+        "B0BWY5MNCR"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 85 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q42",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": true,
+    "after_items": [],
+    "after_status": "no_matches",
+    "after_text": "The exact model GS724TS is in this catalog, but none has a verified price within your budget. Would you like to change the budget or allow a different model?",
+    "backend_invoked": false,
+    "before": {
+      "case_id": "Q42",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": "GS724TS",
+      "model_mismatch": [
+        "B0BZLMCK51",
+        "B00IF0JAIU",
+        "B09P4NGVWB"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": true,
+      "display": [
+        "B0BZLMCK51",
+        "B00IF0JAIU",
+        "B09P4NGVWB"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 104 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q42",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": true,
+    "after_items": [],
+    "after_status": "no_matches",
+    "after_text": "The exact model GS724TS is in this catalog, but none has a verified price within your budget. Would you like to change the budget or allow a different model?",
+    "backend_invoked": false,
+    "before": {
+      "case_id": "Q42",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": "GS724TS",
+      "model_mismatch": [
+        "B0BZLMCK51",
+        "B00IF0JAIU",
+        "B09P4NGVWB"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": true,
+      "display": [
+        "B0BZLMCK51",
+        "B00IF0JAIU",
+        "B09P4NGVWB"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 104 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q43",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0BFF7418N",
+      "B07HGGHZ46",
+      "B0BF59V2F7"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 36 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q43",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B0BFF7418N",
+        "B07HGGHZ46",
+        "B0BF59V2F7"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 36 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q43",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0BFF7418N",
+      "B0BF59V2F7",
+      "B07HGGHZ46"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 36 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q43",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B0BFF7418N",
+        "B0BF59V2F7",
+        "B07HGGHZ46"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 36 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q44",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0BF59V2F7",
+      "B0BRB63HHY",
+      "B0B97CMMRT"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 40 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q44",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B0BF59V2F7",
+        "B0BRB63HHY",
+        "B0B97CMMRT"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 40 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q44",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B0BF59V2F7",
+      "B0BRB63HHY",
+      "B0B97CMMRT"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 40 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q44",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B0BF59V2F7",
+        "B0BRB63HHY",
+        "B0B97CMMRT"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 40 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q45",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B003LL3CLY",
+      "B0021XW3YU",
+      "B002IVVD8C"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 71 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q45",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B003LL3CLY",
+        "B0021XW3YU",
+        "B002IVVD8C"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 71 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q45",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B003LL3CLY",
+      "B0021XW3YU",
+      "B002IVVD8C"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 71 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q45",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": null,
+      "model_mismatch": [],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": false,
+      "display": [
+        "B003LL3CLY",
+        "B0021XW3YU",
+        "B002IVVD8C"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 71 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q46",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B001SER460"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 1 products meeting the available filters. Showing 1. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q46",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": "PowerShot D10",
+      "model_mismatch": [
+        "B003LL3CLY",
+        "B0BLVS2ZBS"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B001SER460"
+      ],
+      "no_solution": false,
+      "display": [
+        "B001SER460",
+        "B003LL3CLY",
+        "B0BLVS2ZBS"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 83 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q46",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B001SER460"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 1 products meeting the available filters. Showing 1. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q46",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": "PowerShot D10",
+      "model_mismatch": [
+        "B003LL3CLY",
+        "B002IVVD8C"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B001SER460"
+      ],
+      "no_solution": false,
+      "display": [
+        "B001SER460",
+        "B003LL3CLY",
+        "B002IVVD8C"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 83 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q47",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B00PHRVHZS"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 1 products meeting the available filters. Showing 1. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q47",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": "Nikon D3200",
+      "model_mismatch": [
+        "B00HQDBLDO",
+        "B0BLVS2ZBS"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B00PHRVHZS"
+      ],
+      "no_solution": false,
+      "display": [
+        "B00PHRVHZS",
+        "B00HQDBLDO",
+        "B0BLVS2ZBS"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 112 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q47",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": false,
+    "after_items": [
+      "B00PHRVHZS"
+    ],
+    "after_status": "ok",
+    "after_text": "I found 1 products meeting the available filters. Showing 1. These are filter matches; suitability for the requested use case has not been verified.",
+    "backend_invoked": true,
+    "before": {
+      "case_id": "Q47",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": "Nikon D3200",
+      "model_mismatch": [
+        "B00K893ZVE",
+        "B00HQDBLDO"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [
+        "B00PHRVHZS"
+      ],
+      "no_solution": false,
+      "display": [
+        "B00PHRVHZS",
+        "B00K893ZVE",
+        "B00HQDBLDO"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 112 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q48",
+    "mode": "lexical",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": true,
+    "after_items": [],
+    "after_status": "no_matches",
+    "after_text": "The exact model Nikon D800E is in this catalog, but none has a verified price within your budget. Would you like to change the budget or allow a different model?",
+    "backend_invoked": false,
+    "before": {
+      "case_id": "Q48",
+      "mode": "lexical",
+      "budget_violations": [],
+      "model_identifier": "Nikon D800E",
+      "model_mismatch": [
+        "B00PHRVHZS",
+        "B09V28P31X",
+        "B00HQDBLDO"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": true,
+      "display": [
+        "B00PHRVHZS",
+        "B09V28P31X",
+        "B00HQDBLDO"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 113 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  },
+  {
+    "case_id": "Q48",
+    "mode": "review_semantic",
+    "budget_violating_cards": 0,
+    "model_mismatch_cards": 0,
+    "wrong_source_count": 0,
+    "no_solution": true,
+    "after_items": [],
+    "after_status": "no_matches",
+    "after_text": "The exact model Nikon D800E is in this catalog, but none has a verified price within your budget. Would you like to change the budget or allow a different model?",
+    "backend_invoked": false,
+    "before": {
+      "case_id": "Q48",
+      "mode": "review_semantic",
+      "budget_violations": [],
+      "model_identifier": "Nikon D800E",
+      "model_mismatch": [
+        "B00PHRVHZS",
+        "B09V28P31X",
+        "B0BF59V2F7"
+      ],
+      "wrong_source": [],
+      "matching_model_within_budget": [],
+      "no_solution": true,
+      "display": [
+        "B00PHRVHZS",
+        "B09V28P31X",
+        "B0BF59V2F7"
+      ],
+      "c_status": "ok",
+      "c_text": "I found 113 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+    }
+  }
+]

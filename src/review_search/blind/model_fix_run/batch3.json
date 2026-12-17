@@ -1,0 +1,1525 @@
+[
+  {
+    "case_id": "Q19",
+    "request": "When I work from hotel rooms I want a portable second screen that can take either USB-C or HDMI and shows 1080p. Can you find one under $100?",
+    "query": {
+      "category": "monitors",
+      "budget_usd": 100,
+      "budget_op": "lt",
+      "scenario": "travel office",
+      "must": [],
+      "preferences": [
+        "portable second monitor",
+        "1080p",
+        "USB-C",
+        "HDMI"
+      ]
+    },
+    "cards": [
+      {
+        "card_id": "13124b4748474a77",
+        "title": "Thinlerain 15 inch PC Monitor Desktop Monitor with 1440×900, Small Monitor with 16:10 LED Monitor, TFT Panel, 60 Hz, 5Ms, VGA, HDMI, Built-in Speakers",
+        "category": "monitors",
+        "price_usd": 85.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Thinlerain 15 inch PC Monitor Desktop Monitor with 1440×900, Small Monitor with 16:10 LED Monitor, TFT Panel, 60 Hz, 5Ms, VGA, HDMI, Built-in Speakers Satisfy Your Daily Use - The 15.4 inch monitor is the quintessential, everyday monitor that adjusts to your needs, saves space. Wide Application – Thinlerain 15.4 Inch hdmi pc monitor for PS3/PS4/Xbox 360/Switch, PC monitors, Laptop extend monitors. LED Small Monitor – Get TN/TFT panel and 15.4-inches of 120° viewing angles (1440×900 resolution) PORTS-A-PLENTY – Link up all your devices for a seamless multi-display setup with HDMI and VGA ports as well as an audio input. Thinlerain Customer service - We have provided 12 month customer service. If you have any problem when use the monitor please contact us. Brand: Thinlerain Manufacturer: Thinlerain",
+        "citations": [
+          {
+            "citation_id": "b0c1b0d86cc64a36",
+            "claim": "This review supports the following need: travel office, portable second monitor, 1080p, USB-C, HDMI",
+            "quote": " However, the monitor was the right size for my needs and works great.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B0B9R5KGZ8"
+          }
+        ]
+      },
+      {
+        "card_id": "ae888f24e6e8405b",
+        "title": "Sceptre Curved 24\" 75Hz Professional LED Monitor 1080p 98% sRGB HDMI VGA Build-in Speakers, Machine Black 2021",
+        "category": "monitors",
+        "price_usd": 99.97,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Sceptre Curved 24\" 75Hz Professional LED Monitor 1080p 98% sRGB HDMI VGA Build-in Speakers, Machine Black 2021 Anti-Flicker Provides a crisper picture by preventing the backlight from flickering periodically Multiple Ports Connect video and audio your way with HDMI and VGA Port, and Audio Jack inputs all available. Tilt With the ability to tilt 15 degrees backward and 5 degrees forward, the added tilt feature will provide multiple options for finding the optimum angle to view the screen so that work and browsing can be performed with ease. 75Hz Refresh Rate More than the standard refresh rate, 75Hz gives gamers an edge in visibility as frames transition instantly, leaving behind no blurred images Curve Monitor The curved display delivers a revolutionary visual experience with a leading 1800R screen curvature as the images appear to wrap around you for an in depth, immersive experience. 24\" Curved Full HD LED Monitor 1920 x 1080 FHD Resolution Up to 75Hz Refresh Rate Adaptive Sync Supported 1500R Curvature Built-In Speakers Brand: Sceptre Manufacturer: Sceptre",
+        "citations": [
+          {
+            "citation_id": "d29da7aa5f9345be",
+            "claim": "This review supports the following need: travel office, portable second monitor, 1080p, USB-C, HDMI",
+            "quote": "We have a large roll top desk and our other monitor was way to big.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B07H8P9QX2"
+          },
+          {
+            "citation_id": "92b66c41650a4a39",
+            "claim": "This review supports the following need: travel office, portable second monitor, 1080p, USB-C, HDMI",
+            "quote": "<br />The curved monitors have made it easier on my eyes.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B07H8P9QX2"
+          }
+        ]
+      },
+      {
+        "card_id": "16f2ba71d585493d",
+        "title": "ADPOP Portable Monitor 15.6'' FHD 1080P Portable Laptop Monitor USB-C HDMI Gaming Travel Monitor, External Second Screen Extender with Smart Cover&Speakers for laptop/PC/Mac/Phone/PS4/Xbox/Switch",
+        "category": "monitors",
+        "price_usd": 89.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "ADPOP Portable Monitor 15.6'' FHD 1080P Portable Laptop Monitor USB-C HDMI Gaming Travel Monitor, External Second Screen Extender with Smart Cover&Speakers for laptop/PC/Mac/Phone/PS4/Xbox/Switch ⚡️【FHD 1080P IPS Portable Monitor】- ADPOP 15.6'' IPS portable monitor for laptop using an LCD screen with 60Hz Full HD 1920 x 1080 resolution graphics and color reproduction, IPS panel with 178° wide view can deliver clearer, smoother, and better gaming and entertainment performance. Gaming monitor effectively lessens the harm caused by blue light, be flicker- and glare-free, and offer a comfortable viewing experience for prolonged periods of time. 💡【Wide Compatibility】- Portable laptop monitor has two USB Type-C ports and a Mini-HDMI port, making portable external monitor easy to connect to a PC🖥️, laptop💻, mobilephone📱, Macbook, Raspberry Pi, Xbox, Switch🎮, PS4 and PS5. Small monitor makes it perfect for people who want to expand their screen or play games while on business trips, in meetings, or for home entertainment. (Note that using only one USB-c cable the screen will be dark to prevent your device from being underpowered.) ❗【Specially Upgraded Uncovered Half-wrap Caase】- The external portable monitor case is equipped with a sturdy magnetic protective cover, hat is extremely easy ",
+        "citations": [
+          {
+            "citation_id": "1bde414b64ac435d",
+            "claim": "This review supports the following need: travel office, portable second monitor, 1080p, USB-C, HDMI",
+            "quote": "This is a decent-size microfiber cloth to keep in a purse or drawer.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B0BQ5KCH4Z"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "Q45",
+    "request": "I want an inexpensive digital still camera for a trip. It needs at least 8x optical zoom with stabilization and must cost less than $100.",
+    "query": {
+      "category": "cameras",
+      "budget_usd": 100,
+      "budget_op": "lt",
+      "scenario": "travel photography",
+      "must": [],
+      "preferences": [
+        "digital still camera",
+        "at least 8x optical zoom",
+        "image stabilization"
+      ]
+    },
+    "cards": [
+      {
+        "card_id": "8aacc53a77be4d1f",
+        "title": "Panasonic Lumix DMC-FH20 14.1 MP Digital Camera with 8x Optical Image Stabilized Zoom and 2.7-Inch LCD (Violet) (OLD MODEL)",
+        "category": "cameras",
+        "price_usd": 89.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Panasonic Lumix DMC-FH20 14.1 MP Digital Camera with 8x Optical Image Stabilized Zoom and 2.7-Inch LCD (Violet) (OLD MODEL) 14 Megapixel - Still Resolution up to 4320x3240 / Movie Resolution up to 1280x720 HD for 720p Optical Zoom 8x Focal Length f=5-40mm (28-224mm in 35mm equiv.) Lumix DC Vario Lens / Digital Zoom 4x Optical Image Stabilizer MEGA O.I.S. (Off / Auto / Mode1 / Mode2) applicable for Photo & Movie AF Metering Face / 9 pt/ 1pt Focus Normal / Macro, Zoom Macro, Quick AF (Always On) / AF Assist Lamp From the Manufacturer This Stylish Compact Does It All from Wide-angle to Zooming 28mm Wide-angle Lens The 28mm wide-angle lens* lets you easily capture large groups of people indoors or expansive architectural structures and scenes with dynamic width and rich perspective, even from short distances. * Converted to standard 35mm camera equivalent, at the maximum wide position. Powerful 8x Optical Zoom The DMC-FH20 sports a powerful 8x optical zoom lens (35mm camera equivalent: 28-224mm). This gives you highly natural expressions from people and animals that you can't get close to. And its slim, compact, pocket-sized body can easily go wherever you do for both everyday snapshots and traveling. iA (Intelligent Auto) Mode When you don't know which mode will give you the best sh",
+        "citations": [
+          {
+            "citation_id": "9f265b8cd150488c",
+            "claim": "This review supports the following need: travel photography, digital still camera, at least 8x optical zoom, image stabilization",
+            "quote": "  The digital zoom also works really well and can create some interesting effects.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B00395WI58"
+          }
+        ]
+      },
+      {
+        "card_id": "6c181a0a4e9a4425",
+        "title": "Kodak EasyShare Z950 12 MP Digital Camera (Black) with 10x Optical Image Stabilized Zoom and 3.0-Inch LCD",
+        "category": "cameras",
+        "price_usd": 99.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Kodak EasyShare Z950 12 MP Digital Camera (Black) with 10x Optical Image Stabilized Zoom and 3.0-Inch LCD 12-megapixel resolution 10x optical zoom Smart Capture feature automatically identifies the scene and adjusts camera settings 3-inch LCD screen Capture images to SD/SDHC memory cards (not included) Product Description Kodak EasyShare Z950 Digital Camera From the Manufacturer You’ve been wishing your camera could take better pictures. And not just the kind where two people put their heads together and smile. Good news. The KODAK EASYSHARE Z950 Digital Camera gives you pro-like performance that’s easy to use. Get outstanding shots in challenging and creative scenarios using Kodak’s innovative Smart Capture feature, which automatically adjusts focus, flash, and exposure. And the 10X optical zoom lens with image stabilization helps you bring your pictures closer to perfection. Get clear quality fast, even from far away You’ve been wishing your camera could take better pictures. Good news. The Z950 gives you pro-like performance that’s easy to use, so you can get outstanding shots in challenging and creative scenarios. 10X optical zoom with image stabilization The 10X SCHNEIDER-KREUZNACH VARIOGON Optical Zoom Lens (35–350 mm) zooms in fast to deliver extraordinary creative perform",
+        "citations": [
+          {
+            "citation_id": "6508f73eac91462f",
+            "claim": "This review supports the following need: travel photography, digital still camera, at least 8x optical zoom, image stabilization",
+            "quote": " Last, I would highly recommend this model to anyone searching for a rugged, versatile, and proven digital camera made to take constant use under varied weather conditions.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B002IVVD8C"
+          }
+        ]
+      },
+      {
+        "card_id": "3e5dd068e5354d17",
+        "title": "Kodak Easyshare Z915 Digital Camera (Black)",
+        "category": "cameras",
+        "price_usd": 79.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Kodak Easyshare Z915 Digital Camera (Black) 10-megapixel effective recording 10X optical zoom (5X digital/50X total zoom) Optical image stabilization 2-1/2\" LCD 35mm equivalent lens focal length: 35-350mm Product Description Kodak EasyShare Z915 Digital Camera Black From the Manufacturer Become a better photographer with a smarter camera. The KODAK EASYSHARE Z915 Digital Camera has an extended zoom so you can get closer to those far away shots. And, with Kodak’s innovative Smart Capture feature, camera settings are adjusted to deliver beautiful pictures, automatically. The Z915 is compact, not complex, so you can take incredible pictures at an incredible price. Powerful zoom, remarkable speed and clarity Take photography to the next level. Whether you’re zooming in on fast action shots or taking a picture of your grand surroundings, the Z915 is the camera that can handle it. And it’s surprisingly simple to use. 10X optical zoom with image stabilization The all glass 10X optical zoom lens (35–350 mm) zooms in fast to deliver extraordinary creative performance The all glass 10X optical zoom lens (35–350 mm) zooms in fast to deliver extraordinary creative performance Fast f/3.5–f/4.8 Fast f/3.5–f/4.8 Optical image stabilization Capture sharp, steady shots when shooting at long zoom ",
+        "citations": [
+          {
+            "citation_id": "565008dee967483d",
+            "claim": "This review supports the following need: travel photography, digital still camera, at least 8x optical zoom, image stabilization",
+            "quote": " It makes the camera run even faster.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B0021Z65GU"
+          },
+          {
+            "citation_id": "9c99a7f171b44cd6",
+            "claim": "This review supports the following need: travel photography, digital still camera, at least 8x optical zoom, image stabilization",
+            "quote": "Takes great pictures in low light, especially using tripod.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B0021XW3YU"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "Q30",
+    "request": "My ceiling is already cut for the Jamo 8.5CS round in-ceiling surround speakers. Can I get the pair for $150 or less? I need the same model and both speakers.",
+    "query": {
+      "category": "speakers",
+      "budget_usd": 150,
+      "budget_op": "lte",
+      "scenario": "matching ceiling cutouts",
+      "must": [],
+      "preferences": [
+        "Jamo 8.5CS",
+        "round in-ceiling speakers",
+        "pair"
+      ]
+    },
+    "cards": [
+      {
+        "card_id": "787ea374f44a4808",
+        "title": "JBL GTO629 6.5\" GTO 2-Way 360 Watts MAX Power Grand Touring Series Coaxial Car Audio Speakers Bundled with Alphasonik",
+        "category": "speakers",
+        "price_usd": 79.95,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "JBL GTO629 6.5\" GTO 2-Way 360 Watts MAX Power Grand Touring Series Coaxial Car Audio Speakers Bundled with Alphasonik 6.5\" Stage Series 2-Way Component System Power Handling: Peak: 300 watts per set / RMS: 100 watts per set Injection-molded polypropylene cone / PEI Balanced Dome Tweeter Top-mount Depth: 2-5/16\" / 4 ohms impedance Frequency Response: 50 - 20000 Hz / Sensitivity: 90dB The JBL GTO628 6. 5\"-6. 75\" speakers have a 60 watt RMS and 180 watt max. The mylar/titanium dome tweeters have a 2 ohm impedance and a 92 dB sensitivity rating for added audio quality. These JBL GTO628 speakers have a top-mount depth of 2\" with a cutout diameter of 5-1/8\". Top-mount depth: 2\" Cutout diameter: 5-1/8\" Frequency Response: 50-21 kHz 1-Year VMInnovations Brand: JBL Item model number: GTO628 Manufacturer: Harman Kardon Model Name: GTO629",
+        "citations": [
+          {
+            "citation_id": "00d805d6164e44ff",
+            "claim": "This review supports the following need: matching ceiling cutouts, Jamo 8.5CS, round in-ceiling speakers, pair",
+            "quote": "5\"  3-way JBL speakers.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B003KN2TEY"
+          }
+        ]
+      },
+      {
+        "card_id": "37d04ba613ea44fc",
+        "title": "EDUPLINK Bluetooth Speakers Louder Volume Deep Bass Long Battery Life ip67 Waterproof Charge Out for Outdoor (Red)",
+        "category": "speakers",
+        "price_usd": 69.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "EDUPLINK Bluetooth Speakers Louder Volume Deep Bass Long Battery Life ip67 Waterproof Charge Out for Outdoor (Red) To Parents Gifts for playing old songs in kitchen and Garage. Multi-function M8 Portable Speakers have Operating Modes: 1.Bluetooth Pairing 2. Aux In 3. TF Card Mode. Please Click the \"📞“ Button to witch between \"Bluetooth Pairing\" & \"Aux-In\". Long Battery Life , last 30 hours of playtime, at medium volume and lights off. Portable Speaker, take the EDUPLINK M8 speaker with you anywhere due to its IP67 waterproof and dustproof rating. TWS Stero Sound, you can pair two EDUPLINK M8 Party Boost-compatible speakers together in stereo. Charge Out, built-in powerbank lets you charge your devices anytime. Support 30 days return without reason, 365 days warranty. Brand: EDUPLINK Item model number: M8 Pro Manufacturer: EDUPLINK Model Name: Bluetooth Speakers",
+        "citations": [
+          {
+            "citation_id": "9fb34cbbdf734131",
+            "claim": "This review supports the following need: matching ceiling cutouts, Jamo 8.5CS, round in-ceiling speakers, pair",
+            "quote": "[[VIDEOID:f198fe62ffa067db2450b8de2ae1fc0c]] I've used Eduplink speakers before and as a regular user of various portable speakers I always place them at the top in terms of sound quality, balance and delivery.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B0B6B86R8K"
+          }
+        ]
+      },
+      {
+        "card_id": "be808842d45b4955",
+        "title": "Micca Reference Series R-8C 2-Way in Ceiling in Wall Speaker, 8 Inch Woofer, 1-Inch Pivoting Aluminum Dome Tweeter, Tone Controls, 9.5-Inch Cutout Diameter, Each, White",
+        "category": "speakers",
+        "price_usd": 69.99,
+        "model_or_variant": "B008QQ9SB2",
+        "attributes": {},
+        "product_text": "Micca Reference Series R-8C 2-Way in Ceiling in Wall Speaker, 8 Inch Woofer, 1-Inch Pivoting Aluminum Dome Tweeter, Tone Controls, 9.5-Inch Cutout Diameter, Each, White The Micca Reference Series R-8C in-ceiling speakers deliver amazing high end sound to any room of a home while taking up no valuable space. Easy to install with only basic tools, Micca Reference Series speakers offer a unique rimless low profile design with micro-fine mesh grill for a refined and sophisticated appearance. Robust Design - Durable construction and materials make the Reference Series suitable for use in any room of the house, including family rooms, kitchens, bathrooms, and enclosed patios, providing years of lasting enjoyment. Premium Quality - As a part of the Reference Series, the R-8C uses a premium vented carbon/glass fiber woofer with a concave cap for superior vocal accuracy and clarity. Its fluid cooled 1-inch aluminum dome tweeter is mounted on a unique swivel-bridge for a focused and stable sound stage over a broad listening sweet spot. Individual woofer and tweeter tone switches provide frequency response tailoring to suit the install location. Versatile Application - The Micca Reference Series speakers bring together top materials, adept engineering, and skillful design/tuning to deliver ",
+        "citations": [
+          {
+            "citation_id": "8b9d8095900e49b0",
+            "claim": "This review supports the following need: matching ceiling cutouts, Jamo 8.5CS, round in-ceiling speakers, pair",
+            "quote": " I would suggest looking at these for your Dolby Atmos or other in-ceiling speaker needs.",
+            "claim_scope": "displayed_variant",
+            "displayed_variant": "B008QQ9SB2",
+            "cited_variant": "B008QQ9SB2"
+          },
+          {
+            "citation_id": "e9e93ec709834de4",
+            "claim": "This review supports the following need: matching ceiling cutouts, Jamo 8.5CS, round in-ceiling speakers, pair",
+            "quote": " I’ve had ceiling speakers before that have had little or no bass.",
+            "claim_scope": "displayed_variant",
+            "displayed_variant": "B008QQ9SB2",
+            "cited_variant": "B008QQ9SB2"
+          }
+        ]
+      },
+      {
+        "card_id": "ee5a931a8cb747d6",
+        "title": "6.5” Ceiling Wall Mount Speakers - Pair of 2-Way Midbass Woofer Speaker 1/2'' Polymer Dome Tweeter Flush Design w/ 70Hz-20kHz Frequency Response & 200 Watts Peak Easy Installation - Pyle PDIC61RD",
+        "category": "speakers",
+        "price_usd": 47.82,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "6.5” Ceiling Wall Mount Speakers - Pair of 2-Way Midbass Woofer Speaker 1/2'' Polymer Dome Tweeter Flush Design w/ 70Hz-20kHz Frequency Response & 200 Watts Peak Easy Installation - Pyle PDIC61RD 70Hz - 20kHz FREQUENCY RESPONSE: Pyle 6.5” speaker system has a directable 1/2” polymer dome tweeter and frequency response. This flush mount speaker is pack with exceptional 4-8 ohm impedance rating and impressive 200 watts power handling capability 2-WAY MOUNT SPEAKER: The pair of 6.5” stereo sound speaker has two way of installation: in-wall or in-ceiling flush mount. It has convenient speaker terminals that allow for quick and hassle-free speaker wire connection at any custom installations FLUSH MOUNT DESIGN: A pair of flush mount design midbass stereo sound speaker for simple and easy in-wall / in-ceiling installation. The product features 1'' high temperature voice coil to produce powerful, rich sound or quiet background music 200 WATTS PEAK: Pyle in-wall speaker system were carefully combined to reproduce sound clearly with outstanding responsiveness. It can achieve wide-ranged sound performance speakers secure as well as extending the life of the product EASY INSTALLATION: The product includes cut-out template for easy installation. The measurement for cut-out dimensions 7 7/8'' ",
+        "citations": [
+          {
+            "citation_id": "b7dc13eae237448b",
+            "claim": "This review supports the following need: matching ceiling cutouts, Jamo 8.5CS, round in-ceiling speakers, pair",
+            "quote": "25&#34; ceiling speakers in rooms that were less frequently occupied and only needed ambient music without extreme focus on the sound quality.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B000CHPJAM"
+          },
+          {
+            "citation_id": "558a07f0c822437d",
+            "claim": "This review supports the following need: matching ceiling cutouts, Jamo 8.5CS, round in-ceiling speakers, pair",
+            "quote": "This is an excellent speaker for the money and I put these smaller 5.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B000CHPJAM"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "Q35",
+    "request": "My spare laptop takes a short M.2 SATA drive. Please find the Gamerking 256 GB M.2 2242 SATA SSD for no more than $35.",
+    "query": {
+      "category": "storage",
+      "budget_usd": 35,
+      "budget_op": "lte",
+      "scenario": "short M.2 drive replacement",
+      "must": [],
+      "preferences": [
+        "Gamerking",
+        "256 GB",
+        "M.2 2242",
+        "SATA SSD"
+      ]
+    },
+    "cards": [
+      {
+        "card_id": "4fd47665704346e1",
+        "title": "MOSDART 32GB Metal USB 2.0 Flash Drive 2 Pack FAT32 Thumb Drive with Keychain 32 GB Wateproof Jump Drive 32G Memory Stick for Data Storage and Backup, Titan Gray",
+        "category": "storage",
+        "price_usd": 10.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "MOSDART 32GB Metal USB 2.0 Flash Drive 2 Pack FAT32 Thumb Drive with Keychain 32 GB Wateproof Jump Drive 32G Memory Stick for Data Storage and Backup, Titan Gray Waterproof And Durable: This 32gb flash drive is completely resistant to water, you can dry and use it without a problem if accidentally fall it in into the water. With high-quality metal casing for durability, provides you the reliability as the metal casing provides you protection against dust, water and temprature and shock resistant. Small and Key Chain Design: The thumb drive is so small and handy that you can put it in your pocket or purse, it's also great to have on hand when there is a need for a flash drive. With the built in key ring to help you to attach it to your backpack or wallet and no need to worry it will loose, carrying the data wherever you go. Plenty of Storage For You : You can use the 32gb zip dirve to back up your photos, record good memory videos，listen to music or books in your car, give power point presentations or projects, to make Windows recovery and general files back up...... Broad Compatibility : This 32gb jump drive supports almost all operating systems including Windows Windows 2000/7/8/8.1/10/Vista/XP/2000/ME, Linux and MacOs 10.3 and intel. Compatible with any device with a USB port. ",
+        "citations": [
+          {
+            "citation_id": "6814d9272ab641ec",
+            "claim": "This review supports the following need: short M.2 drive replacement, Gamerking, 256 GB, M.2 2242, SATA SSD",
+            "quote": " The size of this drive is a bit of overkill for that but for the price, you just can't beat the build quality.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B097BVLJGH"
+          },
+          {
+            "citation_id": "83573073554648e8",
+            "claim": "This review supports the following need: short M.2 drive replacement, Gamerking, 256 GB, M.2 2242, SATA SSD",
+            "quote": "These 128 GB and 32 GB 3.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B08BYFYP8R"
+          }
+        ]
+      },
+      {
+        "card_id": "132373db80714561",
+        "title": "Bulk Thumb Drives 256MB Flash Drive Pack of 10 Jump Drives,Small Capacity 256 MB USB 2.0 Memory Stick Multipack Pendrives with Lanyards,Black Portable Swivel Pen Drive for Commercial Gift by FEBNISCTE",
+        "category": "storage",
+        "price_usd": 19.66,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Bulk Thumb Drives 256MB Flash Drive Pack of 10 Jump Drives,Small Capacity 256 MB USB 2.0 Memory Stick Multipack Pendrives with Lanyards,Black Portable Swivel Pen Drive for Commercial Gift by FEBNISCTE Compatibility - Pendrive is USB 2.0 connector and compatible with Windows 7, Windows 8, Windows 10, Vista, XP, 2000, ME, NT Linux and Mac OS,etc. Also compatible to some digital device with a usb 2.0 port. Confidence - Focus quality. Data stick can offer secure, portable storage that you can trust.Store and share your photos, videos and music in a simple and reliable way. Keep your files safe and secure. Convenience - Take it all with you. 360 Degree Spinning Design.The integrated metal swivel cap offers additional protection for usb stick. Sleek and slim design for durability with key ring to prevent loss.Convenient Storage and Portability. Idealism - 10pcs 256MB flash drives. Allows you to segregate music, documents, movies, pictures ,etc. Good gifts for Mom, Dad, Child, friends on Mother's day, Father's Day, Children's day and Christmas Day. Fine choice for advertisement- allow to print LOGOs and advertisement. Note - 256MB usb flash drive is small capacity. They are suitable for storing small files instead of big files. Please confirm the free space you need before buying. Brand",
+        "citations": [
+          {
+            "citation_id": "5823abe80e2046d5",
+            "claim": "This review supports the following need: short M.2 drive replacement, Gamerking, 256 GB, M.2 2242, SATA SSD",
+            "quote": "0 Flash Drive Bulk Pack of 10 - Small Capacity Data Storage Memory Stick Thumb Drives - 128MB - Swivel Pendrive Zip Drive Black Jump Drives by FEB [Personal Computers]",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B00JED5XII"
+          },
+          {
+            "citation_id": "7a371522ba5e4a6a",
+            "claim": "This review supports the following need: short M.2 drive replacement, Gamerking, 256 GB, M.2 2242, SATA SSD",
+            "quote": "These are great drives.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B00JJIWLK6"
+          }
+        ]
+      },
+      {
+        "card_id": "dd7ce40179bb45a0",
+        "title": "Transformer USB Flash Memory Drive 16GB",
+        "category": "storage",
+        "price_usd": 8.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Transformer USB Flash Memory Drive 16GB Premium true capacity 16GB drive; Built in flash drive in a transformer body Supports USB 2.0 and compatible with USB 1.1 Not the original, but exquisitely re-produced transformer 16 GB flash drive. It transforms from flash drive to leopard in seconds. See picture for the incredible display. This is a premium drive features true capacity and reliable storage. Customer's satisfaction is assured with 14 days return money back guarantee and a one year replacement warranty. We are dedicated to fast shipping and customer service. Brand: SEA TECH Color: Black Item model number: 4328527482 Manufacturer: HWD",
+        "citations": [
+          {
+            "citation_id": "5f7586170ee741a5",
+            "claim": "This review supports the following need: short M.2 drive replacement, Gamerking, 256 GB, M.2 2242, SATA SSD",
+            "quote": "&#34; It's just a thumb drive, does what thumb drives do...",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B0057XCUXK"
+          }
+        ]
+      },
+      {
+        "card_id": "34175d5dffbe4ca9",
+        "title": "Gamerking SSD M.2 2242 256GB NGFF Internal Solid State Drive High Performance Hard Drive for Desktop Laptop SATA III 6Gb/s M2 SSD 240gb 250gb 256gb (256GB, M.2 2242)",
+        "category": "storage",
+        "price_usd": 33.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Gamerking SSD M.2 2242 256GB NGFF Internal Solid State Drive High Performance Hard Drive for Desktop Laptop SATA III 6Gb/s M2 SSD 240gb 250gb 256gb (256GB, M.2 2242) 【Latest generation of 3D NAND flash】SSD overcomes the technical barriers of 2D NAND with the latest generation of 3D NAND flash, increasing overall capacity, performance and reliability. Unlike 2D planar flash, 3D NAND increases storage capacity by stacking cells in the vertical direction. Not only does it provide better performance and durability, but it also breaks through the technical limitations of planar chips. 【Gamerking SSD is four times faster than the traditional hard drive.】 Its excellent performance and read/write speed not only allow fast boot/shutdown time but also speed up the response time of all applications, so consumers can enjoy the high-speed performance immediately after the upgrade. The lightweight and zero hassle advantage make it the best product to replace the traditional hard drive. 【Gamerking SSD supports Windows TRIM optimization command.】Which is able to release free blocks, allowing an operating system to use them later immediately when writing data. The optimized access control technology of NCQ can speed up the transfer and write performance of the SSD, and effectively reduces perform",
+        "citations": []
+      },
+      {
+        "card_id": "a5689676ef754bb1",
+        "title": "Kepmem 16GB Flash Drive Bulk 10 Pack Thumb Drive Swivel USB Drive Metal Memory Stick Portable 16 GB USB Stick 16 Giga Pendrive Blue Jump Drive High Speed Zip Drive for Office Data Storage",
+        "category": "storage",
+        "price_usd": 26.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Kepmem 16GB Flash Drive Bulk 10 Pack Thumb Drive Swivel USB Drive Metal Memory Stick Portable 16 GB USB Stick 16 Giga Pendrive Blue Jump Drive High Speed Zip Drive for Office Data Storage 📢【Total 160GB Capacity】Including 10 pack blue thumb drives 16gb, total 160gb. With 10 pieces free lanyards so the usb drive can be carried conveniently. Different flash drives can help you to store different files. Easy to identify. 🔺Standard system is FAT32 system. Reformatting method: connect to the computer - click the right bottom and select format - click Start - done. Recommended format the drives as exFAT or NTFS when you transfer files larger than 4GB. 📢【Plug and Play, Storage Freedom】No need to install any software. Plug into the USB port of computer or other devices, then use it! Portable 16 Giga USB stick is suitable for storing, transferring and sharing digital data for work, school, business, daily usage or traveling. Such as music, photos, personal and documents, movies, pictures, books, programs, presentations, designs etc. Upload files efficiently in office, in family, in events, to clients, to friends, and between machines. 📢【Reliable Universal Drives with LED Indicator】Kepmem swivel USB 16 GB flash drive support Windows 7/8/10/Vista/XP/Unix/2000/98/ME/NT Linux/Mac OS, etc. Comp",
+        "citations": [
+          {
+            "citation_id": "afd724d005a44862",
+            "claim": "This review supports the following need: short M.2 drive replacement, Gamerking, 256 GB, M.2 2242, SATA SSD",
+            "quote": " 10 32GB drives, wow!",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B07HCH26MC"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "Q11",
+    "request": "Please find Samsung Galaxy Buds Pro in Phantom Black, international version, with the wireless charging case included. Up to $140 is fine.",
+    "query": {
+      "category": "earbuds",
+      "budget_usd": 140,
+      "budget_op": "lte",
+      "scenario": "Galaxy Buds Pro purchase",
+      "must": [],
+      "preferences": [
+        "Samsung Galaxy Buds Pro",
+        "Phantom Black",
+        "international version",
+        "wireless charging case included"
+      ]
+    },
+    "cards": [
+      {
+        "card_id": "feacf6af90944868",
+        "title": "Tempo 30 Wireless Earbuds for Small Ears Women and Men, Black Bluetooth Earbuds for Small Ear Canals, Loud Bass Ear Buds Wireless Bluetooth Earbuds for iPhone, Android Earbuds Wireless Bluetooth Mic",
+        "category": "earbuds",
+        "price_usd": 49.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Tempo 30 Wireless Earbuds for Small Ears Women and Men, Black Bluetooth Earbuds for Small Ear Canals, Loud Bass Ear Buds Wireless Bluetooth Earbuds for iPhone, Android Earbuds Wireless Bluetooth Mic [Best Wireless Ear buds for Small Ears] We include 6 sizes of ear-tips with these small earbuds, so the Tempo 30’s can fit even the smallest and largest ear openings comfortably. The tiny earbud case can easily fit into the smallest pockets [Extra Bass Mode] Easily switch to bass mode to give yourself the boost you need to finish an intense workout. Bass mode cranks the bass loud while preventing any distortion. When you don’t want heavy bass, switch to Back Bay’s Signature sound [Fully Sweatproof + Water Resistant] Full IPX-7 rated waterproofing allows you to go for runs in the rain and snow. Sweat all you want, the true wireless earbud won’t fall out while you are running or jogging! [NOTE: Not designed for swimming] [32 Hours of Battery Life] Long battery life! The wireless earpods can play music for 8 hours strought, and the charging case holds 24 more hours of playtime. A single charge of the rechargeable charging case with a USB-C can power 30 total hours [Dual Microphones] With these cordless earpods for iPhone and Android take cordless calls. The true wireless earbuds bluetoot",
+        "citations": [
+          {
+            "citation_id": "6960469fd2e24bbe",
+            "claim": "This review supports the following need: Galaxy Buds Pro purchase, Samsung Galaxy Buds Pro, Phantom Black, international version, wireless charging case included",
+            "quote": "the bass sounds good with Thetrse earbuds .",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B09DLF7DQY"
+          },
+          {
+            "citation_id": "ac101f696d1245ce",
+            "claim": "This review supports the following need: Galaxy Buds Pro purchase, Samsung Galaxy Buds Pro, Phantom Black, international version, wireless charging case included",
+            "quote": " Picture 1 shows the full set which I received with 6 extra pair of silicone eartips (deep and 1/2 height) and a USB A to C cable to charge the case.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B09DLF7DQY"
+          }
+        ]
+      },
+      {
+        "card_id": "c6662a069fc74dd2",
+        "title": "Samsung Galaxy Buds Pro, True Wireless Earbuds w/Active Noise Cancelling (Wireless Charging Case Included), Phantom Black (International Version)",
+        "category": "earbuds",
+        "price_usd": 139.0,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Samsung Galaxy Buds Pro, True Wireless Earbuds w/Active Noise Cancelling (Wireless Charging Case Included), Phantom Black (International Version) Intelligent Active Noise Cancellation: ANC & Bixby voice wake-up ON 4.5/16 hours, ANC or Bixby voice wake-up ON 5/18 hours, ANC & Bixby voice wake-up OFF 8/28 hours High Quality Sound: Feel the rush of your favorite music with 2-way speakers by AKG, an 11-mm woofer and 6.5-mm tweeter built into every earbud. Water Resistant: Water won’t ruin your best jams while giving the dog a bath or washing the car thanks to IPX7 water resistance that even protects from immersion up to 3 feet deep for 30 minutes. Compatibility: Android 7.0 & up, 1.5GB & up, Bluetooth v5.0, Touch Music Control, Long-lasting Battery: 5-18 hours, AKG powered, Wireless Charge Support International Model - No Warranty in the US. IPX7 Splash resistant, but are NOT Waterproof. Does not include a Charging cube. Tune in without tuning out with Active Noise Cancellation: Block out unwanted noise, let in what’s important or amplify the smallest details—all with a single tap. Studio quality without the studio - Experience the highs, mids and lows in your sound: Feel the rush of your favorite music with 2-way speakers by AKG, an 11-mm woofer and 6.5-mm tweeter built into every e",
+        "citations": [
+          {
+            "citation_id": "1d0b812660be44a4",
+            "claim": "This review supports the following need: Galaxy Buds Pro purchase, Samsung Galaxy Buds Pro, Phantom Black, international version, wireless charging case included",
+            "quote": "  As soon as I switch to plug-in buds, everything works just fine.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B08WWRYM92"
+          }
+        ]
+      },
+      {
+        "card_id": "a8a8176cd0234f55",
+        "title": "ZIUTY Wireless Earbuds, Bluetooth 5.3 Headphones 50H Playtime with LED Digital Display Charging Case, IPX5 Waterproof Earphones with Mic for Android iOS Cell Phone Computer Laptop Sports (White)",
+        "category": "earbuds",
+        "price_usd": 19.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "ZIUTY Wireless Earbuds, Bluetooth 5.3 Headphones 50H Playtime with LED Digital Display Charging Case, IPX5 Waterproof Earphones with Mic for Android iOS Cell Phone Computer Laptop Sports (White) LED Digital Display & 50H Play Time - The digital LED power display on the outside of the case facilitates easily manage of power, and the 400mAh battery capacity of the charging case provides five full charges for both 40mAh earbuds, each lasting play to five hours on a single charge. hence by taking turns, ZIUTY wireless ear buds can keep up with your rhythm for 50 hours long. Leading Bluetooth Technology - Featuring advanced Bluetooth V5.3 technology, headphones greatly improves transmission speed and reduces sound signal loss, providing you with a stable and low latency listening experience within 15 meters range. Immersive Sound and Clear Calls - True wireless headphones offer superior full-bodied sound quality. immersing yourself in a concert-like three-dimensional soundstage effect whether you're at the gym, office, bus, or home. Each earbud has a built-in microphone for phone calls. IPX5 Waterproof - Made of carefully selected premium nano-materials to prevent the wireless earbuds from being damaged by sweat. IPX5 waterproof wireless earbuds enable you easily control the pace whil",
+        "citations": [
+          {
+            "citation_id": "b4cfee5914074b6d",
+            "claim": "This review supports the following need: Galaxy Buds Pro purchase, Samsung Galaxy Buds Pro, Phantom Black, international version, wireless charging case included",
+            "quote": "Case is broken, earbuds now useless.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B0B9RJ68BV"
+          },
+          {
+            "citation_id": "aab08ab93bc04ba3",
+            "claim": "This review supports the following need: Galaxy Buds Pro purchase, Samsung Galaxy Buds Pro, Phantom Black, international version, wireless charging case included",
+            "quote": "ZIUTY Wireless Earbuds is ordered.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B0B9RJ68BV"
+          }
+        ]
+      },
+      {
+        "card_id": "97be196ee7ae43b6",
+        "title": "JLab Audio JBuds Pro Bluetooth Wireless Signature Earbuds | Titanium 10mm Drivers | 6-Hour Battery Life | Music Controls | Noise Isolation | Bluetooth 4.1 Extra Gel Tips and Cush Fins | Black/Purple",
+        "category": "earbuds",
+        "price_usd": 19.87,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "JLab Audio JBuds Pro Bluetooth Wireless Signature Earbuds | Titanium 10mm Drivers | 6-Hour Battery Life | Music Controls | Noise Isolation | Bluetooth 4.1 Extra Gel Tips and Cush Fins | Black/Purple PREMIUM SOUND QUALITY: These earbuds use 10 mm sound drivers to deliver full range audio with deep bass all in a compact size. The design of the JBuds Pro helps block out ambient sounds so that you can listen to your music/video’s comfortability in public places such as trains and buses. 6-HOUR PLAYTIME: Keep your music hassle-free by wirelessly linking your Bluetooth enabled device and streaming from up to 30 feet away. With up to 6 hours Bluetooth playtime of mind-blowing sound that’ll leave you with good vibes all day long. COMFORTABLE FIT: The earbuds fit perfectly in your ears and provide a comfortable listening experience you can use all day. 3 soft silicone gel tips provide a super comfortable, noise-reducing fit and 2 Cush Fins guarantee a perfect fit. TAKE CONTROL: The JBuds Pro are built with and in-line remote and microphone, so you can control the volume, skip tracks, activate Siri, Google Assistant and answering or hanging up calls all without taking out your phone. TWO YEAR WARRANTY/30 DAY GUARANTEE -We are so sure you’ll be happy with your purchase that we offer a “30-D",
+        "citations": [
+          {
+            "citation_id": "ce2e6e41da6249df",
+            "claim": "This review supports the following need: Galaxy Buds Pro purchase, Samsung Galaxy Buds Pro, Phantom Black, international version, wireless charging case included",
+            "quote": "I am using Samsung Uflex wireless earphones and I bought as a gift.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B071F1MPQF"
+          }
+        ]
+      },
+      {
+        "card_id": "adf72e13369d4c32",
+        "title": "Samsung Galaxy Buds Pro True Wireless Earbud Headphones - Phantom Violet (Renewed)",
+        "category": "earbuds",
+        "price_usd": 94.97,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Samsung Galaxy Buds Pro True Wireless Earbud Headphones - Phantom Violet (Renewed) Intelligent Active Noise Cancellation: ANC & Bixby voice wake-up ON 4.5/16 hours, ANC or Bixby voice wake-up ON 5/18 hours, ANC & Bixby voice wake-up OFF 8/28 hours High Quality Sound: Feel the rush of your favorite music with 2-way speakers by AKG, an 11-mm woofer and 6.5-mm tweeter built into every earbud. Water Resistant: Water won’t ruin your best jams while giving the dog a bath or washing the car thanks to IPX7 water resistance that even protects from immersion up to 3 feet deep for 30 minutes. Compatibility: Android 7.0 & up, 1.5GB & up, Bluetooth v5.0, Touch Music Control, Long-lasting Battery: 5-18 hours, AKG powered, Wireless Charge Support International Model - No Warranty in the US. IPX7 Splash resistant, but are NOT Waterproof. Does not include a Charging cube. This pre-owned or refurbished product has been professionally inspected and tested to work and look like new. How a product becomes part of Amazon Renewed, your destination for pre-owned, refurbished products: A customer buys a new product and returns it or trades it in for a newer or different model. That product is inspected and tested to work and look like new by Amazon-qualified suppliers. Then, the product is sold as an Ama",
+        "citations": [
+          {
+            "citation_id": "87a201c0e0d34e4f",
+            "claim": "This review supports the following need: Galaxy Buds Pro purchase, Samsung Galaxy Buds Pro, Phantom Black, international version, wireless charging case included",
+            "quote": " I like the Pro slightly better than the Pro 2 which is too aggressive in noise cancelling.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B0948F6ZXT"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "Q26",
+    "request": "I run calls from borrowed meeting rooms. I'd like a portable Bluetooth speakerphone that works with a PC and a mobile phone for under $135.",
+    "query": {
+      "category": "speakers",
+      "budget_usd": 135,
+      "budget_op": "lt",
+      "scenario": "portable conference calls",
+      "must": [],
+      "preferences": [
+        "portable Bluetooth speakerphone",
+        "PC and mobile support"
+      ]
+    },
+    "cards": [
+      {
+        "card_id": "accb205112d94642",
+        "title": "INSMY Retro Bluetooth Speaker, 20W Portable Wood Home Audio Super Bass Stereo with Subwoofer, Bluetooth 5.0 24H Playtime Support TF Card Aux Wireless Bookshelf Speaker for Party (Beige)",
+        "category": "speakers",
+        "price_usd": 65.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "INSMY Retro Bluetooth Speaker, 20W Portable Wood Home Audio Super Bass Stereo with Subwoofer, Bluetooth 5.0 24H Playtime Support TF Card Aux Wireless Bookshelf Speaker for Party (Beige) 【SUPERIOR SOUND POWERFUL BASS】INSMY mini home audio 20W output 2 drives 1 passive radiator to bring you stereo impressive Hi-Fi quality. Dive into super bass sound when party time or movie. Full the massive room without question. 【UP TO 24 HOURS BATTERY LIFE PER CHARGE】Built-in 4400mAh rechargeable battery supports up to 24 hours of playtime playing at 50% volume under a full charge. Recharge in 4 hours with the Type C cable. 【BLUETOOTH 5.0 QUICK TO PAIR & Built-in MIC】Bluetooth 5.0 version brings you faster and stabler signal transmission in 2X speed than the 4.2 version. Connection range about 100ft. The INSMY wireless speaker has a built-in microphone for use as a speakerphone. You can answer your calls by pressing the PLAY button when your phone is paired. 【STEREO SOUND WITH TWO SPEAKERS】Get more epic stereo sound? Pair 2 INSMY M10S Bluetooth speakers to bring 40W Hi-fi sound surround the party. Use a pair as rear home theater surrounds. 【BRILLIANT SOUND FOR EVERY ROOM】INSMY portable Bluetooth speaker is crafted with a bamboo face and Rewind Fabric. The compact design fits just about any space",
+        "citations": [
+          {
+            "citation_id": "1290e3d8afa145cf",
+            "claim": "This review supports the following need: portable conference calls, portable Bluetooth speakerphone, PC and mobile support",
+            "quote": " Bluetooth pairing was simple,.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B088B7BD6Z"
+          }
+        ]
+      },
+      {
+        "card_id": "17fe48ca108e43c5",
+        "title": "comiso Portable Bluetooth Speaker, Waterproof Small Wireless Shower Speaker IPX5, 360 HD Loud Sound, Stereo Pairing, 12H Playtime, Mini Pocket Size Built in Mic Support TF Card for Travel Outdoors",
+        "category": "speakers",
+        "price_usd": 23.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "comiso Portable Bluetooth Speaker, Waterproof Small Wireless Shower Speaker IPX5, 360 HD Loud Sound, Stereo Pairing, 12H Playtime, Mini Pocket Size Built in Mic Support TF Card for Travel Outdoors OMNIDIRECTIONAL SOUND IN A SMALL PACKAGE: x26m small speakers are designed to deliver balanced, detailed sound in a 360° radius. A built-in amplifier powers the speaker for full sound. It offers a rich sound and an enhanced bass that goes far beyond its size. SMALL ULRTRA-PORTABLE DESIGN : This portable mini speaker is under 6 ounces, 3 inches tall, 2 inches diameter with a cylindrically design. Get powerful bass audio squeezed into something smaller than a coffee cup. Pockect handheld size and detachable hook is perfect for travel, hiking,even office desktop. PAIR TWO SPEAKERS FOR STEREO SOUND: For an immersive music and media experience, you can connect two x26m mini portable speakers to set up stereo sound. Easy click to operate without hassle. WEATHER RESISTANCE DUSTPROOF WATERPROOF(IPX5) : There is no need to worry about the weather or household mishaps. This waterproof speaker is protected by ipx5 rating. Great for outdoors sports, hiking backpack, golf cart and kids using. Or just listen worry-free in the bathroom and kitchen! WIRELESS BLUETOOTH STREAMING, TF CARD SUPPORT: Wirele",
+        "citations": [
+          {
+            "citation_id": "c6be1a46462e4d51",
+            "claim": "This review supports the following need: portable conference calls, portable Bluetooth speakerphone, PC and mobile support",
+            "quote": "Love This Bluetooth Speaker, Small Package with BIG Sound",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B08CC3D4NS"
+          }
+        ]
+      },
+      {
+        "card_id": "68af9d9a7ebd49bf",
+        "title": "DOSS Bluetooth Speaker, SoundBox Pro+ Wireless Bluetooth Speaker with 24W Impressive Sound, Booming Bass, IPX6 Waterproof, 15Hrs Playtime, Wireless Stereo Pairing, Mixed Colors Lights, 66 FT- Green",
+        "category": "speakers",
+        "price_usd": 89.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "DOSS Bluetooth Speaker, SoundBox Pro+ Wireless Bluetooth Speaker with 24W Impressive Sound, Booming Bass, IPX6 Waterproof, 15Hrs Playtime, Wireless Stereo Pairing, Mixed Colors Lights, 66 FT- Green Brilliant Sound: Two full-range drivers and dual passive radiators produce 24W incredible sound with booming bass, tight mids, and crystal clear highs without distortion at any volume. Overwhelming Bass: Make the bass richer and volume louder via a single press of a button. Feel the deep low ends to hit every note. Wireless Stereo Pairing: Connect 2 SoundBox Pro+ wireless speakers via a single device for expansive stereo sound and double the volume. Boom your backyard, barbeque, or patio parties to exhilarating. Beat-Driven Party Lights: The mixed colors flashing lights that sync to the beat including line lights and a speaker light to create a pulsing light show for any song. Turn up the party vibe with led lighting. Extended playtime: Built-in a rechargeable lithium-ion battery, this portable bluetooth speaker plays seamless music up to 15 hours at 50% volume without light.(battery life will vary with use, settings, and environmental conditions) Be Entertained More: With the built-in microphone, take conference calls or friend group chats from the Bluetooth speaker. Compatible with m",
+        "citations": [
+          {
+            "citation_id": "b1b1836c28c640da",
+            "claim": "This review supports the following need: portable conference calls, portable Bluetooth speakerphone, PC and mobile support",
+            "quote": "  I would recommend this portable Bluetooth speaker.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B07W7442RZ"
+          }
+        ]
+      },
+      {
+        "card_id": "937ef9aee0704717",
+        "title": "Altec Lansing Mini H2O - Waterproof Bluetooth Speaker, IP67 Certified & Floats in Water, Compact & Portable Speaker for Hiking, Camping, Pool, and Beach",
+        "category": "speakers",
+        "price_usd": 25.35,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Altec Lansing Mini H2O - Waterproof Bluetooth Speaker, IP67 Certified & Floats in Water, Compact & Portable Speaker for Hiking, Camping, Pool, and Beach COMPACT & LOUD: Our compact and portable bluetooth speakers are designed to deliver clear and loud audio with just the right highs and lows, making them the perfect companion for all your outdoor trips, travels, and adventures. WATERPROOF & FLOATS: This outdoor speaker is IP67 waterproof certified and floats to provide just the right fit for the beach, pool, boat, camping, tailgating, and any other outdoor activities you have in mind. READY FOR TRAVEL: Thanks to the lightweight and sturdy build coupled with the compact design, you can easily carry this outdoor bluetooth speaker with you anywhere you go. It’s designed with a carabiner clip so you can play music while keeping keep your hands empty when traveling. 6 HOURS OF PLAYTIME: These portable bluetooth speakers are USB rechargeable (cable included) and provide up to 6 hours of use on a full charge. The waterproof speaker maintains a stable connection for up to 30 feet for indoor and outdoor entertainment. SUITABLE FOR MOST DEVICES: Our waterproof bluetooth speakers are compatible with iPhone, iPod, tablets, Samsung Galaxy, and many other devices. They can easily be carried in",
+        "citations": [
+          {
+            "citation_id": "089b0b22a8104eda",
+            "claim": "This review supports the following need: portable conference calls, portable Bluetooth speakerphone, PC and mobile support",
+            "quote": "Love love the size of this portable Bluetooth speaker.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B013XJLCGU"
+          }
+        ]
+      },
+      {
+        "card_id": "5ac121d21bcb4b56",
+        "title": "LENRUE Portable Wireless Bluetooth Speaker with Built-in-Mic,Handsfree Call,AUX Line,TF Card for iPhone Ipad Android Smartphone and More (Grey)",
+        "category": "speakers",
+        "price_usd": 17.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "LENRUE Portable Wireless Bluetooth Speaker with Built-in-Mic,Handsfree Call,AUX Line,TF Card for iPhone Ipad Android Smartphone and More (Grey) 【INCREDIBLE BATTERY LIFE】 :5 hour / 60-song playtime powered by a built-in high capacity Li-ion battery and Lenrue's industry-leading power management technology. 【Various Output Mode】: The bluetooth speaker supports bluetooth connection,3.5mm AUX cable and high capacity TF card.You can enjoy music for multiple connection ways. 【Volume Control】: Long press the \"+\" button to make the volume up. Lone press the \"-\" button to make the volume down. 【Portable and Wide Range Support】 :Small size and lightweight,2.7*2.7*1.8 Inch,200g;33 ft Wireless Range Support.You can enjoy music with this small wireless bluetooth speaker outdoor. 【BLUETOOTH 4.1 TECHNOLOGY】: Compatible with all Bluetooth-enabled devices, echo dot. Instantly connect to your smartphone or tablet from up to 33 feet away. SoundCore reconnects automatically to the last device used. Built-in mic for hands-free calls. Brand: LENRUE Item model number: A2 Manufacturer: LENRUE Model Name: A2",
+        "citations": [
+          {
+            "citation_id": "112839edc9d44c23",
+            "claim": "This review supports the following need: portable conference calls, portable Bluetooth speakerphone, PC and mobile support",
+            "quote": "It's a lovely purchase as I needed a speaker for all my devices that may use bluetooth.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B071WYXY6B"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "Q05",
+    "request": "Find the blue JVC HASR185A fold-flat on-ear headphones with a microphone. My limit is under $18.",
+    "query": {
+      "category": "headphones",
+      "budget_usd": 18,
+      "budget_op": "lt",
+      "scenario": "JVC HASR185A purchase",
+      "must": [],
+      "preferences": [
+        "JVC HASR185A",
+        "blue",
+        "fold-flat",
+        "microphone"
+      ]
+    },
+    "cards": [
+      {
+        "card_id": "31298dcdfef64639",
+        "title": "iRAG J01 Kids Headphones Foldable Stereo Tangle-Free 5ft Long Cord 3.5mm Jack Plug in Wired On-Ear Headset for Children/Teens/Boys/Girls/iPad/School/Kindle/Travel/Plane/Tablet (Lavender)",
+        "category": "headphones",
+        "price_usd": 13.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "iRAG J01 Kids Headphones Foldable Stereo Tangle-Free 5ft Long Cord 3.5mm Jack Plug in Wired On-Ear Headset for Children/Teens/Boys/Girls/iPad/School/Kindle/Travel/Plane/Tablet (Lavender) 24-Month Hassle-Free Warranty, Easy to Reach Customer Service. Designed for kids ages 3 to 16, little or older kids, girls, boys, children, toddlers, home/online school, training, long plane or car rides. On-ear headphones have padded soft cushions with a semi-gloss finish for a comfortable fit. The headband is adjustable and flexible to fit most head sizes. The headphones can also be folded in, making it small and compact for easy storage. The cord is a 5 feet long durable nylon braided cable that prevents tangling. There is no microphone, remote or volume control on these headphones but you can still speak into the device's mic that you are plugged into. The receiving end will hear you through the device mic's. Kid-friendly and easy plug in. Compatible with all devices that have a 3.5mm audio port such as smartphones, Chromebooks, iPads, tablets, computers, laptops, Kindle, all Amazon Fire. For Apple iPhones 7 and above, iPad Pro 11 and 12.9 year 2020 models, you will need a lightning to 3.5mm jack adapter. Not Bluetooth headphones. Brand: IRAG Color: Lavender Form Factor: On Ear Item model num",
+        "citations": [
+          {
+            "citation_id": "8e4d00d7f13244d0",
+            "claim": "This review supports the following need: JVC HASR185A purchase, JVC HASR185A, blue, fold-flat, microphone",
+            "quote": "My daughter loves her headphones",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B07TK2XCBX"
+          }
+        ]
+      },
+      {
+        "card_id": "201251bff18945b2",
+        "title": "WINONLY Sleep Headphones Wireless Bluetooth Headband - Valentines Day Gifts for Him Upgrade Soft Eye Mask for Sleeping Long Time Play Music Sport Headbands for Workout Running Yoga Unique for Men",
+        "category": "headphones",
+        "price_usd": 16.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "WINONLY Sleep Headphones Wireless Bluetooth Headband - Valentines Day Gifts for Him Upgrade Soft Eye Mask for Sleeping Long Time Play Music Sport Headbands for Workout Running Yoga Unique for Men Top Value from Editional Recommended [Multipurpose Bluetooth Headband Sleep Headphones] - Sleep Headphones & Sleep Eye Mask & Sports Headband 3 in 1. WINONLY Bluetooth headband allows you to listen to your music without having to additional headphones and protects you from being disturbed by your messy hair and sweat. Built-in microphone to let you won't miss any callings. Perfect for sports running yoga office airplane rest & most activities. Even if no play music, the eye cover is comfortable enough to sleep in any position [Longer Playtime and High-quality Playback] - WINONLY sleep headphones offer an upgraded USB chargeable battery, charging about 2-2.5H providing up to 12H playing time. Quality chip sets ensure clear sound and lossless music even if the headphones are in sports. There are built-in microphones and volume control buttons that enable users to answer hands-free phone calls and handle previous/next songs without having to use the phone. WINONLY Bluetooth headband brings you peaceful sleep all night [Super Comfy Soft & Breathable Headband] - WINONLY Bluetooth Headband sle",
+        "citations": [
+          {
+            "citation_id": "892323b7bc594e04",
+            "claim": "This review supports the following need: JVC HASR185A purchase, JVC HASR185A, blue, fold-flat, microphone",
+            "quote": "I wanted some headphones that were flat and wouldn't hurt my ears or fall out and get lost while I was trying to go to sleep.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B07QLF7WHZ"
+          }
+        ]
+      },
+      {
+        "card_id": "2a00432e09d04cdb",
+        "title": "JVC Lightweight Flat Foldable On Ear Colorful Lightweight Foldable Headband with Mic, Blue (HASR185A)",
+        "category": "headphones",
+        "price_usd": 16.93,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "JVC Lightweight Flat Foldable On Ear Colorful Lightweight Foldable Headband with Mic, Blue (HASR185A) 1-button remote and mic for iPhone / iPod / iPad / Android / Blackberry High quality sound reproduction with 30mm Neodymium driver unit Powerful deep bass achieved with Dynamic Bass Port 2-way foldable (flat & compact) design for compact portability Lightweight design for comfortable long period of use.Connectivity technology : Wired Wired colorful headband on-ear headphones, Blue, Flat-foldable design for ease of portability, in-line mic and remote, powerful bass Brand: JVC Color: Blue Form Factor: On Ear Item model number: HASR185A Manufacturer: JVCKENWOOD USA Corporation Model Name: HASR185A",
+        "citations": [
+          {
+            "citation_id": "dcd6bbd096534a64",
+            "claim": "This review supports the following need: JVC HASR185A purchase, JVC HASR185A, blue, fold-flat, microphone",
+            "quote": " They fold flat.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B00LG9JAXM"
+          },
+          {
+            "citation_id": "0169c46da58442e3",
+            "claim": "This review supports the following need: JVC HASR185A purchase, JVC HASR185A, blue, fold-flat, microphone",
+            "quote": "My daughter needs headphones with her for use with her chromebook at school.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B00LG9JAXM"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "Q31",
+    "request": "I move project files between USB-C laptops and want a pocket-sized 1 TB external SSD. Can you find one for under $60?",
+    "query": {
+      "category": "storage",
+      "budget_usd": 60,
+      "budget_op": "lt",
+      "scenario": "portable project storage",
+      "must": [],
+      "preferences": [
+        "portable external SSD",
+        "1 TB",
+        "USB-C"
+      ]
+    },
+    "cards": [
+      {
+        "card_id": "62a6b37d30644b20",
+        "title": "Timetec 1TB Portable External SSD USB3.2 Gen2 Type C Up to 550MB/s Ultra-Light Aluminum Mini External Solid State Drive with USB C to A Cable/USB A to C Adapter for Desktops/Laptop/Mac/Mobile - Black",
+        "category": "storage",
+        "price_usd": 51.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Timetec 1TB Portable External SSD USB3.2 Gen2 Type C Up to 550MB/s Ultra-Light Aluminum Mini External Solid State Drive with USB C to A Cable/USB A to C Adapter for Desktops/Laptop/Mac/Mobile - Black External SSD has breakthrough Read and Write Speeds: Sequential Read Speed up to 550MB/s and Write Speed up to 500MB/s, saving time on transferring / loading videos, photos, and games. This high-speed External Solid State Drive uses the fast USB 3.2 Gen2, backward compatible with USB 3.0, USB 2.0. Please note that a USB 3.2 port is required in order to reach USB 3.2 performance. This external SSD is made of Aluminum material, which provides the shock resistance pressure resistance. Unstated elegant design with USB 3.2 Gen2 6Gbps built-in 1TB 3D NAND Flash SSD, Size 3.94\" x 1.54\" x 0.34\" (100mm x 39mm x 8.6mm) and weight 3.3oz (0.22lb), which is easy to put it in briefcase, backpack or carrying bag. This external SSD is compatible with Windows / Mac OS / Linux / Android systems, supports all devices with USB Type-C / Type A port, including PC / Laptop / Tablet / Android Phones / TV / Gaming Consoles. Included Contents: 1* Portable Solid State Drive, 1* USB Type-C to Type-A Cable, 1* USB Type-A to Type-C Adapter; Three years limited warranty with free technical support service. Brand: ",
+        "citations": [
+          {
+            "citation_id": "59eb990865704f7f",
+            "claim": "This review supports the following need: portable project storage, portable external SSD, 1 TB, USB-C",
+            "quote": "<br /><br />Yet the PC didn’t come with much storage so I picked this SSD up to give them a little more.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B0B8TFCP51"
+          }
+        ]
+      },
+      {
+        "card_id": "a084915758eb4916",
+        "title": "TEAMGROUP C162 128GB USB 3.2 Gen 1 USB 3.1/3.0 Mini Fits Metal Read 140MB/s Flash Thumb Drive External Data Storage Memory Stick Compatible with Computer/Laptop Black TC1623128GB01",
+        "category": "storage",
+        "price_usd": 11.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "TEAMGROUP C162 128GB USB 3.2 Gen 1 USB 3.1/3.0 Mini Fits Metal Read 140MB/s Flash Thumb Drive External Data Storage Memory Stick Compatible with Computer/Laptop Black TC1623128GB01 Design with a combination of cold metal and minimalist colors Ergonomic structure design at both sides of the bottom for easier, more comfortable use High quality and tough Zinc Alloy material. Capless design eliminates the problem of losing the cap Unibody design and COB assembly process technology offer excellent capabilities of waterproof, dustproof and shockproof Lifetime warranty. Free Technical Support and Customer Service on TEAMGROUP official website. Brand: TEAMGROUP Color: C162 Secret Agent Item model number: TC1623128GB01 Manufacturer: TEAMGROUP",
+        "citations": [
+          {
+            "citation_id": "712b53baec7b4ce8",
+            "claim": "This review supports the following need: portable project storage, portable external SSD, 1 TB, USB-C",
+            "quote": "  If you need a cheap drive that is also fast, look no further than TEAMGROUP's Model C162 USB drives!",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B0742DGS6L"
+          }
+        ]
+      },
+      {
+        "card_id": "88a4d27c9b624c5f",
+        "title": "UnionSine 250GB 2.5\" Ultra Slim Portable External Hard Drive HDD-USB 3.0 for PC, Mac, Laptop, PS4, Xbox one,Xbox 360-HD-006-(Black)",
+        "category": "storage",
+        "price_usd": 25.49,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "UnionSine 250GB 2.5\" Ultra Slim Portable External Hard Drive HDD-USB 3.0 for PC, Mac, Laptop, PS4, Xbox one,Xbox 360-HD-006-(Black) 【Ultra-Fast Data Transfers 】- The external hard drive works with the USB 3.0 thickened copper core cable to provide super fast transfer speed. The theoretical read speed is as high as 125MB/s-137MB/s, and the write speed is as high as 103MB/s. 【Ultra-thin and quiet】-The motherboard adopts JMicron 578 noise-free solution, giving you a quiet working environment. Lightweight and portable size designed to fit in your pocket for easy portability. 【Compatibility】Compatible with PS4/xbox one/Windows/Linux/Mac/Android / stable and fast loading on game consoles no difference from fast transmission when using on PC 【Plug and Play】 - With no software to install, just plug it in and the drive is ready to use.The hard disk chip is wrapped with an aluminum anti-interference layer to increase heat dissipation and protect data 【Double anti-interference】-The external hard drive chip adds a signal shielding layer, the transmission speed of the hard disk will be faster than other hard disks, stable and undisturbed 【What You Get 】- 1 x Portable Hard Drive, 1 x USB 3.0 Cable, 1 x User Manual, Gift-type shell packaging ,Three-year manufacturer's warranty and free technica",
+        "citations": [
+          {
+            "citation_id": "310587d5a0d24ceb",
+            "claim": "This review supports the following need: portable project storage, portable external SSD, 1 TB, USB-C",
+            "quote": " and it’s very portable.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B08ZJS1W37"
+          },
+          {
+            "citation_id": "545bcdd3bd8d44dc",
+            "claim": "This review supports the following need: portable project storage, portable external SSD, 1 TB, USB-C",
+            "quote": "This external drive is great!",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B08ZJS1W37"
+          }
+        ]
+      },
+      {
+        "card_id": "43c44fb95b6940fe",
+        "title": "Bulk Thumb Drives 256MB Flash Drive Pack of 10 Jump Drives,Small Capacity 256 MB USB 2.0 Memory Stick Multipack Pendrives with Lanyards,Black Portable Swivel Pen Drive for Commercial Gift by FEBNISCTE",
+        "category": "storage",
+        "price_usd": 19.66,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Bulk Thumb Drives 256MB Flash Drive Pack of 10 Jump Drives,Small Capacity 256 MB USB 2.0 Memory Stick Multipack Pendrives with Lanyards,Black Portable Swivel Pen Drive for Commercial Gift by FEBNISCTE Compatibility - Pendrive is USB 2.0 connector and compatible with Windows 7, Windows 8, Windows 10, Vista, XP, 2000, ME, NT Linux and Mac OS,etc. Also compatible to some digital device with a usb 2.0 port. Confidence - Focus quality. Data stick can offer secure, portable storage that you can trust.Store and share your photos, videos and music in a simple and reliable way. Keep your files safe and secure. Convenience - Take it all with you. 360 Degree Spinning Design.The integrated metal swivel cap offers additional protection for usb stick. Sleek and slim design for durability with key ring to prevent loss.Convenient Storage and Portability. Idealism - 10pcs 256MB flash drives. Allows you to segregate music, documents, movies, pictures ,etc. Good gifts for Mom, Dad, Child, friends on Mother's day, Father's Day, Children's day and Christmas Day. Fine choice for advertisement- allow to print LOGOs and advertisement. Note - 256MB usb flash drive is small capacity. They are suitable for storing small files instead of big files. Please confirm the free space you need before buying. Brand",
+        "citations": [
+          {
+            "citation_id": "8fc3fc37f28b4852",
+            "claim": "This review supports the following need: portable project storage, portable external SSD, 1 TB, USB-C",
+            "quote": " Many laptops no longer have CD/DV so I opted for a low storage value USB 2.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B00JJIWLLU"
+          },
+          {
+            "citation_id": "a02794183f294bf0",
+            "claim": "This review supports the following need: portable project storage, portable external SSD, 1 TB, USB-C",
+            "quote": " I finally settled on the slightly more pricey 1GB drives for 'future' larger files.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B00JJIWLLU"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "Q08",
+    "request": "My tablet only has a USB-C port, and I keep forgetting to recharge my earbuds. Can you find wired USB-C earbuds for $25 max?",
+    "query": {
+      "category": "earbuds",
+      "budget_usd": 25,
+      "budget_op": "lte",
+      "scenario": "tablet listening",
+      "must": [],
+      "preferences": [
+        "wired earbuds",
+        "USB-C plug"
+      ]
+    },
+    "cards": [
+      {
+        "card_id": "3b3b9522e03b4122",
+        "title": "ACAGET USB Type C Headphones for Samsung Galaxy S23 S22 Ultra S21 Plus S20 FE A53 Setero Android Earphones Headset with Microphone Wired USB C Earbuds for iPad Pro Air Pixel 7 6 Oneplus 11 10T 9 Black",
+        "category": "earbuds",
+        "price_usd": 14.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "ACAGET USB Type C Headphones for Samsung Galaxy S23 S22 Ultra S21 Plus S20 FE A53 Setero Android Earphones Headset with Microphone Wired USB C Earbuds for iPad Pro Air Pixel 7 6 Oneplus 11 10T 9 Black 【Android USB C Headphones】ACAGET Type C earphones compatible with Samsung Galaxy S23 Ultra/ S23 Plus/ S23/ S22 Ultra/ S22 Plus/ S22/ S21 FE/ S21/ S21+/ S21 Ultra/ S20 FE/ S20/ S20 Ultra/ S20 Plus, Galaxy A54/ A53/ A35/ A33/ A90, Z Fold 4/ 3/ 2, Z Flip 4/ 3; for Google Pixel 7A 7 Pro 7 6A 6 Pro 6 5 4 4 XL 3 3 XL Fold Tablet; for OnePlus 11/ 10 Pro/ 10T/ 9 Pro/ 9/ 8T/ 8 Pro/ 7T Pro/ 7T/ 7 Pro/ 7/ 5/ 5T; for iPad 10, iPad Air 4th/5th Gen, iPad Pro 2022/ iPad Pro 5th/4th/3rd Gen, iPad Mini 6th; for MacBook, MacBook Pro 2023/2020/2019,MacBook Air and more Type C port devices 【USB C Earbuds with Media Control】ACAGET type c headphones have an built-in line microphone with noise suppression technology, reduce background noise, support making a HD calling. In-line control button allows you to answer/end call, play/pause song, skip next/previous song, adjust volume without picking up your phone while working out, driving a car, or on the go, giving you complete mastery over your calls, music, media, and using your voice assistant. Notice: CAN NOT wake up Siri on iPad Pro/ iPad Mini/ iPad Air.",
+        "citations": [
+          {
+            "citation_id": "15a67e18a002453f",
+            "claim": "This review supports the following need: tablet listening, wired earbuds, USB-C plug",
+            "quote": "If you're looking for an inexpensive wired set of ear buds, these are good.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B0BV1K5L82"
+          },
+          {
+            "citation_id": "32806ad9bb1e4cd8",
+            "claim": "This review supports the following need: tablet listening, wired earbuds, USB-C plug",
+            "quote": " They plug directly into the USB C port of the phone, so no adapter is needed.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B0BV1K5L82"
+          }
+        ]
+      },
+      {
+        "card_id": "1f16c7865d91455f",
+        "title": "ZIUTY Wireless Earbuds, Bluetooth 5.3 Headphones 50H Playtime with LED Digital Display Charging Case, IPX5 Waterproof Earphones with Mic for Android iOS Cell Phone Computer Laptop Sports (White)",
+        "category": "earbuds",
+        "price_usd": 19.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "ZIUTY Wireless Earbuds, Bluetooth 5.3 Headphones 50H Playtime with LED Digital Display Charging Case, IPX5 Waterproof Earphones with Mic for Android iOS Cell Phone Computer Laptop Sports (White) LED Digital Display & 50H Play Time - The digital LED power display on the outside of the case facilitates easily manage of power, and the 400mAh battery capacity of the charging case provides five full charges for both 40mAh earbuds, each lasting play to five hours on a single charge. hence by taking turns, ZIUTY wireless ear buds can keep up with your rhythm for 50 hours long. Leading Bluetooth Technology - Featuring advanced Bluetooth V5.3 technology, headphones greatly improves transmission speed and reduces sound signal loss, providing you with a stable and low latency listening experience within 15 meters range. Immersive Sound and Clear Calls - True wireless headphones offer superior full-bodied sound quality. immersing yourself in a concert-like three-dimensional soundstage effect whether you're at the gym, office, bus, or home. Each earbud has a built-in microphone for phone calls. IPX5 Waterproof - Made of carefully selected premium nano-materials to prevent the wireless earbuds from being damaged by sweat. IPX5 waterproof wireless earbuds enable you easily control the pace whil",
+        "citations": [
+          {
+            "citation_id": "dac2896ef19b4a55",
+            "claim": "This review supports the following need: tablet listening, wired earbuds, USB-C plug",
+            "quote": " It's good for listening to podcasts.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B0B9RJ68BV"
+          },
+          {
+            "citation_id": "53ab10b2c4914f3a",
+            "claim": "This review supports the following need: tablet listening, wired earbuds, USB-C plug",
+            "quote": "I’ve tried all kinds of earbuds.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B0B9RJ68BV"
+          }
+        ]
+      },
+      {
+        "card_id": "bcadc303c93540ae",
+        "title": "USB C Headphones, Type C Earphones for Samsung S21 S22 S23 Ultra 5G USB C Earbuds Magnetic HiFi Stereo DAC Earphone Mic Wired Headphone for Android Galaxy S20 FE A54 Note 20 Google Pixel 7 Pro 7A 6A 6",
+        "category": "earbuds",
+        "price_usd": 13.98,
+        "model_or_variant": "B08Y5LDGQB",
+        "attributes": {},
+        "product_text": "USB C Headphones, Type C Earphones for Samsung S21 S22 S23 Ultra 5G USB C Earbuds Magnetic HiFi Stereo DAC Earphone Mic Wired Headphone for Android Galaxy S20 FE A54 Note 20 Google Pixel 7 Pro 7A 6A 6 Wide compatibility:USB C Headphone for Samsung Galaxy S23 Ultra 2023/S23 Plus S23+/S23/S22 Ultra/S22 Plus S22+/S22/S21 FE/S21/S21+/S21 Ultra/S20 FE/S20/S20 Ultra/S20 Plus/Galaxy Z Fold 4 3/Galaxy Z Flip 4 3/A53/A54/A33/A34, for iPad 10,iPad Air 4th/5th, iPad Pro 2022/2021/2020/ 2018/iPad Mini 6th, for MacBook 12\"/MacBook Air 13\"/MacBook Pro 13\"/14\"/15\"/16\",for Google Pixel 7 Pro/7/7A/6A/6 Pro/6/5,for OnePlus 11 2023/10T 5G/10 Pro/9 Pro/9/8T/8 Pro/7T Pro/7T/7 Pro/7/5/5T and more USB C devices Magnetic USB C Earbuds: Powerful magnetic is built in the back of each earbud which makes easier to roll up and without any tangle in daily use. Magnets also can prevent the usb c headphones from sliding off when not in use, just hang around your neck Quality Material USB C Earphone: Metal-plated connectors greatly reduce the phenomenon of poor contact, Stretch resistant, long-lasting; 1.2 meters length, built-in powerful DAC chip to maintain the high resolution acoustics of your devices, no buzzing, popping, or any bad audio issues, just plug and play to enjoy your favorite music With Remote Co",
+        "citations": [
+          {
+            "citation_id": "ac112928e72d48a7",
+            "claim": "This review supports the following need: tablet listening, wired earbuds, USB-C plug",
+            "quote": "  I purchased these earbuds to listen to music at the office.",
+            "claim_scope": "displayed_variant",
+            "displayed_variant": "B08Y5LDGQB",
+            "cited_variant": "B08Y5LDGQB"
+          },
+          {
+            "citation_id": "859cdbc6b6d443cf",
+            "claim": "This review supports the following need: tablet listening, wired earbuds, USB-C plug",
+            "quote": " I had forgotten how essential good wired headphones are.",
+            "claim_scope": "displayed_variant",
+            "displayed_variant": "B08Y5LDGQB",
+            "cited_variant": "B08Y5LDGQB"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "Q02",
+    "request": "I'm flying overnight and want over-ear Bluetooth headphones with active noise cancellation. What can I get for under $70?",
+    "query": {
+      "category": "headphones",
+      "budget_usd": 70,
+      "budget_op": "lt",
+      "scenario": "air travel",
+      "must": [],
+      "preferences": [
+        "over-ear",
+        "Bluetooth",
+        "active noise cancellation"
+      ]
+    },
+    "cards": [
+      {
+        "card_id": "e0e081c1e55c43f5",
+        "title": "Silensys E7 PRO Active Noise Cancelling Headphones Bluetooth Headphones with Microphone Deep Bass Wireless Headphones Over Ear, Comfortable Fit, 30H Playtime for TV/Computer/Cellphone, Black",
+        "category": "headphones",
+        "price_usd": 64.98,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Silensys E7 PRO Active Noise Cancelling Headphones Bluetooth Headphones with Microphone Deep Bass Wireless Headphones Over Ear, Comfortable Fit, 30H Playtime for TV/Computer/Cellphone, Black Active Noise Cancelling ANC: Advanced ANC technology significantly reduce aviation, crowded and noisy environment. Get away from distracting sounds, and immerse yourself into your ideal music, movies, audiobooks or videos. You can finally listen to what you want to hear and focus on YOU! The noise cancelling feature operates smoothly in both wired and wireless modes. Custom 45mm Large Aperture Drivers: Make the world sound better has always been the central focal point of our audio engineering. From 75dB to 85dB our E7 PRO Noise cancelling headphones have powerful drivers and produce superior sounds with crystal crisp clarity with a well-balanced deep bass response for any type of music you love. Light Weight and All-day Comfort: With Natural restful protein earpads, you will be able to experience marshmallow like softness texture on the headband and ear cushions. The durable 90 degree rotating earcups, makes it easy to adjust the headphone to your preferred fit for all-day comfort. Reminder: It is highly recommended to remove headphones every 1-2 hours, so your ears can relax for a pleasant ",
+        "citations": [
+          {
+            "citation_id": "6b08de55c4704bf6",
+            "claim": "This review supports the following need: air travel, over-ear, Bluetooth, active noise cancellation",
+            "quote": "This is my second set of exactly the same headphones!",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B09DSF758C"
+          },
+          {
+            "citation_id": "6b7d2ed743034702",
+            "claim": "This review supports the following need: air travel, over-ear, Bluetooth, active noise cancellation",
+            "quote": " When the NC on the Old is turned on it works good to cancel vacuum's and/or airliner sound.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B09DSF758C"
+          }
+        ]
+      },
+      {
+        "card_id": "2b33a467b04549ce",
+        "title": "PRTUKYT 6S Wireless Bluetooth Headphones Over Ear",
+        "category": "headphones",
+        "price_usd": 19.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "PRTUKYT 6S Wireless Bluetooth Headphones Over Ear 【 HI-FI WIRELESS HEADPHONES】: High Definition Stereo Headphones, and advanced bluetooth 5.0 chip that aim to deliver you superior sound quality with high fidelity deep bass and crystal clear treble, Deep, accurate bass response, extended frequency range, rechargeable. Lose yourself in immersive music even in the lowest volume levels! 【 BLUETOOTH 5.0 HEADPHONES】: Our upgrade Bluetooth 5.0 technology ensures fast and stable connections to your Bluetooth devices and low latency during audio/video streaming. Headphones wireless provide high-quality built in mic for hands free calling.No more worries about audio dropouts during phone calls and music listening. 【BUILT FOR YOUR COMFORTABILITY 】: The Earmuff imitate human skin texture, ensuring lasting comfort. They are foldable and stretchable, which allows you to find the perfect fit without constraint and excellent durability. Wireless Headphones is the best Choice for Travel, Sport and Every day use by Unisex Kids, Teens and Adults. 【ADJUSTABLE AND PORTABLE DESIGN】: Adjustable headband are ergonomic design and ultra-soft ear cups, Bluetooth headphones provide a comfortable around-ear fit. Foldable design makes it easy for you to take the headphones whenever they go. Perfect for on-lin",
+        "citations": [
+          {
+            "citation_id": "1bdc1e9f284841d8",
+            "claim": "This review supports the following need: air travel, over-ear, Bluetooth, active noise cancellation",
+            "quote": " Noise cancelling is a joke.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B08VNLSM15"
+          }
+        ]
+      },
+      {
+        "card_id": "93e7de669c1d4bbf",
+        "title": "Perytong Sleep Headphones, Bluetooth Sports Headband Headphones with Ultra-Thin HD Stereo Speakers Perfect for Sleeping,Workout,Jogging,Yoga,Insomnia, Air Travel, Meditation",
+        "category": "headphones",
+        "price_usd": 19.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Perytong Sleep Headphones, Bluetooth Sports Headband Headphones with Ultra-Thin HD Stereo Speakers Perfect for Sleeping,Workout,Jogging,Yoga,Insomnia, Air Travel, Meditation 【Sleep Headphones & Sports Headband 2 in 1】Perytong Bluetooth headband allows you to listen to music without having to wear additional headphones, and protect you from being disturbed by your mess hair and sweat. Built-in microphone to let you won't miss any callings. Wireless sleep earbuds perfectly suitable for gym, workout, running, yoga, sports, other outdoor activities and take a nap indoors or in the office as a sleep mask with bluetooth headphones. 【Thin Speakers Perfect Headphones for Sleeping】Headband headphones bring you peaceful sleep all night, built-in 2 ultra-thin speakers, devices control module is in the middle of sleep headband, no press the ears. Noise cancelling headphones are comfortable enough to wear while lying down or sleeping on your side. The sleeping bluetooth headphones match for devices that support bluetooth 5.0. Sleep earphones compatible with Android and ios or any other smartphones, iPad, Tablets. 【Longer Service Time and Premium Audio】Sleeping headphones bluetooth 5.0 HiFi advanced sound technology wireless bluetooth headphones offer an upgraded rechargeable lithium battery, ",
+        "citations": [
+          {
+            "citation_id": "911653d3d8644b24",
+            "claim": "This review supports the following need: air travel, over-ear, Bluetooth, active noise cancellation",
+            "quote": " If this had a noise cancelling option these would be great.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B07SHBQY7Z"
+          },
+          {
+            "citation_id": "9485d0ebc4014d5d",
+            "claim": "This review supports the following need: air travel, over-ear, Bluetooth, active noise cancellation",
+            "quote": " Noise cancellation, sound quality and volume control were otherwise acceptable, but the failure to fit ruined the product.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B09WMYD8Y1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "Q46",
+    "request": "Find a Canon PowerShot D10 waterproof digital camera, the 12.1 MP model with 3x optical zoom. I'm willing to spend up to $150.",
+    "query": {
+      "category": "cameras",
+      "budget_usd": 150,
+      "budget_op": "lte",
+      "scenario": "Canon waterproof camera purchase",
+      "must": [],
+      "preferences": [
+        "Canon PowerShot D10",
+        "waterproof",
+        "12.1 MP",
+        "3x optical zoom"
+      ]
+    },
+    "cards": [
+      {
+        "card_id": "8f2a2fee298244f3",
+        "title": "Kodak EasyShare Z950 12 MP Digital Camera (Black) with 10x Optical Image Stabilized Zoom and 3.0-Inch LCD",
+        "category": "cameras",
+        "price_usd": 99.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Kodak EasyShare Z950 12 MP Digital Camera (Black) with 10x Optical Image Stabilized Zoom and 3.0-Inch LCD 12-megapixel resolution 10x optical zoom Smart Capture feature automatically identifies the scene and adjusts camera settings 3-inch LCD screen Capture images to SD/SDHC memory cards (not included) Product Description Kodak EasyShare Z950 Digital Camera From the Manufacturer You’ve been wishing your camera could take better pictures. And not just the kind where two people put their heads together and smile. Good news. The KODAK EASYSHARE Z950 Digital Camera gives you pro-like performance that’s easy to use. Get outstanding shots in challenging and creative scenarios using Kodak’s innovative Smart Capture feature, which automatically adjusts focus, flash, and exposure. And the 10X optical zoom lens with image stabilization helps you bring your pictures closer to perfection. Get clear quality fast, even from far away You’ve been wishing your camera could take better pictures. Good news. The Z950 gives you pro-like performance that’s easy to use, so you can get outstanding shots in challenging and creative scenarios. 10X optical zoom with image stabilization The 10X SCHNEIDER-KREUZNACH VARIOGON Optical Zoom Lens (35–350 mm) zooms in fast to deliver extraordinary creative perform",
+        "citations": [
+          {
+            "citation_id": "8dcc1dd4593245c0",
+            "claim": "This review supports the following need: Canon waterproof camera purchase, Canon PowerShot D10, waterproof, 12.1 MP, 3x optical zoom",
+            "quote": " Last, I would highly recommend this model to anyone searching for a rugged, versatile, and proven digital camera made to take constant use under varied weather conditions.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B002IVVD8C"
+          }
+        ]
+      },
+      {
+        "card_id": "272892a0c2154403",
+        "title": "Panasonic Lumix DMC-FH20 14.1 MP Digital Camera with 8x Optical Image Stabilized Zoom and 2.7-Inch LCD (Violet) (OLD MODEL)",
+        "category": "cameras",
+        "price_usd": 89.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Panasonic Lumix DMC-FH20 14.1 MP Digital Camera with 8x Optical Image Stabilized Zoom and 2.7-Inch LCD (Violet) (OLD MODEL) 14 Megapixel - Still Resolution up to 4320x3240 / Movie Resolution up to 1280x720 HD for 720p Optical Zoom 8x Focal Length f=5-40mm (28-224mm in 35mm equiv.) Lumix DC Vario Lens / Digital Zoom 4x Optical Image Stabilizer MEGA O.I.S. (Off / Auto / Mode1 / Mode2) applicable for Photo & Movie AF Metering Face / 9 pt/ 1pt Focus Normal / Macro, Zoom Macro, Quick AF (Always On) / AF Assist Lamp From the Manufacturer This Stylish Compact Does It All from Wide-angle to Zooming 28mm Wide-angle Lens The 28mm wide-angle lens* lets you easily capture large groups of people indoors or expansive architectural structures and scenes with dynamic width and rich perspective, even from short distances. * Converted to standard 35mm camera equivalent, at the maximum wide position. Powerful 8x Optical Zoom The DMC-FH20 sports a powerful 8x optical zoom lens (35mm camera equivalent: 28-224mm). This gives you highly natural expressions from people and animals that you can't get close to. And its slim, compact, pocket-sized body can easily go wherever you do for both everyday snapshots and traveling. iA (Intelligent Auto) Mode When you don't know which mode will give you the best sh",
+        "citations": [
+          {
+            "citation_id": "63ccfce286f1449d",
+            "claim": "This review supports the following need: Canon waterproof camera purchase, Canon PowerShot D10, waterproof, 12.1 MP, 3x optical zoom",
+            "quote": " i can only recommend this camera.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B00395Y9OQ"
+          },
+          {
+            "citation_id": "9330b5206c8b42ab",
+            "claim": "This review supports the following need: Canon waterproof camera purchase, Canon PowerShot D10, waterproof, 12.1 MP, 3x optical zoom",
+            "quote": "2 megapixel camera, and finding to my chagrin that my old Canon 35 mm took better pictures.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B00395WI58"
+          }
+        ]
+      },
+      {
+        "card_id": "d894e6ac52684aac",
+        "title": "LaView 4MP 2K Cameras for Home Security Indoor,Baby Cam Starlight Sensor Color Night Vision,WiFi Camera for Baby/Elder/Pet/Dog with Phone app,US Cloud Service,Works with Alexa,iOS&Android&Web Access",
+        "category": "cameras",
+        "price_usd": 69.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "LaView 4MP 2K Cameras for Home Security Indoor,Baby Cam Starlight Sensor Color Night Vision,WiFi Camera for Baby/Elder/Pet/Dog with Phone app,US Cloud Service,Works with Alexa,iOS&Android&Web Access Ultra 4MP 2K Resolution & Starlight Color Night Vision:The security camera can support 2K HD(2304X1296P) and 12×digital zoom，much clearer than 1080P, The Built-In Powerful Starlight Sensor Which Can Provide A Full-Color Night View, 40X Darker Than Traditional Video Cameras And The New F/1.4 Aperture Captures 2.5X More Light, Enabling You With A High-Quality View Even At Night Don't worry about the sudden light on and startle your sleeping baby. Stay Connected to your home with phone and PC: Download LaView app from Google Store and APP Store and view 24/7 live stream on your mobile phone anytime, anywhere. Live stream access through web browser for your camera. 9 live feeds maximum simultaneously on one page. 24/7 Real-Time Motion Alert & & Two-way audio: The baby camera supports motion detection and push alert to monitor your baby/pet/elder. When your baby is climbing out of the cribs or your pet is scratching the sofa, LaView baby camera monitor will send alert message on your phone to let you know. Listen and talk to family or children with built-in noise-cancellation mic and speak",
+        "citations": [
+          {
+            "citation_id": "94d9b260437c4e34",
+            "claim": "This review supports the following need: Canon waterproof camera purchase, Canon PowerShot D10, waterproof, 12.1 MP, 3x optical zoom",
+            "quote": "These cameras are bussin!",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B08735GJ82"
+          }
+        ]
+      },
+      {
+        "card_id": "099e151108134b79",
+        "title": "Canon PowerShot D10 12.1 MP Waterproof Digital Camera with 3x Optical Image Stabilized Zoom and 2.5-Inch LCD (OLD MODEL)",
+        "category": "cameras",
+        "price_usd": 149.95,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Canon PowerShot D10 12.1 MP Waterproof Digital Camera with 3x Optical Image Stabilized Zoom and 2.5-Inch LCD (OLD MODEL) 12.1-megapixel CCD captures enough detail for photo-quality poster-size prints Waterproof to 33 feet, cold resistant from 14-104 degrees (F) and shockproof up to 4 feet DIGIC 4 Image Processor; evolved Face Detection Technology plus Face Detection Self-timer Smart AUTO intelligently selects the proper settings Compatible with SD/SDHC, MMC/MMC Plus/HC MMC Plus (not included) From the Manufacturer For those with a taste for adventure, there’s a camera as bold as the active life you lead. It’s the Canon PowerShot D10. Waterproof, freeze-proof and shockproof; it’s tough enough to take what you dish out. Plus it’s got all the high performance features you expect from a Canon digital camera. You’ve got 12.1 megapixels of resolution plus all of Canon’s powerful, state of the art imaging technologies so you can capture your epic experiences in breathtaking color and awesome detail. PowerShot D10 Highlights Take this camera anywhere: waterproof, cold resistant and shockproof Life can take you almost anywhere. So Canon engineered a digital camera durable enough to go where you go and produce the kind of awe-inspiring images that will earn your respect. It’s the PowerShot",
+        "citations": [
+          {
+            "citation_id": "74727473bd4545bc",
+            "claim": "This review supports the following need: Canon waterproof camera purchase, Canon PowerShot D10, waterproof, 12.1 MP, 3x optical zoom",
+            "quote": "1 MP CMOS Waterproof Digital Camera with 5x Image Stabilized Zoom 28mm Wide-Angle Lens a 3.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B001SER460"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "Q12",
+    "request": "I tried the black Edifier W240TN earbuds and liked the physical buttons. Is that exact pair available for less than $60?",
+    "query": {
+      "category": "earbuds",
+      "budget_usd": 60,
+      "budget_op": "lt",
+      "scenario": "earbuds with physical buttons",
+      "must": [],
+      "preferences": [
+        "Edifier W240TN",
+        "black",
+        "physical buttons"
+      ]
+    },
+    "cards": [
+      {
+        "card_id": "679ce8e22c134888",
+        "title": "Black Shark Bluetooth Earbuds with 2 Mics Call Noise Canceling, Wireless Earbuds with 24H Playtime for Sport and Work, One-Step Pairing & Smart Touch Control, IPX5 Waterproof, in-Ear Stereo",
+        "category": "earbuds",
+        "price_usd": 25.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Black Shark Bluetooth Earbuds with 2 Mics Call Noise Canceling, Wireless Earbuds with 24H Playtime for Sport and Work, One-Step Pairing & Smart Touch Control, IPX5 Waterproof, in-Ear Stereo Noise Canceling Microphones for Clear Calls: Each Bluetooth earbud has one built-in microphone with advanced background noise cancellation technology. Black Shark T14 wireless earbuds can effectively reduce background noise and neutralize environmental interference to allow callers to enjoy clear calls like face-to-face conversations, perfect for business or commuting. Ergonomic and Stylish Design: The T14 Bluetooth earbuds have a transparent black design that is high-tech, futuristic, simple, and unique, making it a favorite of both technology experts and game enthusiasts. In addition, T14 earbuds are also ergonomically designed to ensure comfort and stability enough. The earbuds only weigh 3.3 grams each, so even if these wireless earbuds wear for a long time, they will not result in any pain for our ears. One-step Pairing & Smart Touch Control: Turn on your Bluetooth device and pair it with the model \"Black Shark Lucifer T14\" after taking these wireless earbuds out of the charging case. After it is connected once, the wireless headphones will automatically connect to the last paired device.",
+        "citations": [
+          {
+            "citation_id": "c42bf7e42f244ea6",
+            "claim": "This review supports the following need: earbuds with physical buttons, Edifier W240TN, black, physical buttons",
+            "quote": " I've mostly been pleased with these, but I have had some trouble with them disconnecting.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B09Q8JT57Y"
+          },
+          {
+            "citation_id": "40ef2a51f01f4f6e",
+            "claim": "This review supports the following need: earbuds with physical buttons, Edifier W240TN, black, physical buttons",
+            "quote": "These ear buds worked fine.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B09V84HMM5"
+          }
+        ]
+      },
+      {
+        "card_id": "aa1d336519cf41c9",
+        "title": "Tempo 30 Wireless Earbuds for Small Ears Women and Men, Black Bluetooth Earbuds for Small Ear Canals, Loud Bass Ear Buds Wireless Bluetooth Earbuds for iPhone, Android Earbuds Wireless Bluetooth Mic",
+        "category": "earbuds",
+        "price_usd": 49.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Tempo 30 Wireless Earbuds for Small Ears Women and Men, Black Bluetooth Earbuds for Small Ear Canals, Loud Bass Ear Buds Wireless Bluetooth Earbuds for iPhone, Android Earbuds Wireless Bluetooth Mic [Best Wireless Ear buds for Small Ears] We include 6 sizes of ear-tips with these small earbuds, so the Tempo 30’s can fit even the smallest and largest ear openings comfortably. The tiny earbud case can easily fit into the smallest pockets [Extra Bass Mode] Easily switch to bass mode to give yourself the boost you need to finish an intense workout. Bass mode cranks the bass loud while preventing any distortion. When you don’t want heavy bass, switch to Back Bay’s Signature sound [Fully Sweatproof + Water Resistant] Full IPX-7 rated waterproofing allows you to go for runs in the rain and snow. Sweat all you want, the true wireless earbud won’t fall out while you are running or jogging! [NOTE: Not designed for swimming] [32 Hours of Battery Life] Long battery life! The wireless earpods can play music for 8 hours strought, and the charging case holds 24 more hours of playtime. A single charge of the rechargeable charging case with a USB-C can power 30 total hours [Dual Microphones] With these cordless earpods for iPhone and Android take cordless calls. The true wireless earbuds bluetoot",
+        "citations": [
+          {
+            "citation_id": "f07afc84647a49fc",
+            "claim": "This review supports the following need: earbuds with physical buttons, Edifier W240TN, black, physical buttons",
+            "quote": "  These use touch controls on each earbud with a Bass Boost Mode on the Right bud (3 presses gives 2 Beeps for ON,One for OFF), a No Lag Movie Mode (4 Presses on either) and the usual volume & pause controls as well as \"Voice Assistant\".",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B09DLF7DQY"
+          },
+          {
+            "citation_id": "8eaae12d06444f40",
+            "claim": "This review supports the following need: earbuds with physical buttons, Edifier W240TN, black, physical buttons",
+            "quote": "the bass sounds good with Thetrse earbuds .",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B09DLF7DQY"
+          }
+        ]
+      },
+      {
+        "card_id": "067798f054fd490b",
+        "title": "Sudio N2 True Wireless Bluetooth Open-Ear Earbuds - Multipoint Connection, Built-in Microphone for Calls, 30h Battery Time with Charging Case, IPX4 Water Resistant, USB-C & Wireless Charging (Black)",
+        "category": "earbuds",
+        "price_usd": 59.0,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Sudio N2 True Wireless Bluetooth Open-Ear Earbuds - Multipoint Connection, Built-in Microphone for Calls, 30h Battery Time with Charging Case, IPX4 Water Resistant, USB-C & Wireless Charging (Black) The Go-to Earbuds | The Sudio N2 are your go-to earbuds. Just take the buds out of the charging case, automatically pair with your device, and start your day. Ready, Set, Listen | The Sudio N2 is the modern essential of open-ear wireless earbuds that are ready to go wherever you go. Listen to music and take crystal clear calls on the go. Light As A Pebble | Drawing inspiration from the calm of nature, the case of the Sudio N2 is designed to feel like a pebble in your hand – lightweight and easy to carry. Don't Stop Me Now | Whether you are running into a meeting or running to clear your head, no sweat. The Sudio N2 has a splashproof rating of IPX4 so that amidst everything, you don't have to stop running, even in the rain. Use Only One Or Two | The Sudio N2 true wireless earbuds operate independently, so you can use just one in mono-mode, or two as a stereo pair. One Set Of Earbuds For All Your Devices | Bluetooth Multipoint allows you to connect your Sudio N2 Bluetooth earbuds to two devices at the same time. Item model number: N2 Manufacturer: Sudio",
+        "citations": [
+          {
+            "citation_id": "bcc6d2ee13c245e1",
+            "claim": "This review supports the following need: earbuds with physical buttons, Edifier W240TN, black, physical buttons",
+            "quote": "These earbuds are great.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B0BKGY9V7K"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "Q37",
+    "request": "The Wi-Fi is weak in my upstairs room. Find me an inexpensive wireless-N range extender with external antennas for under $21.",
+    "query": {
+      "category": "networking",
+      "budget_usd": 21,
+      "budget_op": "lt",
+      "scenario": "upstairs Wi-Fi coverage",
+      "must": [],
+      "preferences": [
+        "wireless-N range extender",
+        "external antennas"
+      ]
+    },
+    "cards": [
+      {
+        "card_id": "7146109645f44664",
+        "title": "CableCreation USB to Ethernet Adapter with 3-Port USB 3.0 Hub, RJ45 10/100/1000 Mbps Gigabit Ethernet Adapter Compatible with Windows PC, Laptop, MacBook Pro, USB Flash Drives etc, Aluminum Black",
+        "category": "networking",
+        "price_usd": 20.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "CableCreation USB to Ethernet Adapter with 3-Port USB 3.0 Hub, RJ45 10/100/1000 Mbps Gigabit Ethernet Adapter Compatible with Windows PC, Laptop, MacBook Pro, USB Flash Drives etc, Aluminum Black 👍Expand your USB 3.0 port into 3, and connect more devices like laptops, PC towers, flash drives, keyboards, mice, card readers, cellphones, printers, cameras, and more via USB. 🚀Transfer movies, music, and files at lightning-fast speeds with the Realtek chip and 3 USB 3.0 ports that provide a data transfer rate of up to 5 Gbps, which is 10 times faster than USB 2.0. 💪Connect to a wired Ethernet connection with the 1 gigabit Ethernet LAN Network port that provides access to superfast network speeds of 10/100/1000Mbps, making it possible for computers without an Ethernet port to connect. 👍Compatible with a wide range of devices, including laptops with USB 3.0 ports like MacBook, ChromeBook, Surface Pro, and XPS laptops, as well as Windows 10/8.1/8/7/Vista/XP, Mac OSX 10.6/10.7/10.8/10.9/10.10/10.13, Linux kernel 3.x/2.6, and Chrome OS. ⚠️Please note that this USB 3.0 hub is designed for data transfer and is not recommended for charging. The USB 3.0 port is backward compatible with USB 2.0/1.1. Wireless devices may not be stable due to possible USB 3.0 radio frequency interference. Brand: ",
+        "citations": [
+          {
+            "citation_id": "ec5adef47bb448ac",
+            "claim": "This review supports the following need: upstairs Wi-Fi coverage, wireless-N range extender, external antennas",
+            "quote": "  However, those two devices were plugged in to a previous hub with no issues.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B01FJQGFK8"
+          },
+          {
+            "citation_id": "b628894a04004b14",
+            "claim": "This review supports the following need: upstairs Wi-Fi coverage, wireless-N range extender, external antennas",
+            "quote": " and used this for our wireless mouse and keyboard.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B01FJQGFK8"
+          }
+        ]
+      },
+      {
+        "card_id": "dcd919d0382e4f8b",
+        "title": "DHMXDC Wireless-N 300Mbps WiFi Range Extender Wireless Router/Repeater/AP/WPS Mini Dual External Antennas Wireless Booster Signal Wireless Access Point",
+        "category": "networking",
+        "price_usd": 19.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "DHMXDC Wireless-N 300Mbps WiFi Range Extender Wireless Router/Repeater/AP/WPS Mini Dual External Antennas Wireless Booster Signal Wireless Access Point Easy to Install and Set, High Quality Network Boosts your existing Wi-Fi coverage to deliver fast and reliable wired and wireless connectivity, extend WiFi up to 300Mbps External antennas for better performance, Access Point mode creates a WiFi hotspot using a wired Ethernet connection Ethernet port allows the Extender to function as a wireless adapter to connect wired devices, Compatible with other 802.11n/g/b products Multiple Modes:Router,Repeater,AP,Wireless ISP operation modes,which is suitable for different network demands Note: 1.Plug this router on your wall socket,search for the 'Wireless-N' wifi signal,then click on 'Connect' 2.Open your web browser and type the address ' http://192.168.10.253 ' , then you can login and start to setup. 300Mbps wifi AP/Router  Wireless-N router works well as an ideal solution to access to Wi-Fi and enhance the signal for your study or work 5 optional working modes  1.Wireless Router Mode: Create an instant private wireless network and share Internet to multiple Wi-Fi devices. 2.Repeater Mode: Receives and broadcasts your existing wireless signal to extend wireless range. 3.Access Point Mo",
+        "citations": [
+          {
+            "citation_id": "00e753c24ba348fc",
+            "claim": "This review supports the following need: upstairs Wi-Fi coverage, wireless-N range extender, external antennas",
+            "quote": "It works great!",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B01JOFIBV6"
+          }
+        ]
+      },
+      {
+        "card_id": "9c35472132164223",
+        "title": "AC1300M USB 3.0 WiFi Adapter for PC, Dual Band Dual Antennas 5.8Ghz/2.4Ghz Wireless Network Adapters for Desktop PC Laptop Support Windows 11/10/8.1/8/7/XP/Vista/Mac 10. 6-10.15",
+        "category": "networking",
+        "price_usd": 16.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "AC1300M USB 3.0 WiFi Adapter for PC, Dual Band Dual Antennas 5.8Ghz/2.4Ghz Wireless Network Adapters for Desktop PC Laptop Support Windows 11/10/8.1/8/7/XP/Vista/Mac 10. 6-10.15 Ultra-Speed &Stable Signal : Upgrades your WiFi card to AC1300Mbps Wi-Fi speeds. Offering 867Mbps over 5GHz or 400Mbps over 2. 4GHz for online gaming and 4K Ultra HD video streaming; Advance Chip RTL8812BU bring faster speed and more stable signal Compatibility : Support OS Windows 11 / 10 / 8 / 8.1 /7/ Vista /XP, Mac OS 10.6 -10.5 for MacBook / Desktop / Laptop ; Wireless Standards IEEE 802.11 a/b/g/n/ac EDUP USB 3 0 WiFi Adapter : USB 3 0 port Wi-Fi adapter transfer rates of up to 5Gbps-10 times faster than USB 2 0 ensures Wi-Fi adapter maximum throughput performance and more stable internet connection Backwards compatible with USB 2 0 Install Driver : First install the driver from CD disc ( Included in the package or download driver from EDUP website ), then plug the Wi-Fi Adapter into your PC Wi-Fi Hot Spot : You can create a Hot spot with the Soft AP Function for more wifi devices；Five year manufacturer replacement and 45 days no questions asked return policy Warranty : Five years manufacturer replacement warranty and 90 days no questions asked return policy.( If have any question, please contact us ",
+        "citations": [
+          {
+            "citation_id": "e5b037b0bddc451d",
+            "claim": "This review supports the following need: upstairs Wi-Fi coverage, wireless-N range extender, external antennas",
+            "quote": "no problems",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B0899CS6ZW"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "Q17",
+    "request": "Please find the SolidTek KBIN87KB mini keyboard with a touchpad, silicone construction, and an IP68 rating. I can pay at most $75.",
+    "query": {
+      "category": "keyboard",
+      "budget_usd": 75,
+      "budget_op": "lte",
+      "scenario": "SolidTek rugged keyboard purchase",
+      "must": [],
+      "preferences": [
+        "SolidTek KBIN87KB",
+        "touchpad",
+        "silicone",
+        "IP68"
+      ]
+    },
+    "cards": [
+      {
+        "card_id": "9dd4f105346243a2",
+        "title": "mafiti RK101 Computer Keyboard Mouse Combo Wired, RGB Backlit USB Keyboard for PC Mac Laptop Desktop, Gaming Office",
+        "category": "keyboard",
+        "price_usd": 19.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "mafiti RK101 Computer Keyboard Mouse Combo Wired, RGB Backlit USB Keyboard for PC Mac Laptop Desktop, Gaming Office Keyboard and mouse combo, come with box package, ideal for kids boy men boyfriend birthday Christmas gifts Cool and beauty backlight, allow you use it in dark, makes your game experience more perfect,gorgeous but practical Plug and play, no software needed. Just plug in the USB cord and your usb keyboard mouse set are ready to use Ergonomic design for keyboard and mouse release your hand from fatigue, comfortable and efficient typing, ideal for study, office home work day by day Professional mechanical feeling bring you cool usage experience no matter for Gaming or Office 104 keys full size slim keyboard with 12 multimedia keys, keyboard keys life 5 million click, durability Mouse keys life 3 million click, 4 DPI (1200/1600/2400/3200 DPI), laser carved characters, non-slip design Compatible with desktop, notebook and PC Mac Laptop Windows 7/8/10/Vista. Work well for PS4 Game Package including computer keyboard and mouse combo, 1-year manufacturer warranty Note that Color of the keyboard is fixed rainbow color, could not be change to single color Brand: Mafiti Color: Keyboard mouse combo with RGB backlit Compatible Devices: Laptop, Personal Computer, Windows, Mac Ite",
+        "citations": [
+          {
+            "citation_id": "e55d77a26d1b4c06",
+            "claim": "This review supports the following need: SolidTek rugged keyboard purchase, SolidTek KBIN87KB, touchpad, silicone, IP68",
+            "quote": "Very good low priced keyboard.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B087F5QDS5"
+          },
+          {
+            "citation_id": "4bc8dd376b3041c9",
+            "claim": "This review supports the following need: SolidTek rugged keyboard purchase, SolidTek KBIN87KB, touchpad, silicone, IP68",
+            "quote": "Great little economy keyboard.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B074SJNXJK"
+          }
+        ]
+      },
+      {
+        "card_id": "ada1480dfe594c69",
+        "title": "SolidTek Mini Keyboard with Touchpad IP68 Waterproof Rugged Silicone KBIN87KB",
+        "category": "keyboard",
+        "price_usd": 72.0,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "SolidTek Mini Keyboard with Touchpad IP68 Waterproof Rugged Silicone KBIN87KB IP68 Certified - Sealed from dust and water so you can use it in harsh conditions where other keyboards fail Compact size 13.5\" W x 9\" D x 0.5\" H allows versatile mounting Easy Clean - You can wash this keyboard with soap or any non-petroleum cleaning product Many Uses - Industrial, Food Service, Marine, Manufacturing, Military, and Medical Applications Key layout: 87 keys and 12 function keys The KBIN87KB is a fully sealed silicone computer keyboard, features a unique combination of durability and soft, comfortable feel.  The silicon-based material is impervious to most anything including water, coffee and cleaning solutions.  From the classroom to the factory floor, the KBIN87KB is designed for durability and harsh environments. Brand: SolidTek Item model number: KB-IN87KB Keyboard Description: Multimedia Manufacturer: SolidTek Style: Modern",
+        "citations": []
+      },
+      {
+        "card_id": "fb121f933ee14b24",
+        "title": "Rii i8+ Mini Bluetooth Keyboard with Touchpad＆QWERTY Keyboard, Backlit Portable Wireless Keyboard for Smartphones laptop/PC/Tablets/Windows/Mac/TV/Xbox/PS3/Raspberry Pi.Green",
+        "category": "keyboard",
+        "price_usd": 25.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Rii i8+ Mini Bluetooth Keyboard with Touchpad＆QWERTY Keyboard, Backlit Portable Wireless Keyboard for Smartphones laptop/PC/Tablets/Windows/Mac/TV/Xbox/PS3/Raspberry Pi.Green MULTIFUNCTION - Bluetooth Mini Wireless QWERTY keyboard, Touchpad combo, Upgraded LED backlit, multimedia control keys and PC gaming control keys with USB interface adapter PERFECT COMBO - 92 keys Wireless QWERTY Keyboard, Touchpad which supports multi-finger functions INNOVATIVE DESIGN - Built-in high sensitive smart touchpad with 360-degree flip design. Innovative shape, portable, elegant. The Ergonomically handheld design is easy to carry and operate WIDE COMPATIBILITY - Perfect for PC, Pad, Android TV Box, Google TV Box, Xbox 360, PS3, HTPC, IPTV. Compatible with Amazon Fire TV and Fire TV Stick. Compatible on devices with Bluetooth driver. ENERGY-EFFICIENT - Auto sleep and auto wake mode. After 3 minutes without any operating will into sleep mode, press any key about 1s to wake up Rii i8+ BT Mini Wireless Bluetooth Rii i8+ Bluetooth Mini Wireless Keyboard is aMini-Sized Keyboard that is perfectly compatible with PC, notebooks, Smart TV,Google Android TV. If your device does not have Bluetooth encrypted into its software, you can use the dongle located in the back of your device, to act as an adapter. On",
+        "citations": [
+          {
+            "citation_id": "f986f3b0654c4fab",
+            "claim": "This review supports the following need: SolidTek rugged keyboard purchase, SolidTek KBIN87KB, touchpad, silicone, IP68",
+            "quote": " The touchpad has good responsiveness and I don't misclick it.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B01GCPVZDW"
+          },
+          {
+            "citation_id": "df7bd8e2e4374c7a",
+            "claim": "This review supports the following need: SolidTek rugged keyboard purchase, SolidTek KBIN87KB, touchpad, silicone, IP68",
+            "quote": "This is a nice Bluetooh Keyboard device.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B01FXDVYU8"
+          }
+        ]
+      },
+      {
+        "card_id": "749da68acb3e4aa5",
+        "title": "Macally 2.4G USB Wireless Keyboard for Laptop or Computer - Keep it Simple - Full Size Keyboard with Numeric Keypad & 13 Shortcut Keys - Plug and Play PC Keyboard Wireless - White Keyboard Cordless",
+        "category": "keyboard",
+        "price_usd": 19.99,
+        "model_or_variant": null,
+        "attributes": {
+          "number_pad": {
+            "value": true,
+            "source_field": "features[3]",
+            "source_text": "CONVENIENCE IS ALWAYS A TOUCH AWAY: The full size keyboard offers 13 shortcut keys that allow you to effortlessly navigate and control your typing experience with one touch. Then, a full sized numeric keypad offers maximum efficiency for data entry."
+          }
+        },
+        "product_text": "Macally 2.4G USB Wireless Keyboard for Laptop or Computer - Keep it Simple - Full Size Keyboard with Numeric Keypad & 13 Shortcut Keys - Plug and Play PC Keyboard Wireless - White Keyboard Cordless PLUG & PLAY!: Setting up the full size wireless keyboard is a breeze. Simply insert a single AAA battery (included), plug the USB dongle to your laptop or computer and begin typing away. No additional software or drivers required! CONNECTION YOU CAN DEPEND ON: With 2.4G wireless RF technology, the wireless computer keyboard provides a strong and stable connection between the keyboard and your laptop/computer via USB dongle. This eliminates cable clutter and saves desk space. ULTIMATE ADDITION TO YOUR WORKPLACE: A good cordless keyboard is crucial to any workplace. It is an essential tool, therefore reliability, performance, and ease of use is key. Our wireless USB keyboard is an affordable option that offers all of the above. CONVENIENCE IS ALWAYS A TOUCH AWAY: The full size keyboard offers 13 shortcut keys that allow you to effortlessly navigate and control your typing experience with one touch. Then, a full sized numeric keypad offers maximum efficiency for data entry. BUY WITH CONFIDENCE: At Macally we stand behind our products and are here to help when you need us. We are confident",
+        "citations": [
+          {
+            "citation_id": "97af3f3755ee48ba",
+            "claim": "This review supports the following need: SolidTek rugged keyboard purchase, SolidTek KBIN87KB, touchpad, silicone, IP68",
+            "quote": "The keyboard is good.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B0871PQ5YY"
+          },
+          {
+            "citation_id": "df73a9d7cda146b5",
+            "claim": "This review supports the following need: SolidTek rugged keyboard purchase, SolidTek KBIN87KB, touchpad, silicone, IP68",
+            "quote": "Do NOT buy this keyboard!",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B0871PQ5YY"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "Q16",
+    "request": "I need the silver Keluowan full-size wireless keyboard with the 2.4 GHz USB receiver connection and numeric keypad. Can you keep it under $17?",
+    "query": {
+      "category": "keyboard",
+      "budget_usd": 17,
+      "budget_op": "lt",
+      "scenario": "Keluowan keyboard purchase",
+      "must": [
+        {
+          "field": "number_pad",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "preferences": [
+        "Keluowan",
+        "silver",
+        "2.4 GHz USB wireless",
+        "full size",
+        "numeric keypad"
+      ]
+    },
+    "cards": [
+      {
+        "card_id": "5fd406236a5249a5",
+        "title": "Wireless Keyboard and Mouse Combo, Compact Wireless Keyboard and Mouse Set 2.4G Ultra-Thin Sleek Design for Windows, Computer, Desktop, PC, Notebook, Laptop (Black01)",
+        "category": "keyboard",
+        "price_usd": 14.99,
+        "model_or_variant": null,
+        "attributes": {
+          "number_pad": {
+            "value": true,
+            "source_field": "features[3]",
+            "source_text": "The keyboard with numeric keypad and 12 multi-media hot keys instant access your music, internet, volume etc. (The hot-keys not fully compatible with Mac OS),"
+          }
+        },
+        "product_text": "Wireless Keyboard and Mouse Combo, Compact Wireless Keyboard and Mouse Set 2.4G Ultra-Thin Sleek Design for Windows, Computer, Desktop, PC, Notebook, Laptop (Black01) The wireless keyboard mouse set is specially designed for office. Our keys structure has been redesigned with low noise processing, it can provide an ultra silent experience without any annoying keystroke noise. connect your portable keyboard and mouse to one USB receiver(The Nano receiver just snap in the storage of keyboard near battery compartment. Keyboard mouse noise reduced keys and the silent click of the quiet mouse will allow you to do your job without disturbing anyone. The keyboard with numeric keypad and 12 multi-media hot keys instant access your music, internet, volume etc. (The hot-keys not fully compatible with Mac OS), The keyboard and mouse combo includes a full-size keyboard and a high sensitivity mouse. Brand: Guiheng Color: Black01 Compatible Devices: Laptop, Personal Computer Manufacturer: Guiheng",
+        "citations": [
+          {
+            "citation_id": "c937716969b24bc1",
+            "claim": "This review supports the following need: Keluowan keyboard purchase, Keluowan, silver, 2.4 GHz USB wireless, full size, numeric keypad",
+            "quote": " Also, they placed backspace twice (one in the conventional place and in the number pad under + sign.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B0BKJWY3SC"
+          },
+          {
+            "citation_id": "2316ad6143a1480a",
+            "claim": "This review supports the following need: Keluowan keyboard purchase, Keluowan, silver, 2.4 GHz USB wireless, full size, numeric keypad",
+            "quote": "This is a nice keyboard and mouse set.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B0B135XWXJ"
+          }
+        ]
+      },
+      {
+        "card_id": "0c252ed961104c8f",
+        "title": "Verbatim Slimline Wired Keyboard USB Plug-and-Play Numeric Keypad Adjustable Tilt Legs Corded Full-Size Computer Keyboard Compatible with PC, Laptop - Frustration Free Packaging Black 99201",
+        "category": "keyboard",
+        "price_usd": 10.0,
+        "model_or_variant": "B017M4IX8W",
+        "attributes": {
+          "number_pad": {
+            "value": true,
+            "source_field": "features[0]",
+            "source_text": "Affordable, corded keyboard featuring slim design and full numeric keypad"
+          }
+        },
+        "product_text": "Verbatim Slimline Wired Keyboard USB Plug-and-Play Numeric Keypad Adjustable Tilt Legs Corded Full-Size Computer Keyboard Compatible with PC, Laptop - Frustration Free Packaging Black 99201 Affordable, corded keyboard featuring slim design and full numeric keypad Low-profile, advanced tactile keys for quiet, comfortable typing Adjustable tilt legs for added comfort Simple, plug and play USB corded connection; Compatible with Windows, MacOS, Chrome OS, Linux Kernel 2.6 and higher Verbatim has been a leader in data storage technology since 1969, and guarantees this product with a 1-year limited warranty and technical support Looking for an affordable keyboard that still provides a better typing experience? Try Verbatim’s Slimline Corded USB Keyboard – it’s sleek, yet sturdy, with convenient plug and play USB connectivity. The Slimline Corded Keyboard features low-profile keys and adjustable tilt legs for quiet, comfortable typing. The layout features a full numeric keypad and full-size function keys, all within a slim, efficient design that frees up space on your desktop. Compatible with both Windows and Mac operating systems, the Slimline Corded USB Keyboard is a great addition to any corporate or home office workspace. Package Includes: Slimline Corded USB Keyboard Brand: Verbati",
+        "citations": [
+          {
+            "citation_id": "28d41756cbcd4adc",
+            "claim": "This review supports the following need: Keluowan keyboard purchase, Keluowan, silver, 2.4 GHz USB wireless, full size, numeric keypad",
+            "quote": " Good keyboard for the price, but had I known these things I would have spent $5 more for a normal keyboard.",
+            "claim_scope": "displayed_variant",
+            "displayed_variant": "B017M4IX8W",
+            "cited_variant": "B017M4IX8W"
+          },
+          {
+            "citation_id": "15c28d3698324820",
+            "claim": "This review supports the following need: Keluowan keyboard purchase, Keluowan, silver, 2.4 GHz USB wireless, full size, numeric keypad",
+            "quote": " THANKFULLY THIS INEXPENSIVE KEYBOARD IS PLUG AND PLAY AND COULDN'T BE HAPPIER WITH THE PURCHASE!!",
+            "claim_scope": "displayed_variant",
+            "displayed_variant": "B017M4IX8W",
+            "cited_variant": "B017M4IX8W"
+          }
+        ]
+      },
+      {
+        "card_id": "80773f9b56b343d1",
+        "title": "Keluowan Wireless Keyboard Slim USB 2.4GHZ Full Size Wireless Keyboards Ergonomic Design with Numeric Keypad for Computer Laptop Desktop PC Surface Smart TV and Windows XP/10/8/7, Silver",
+        "category": "keyboard",
+        "price_usd": 15.99,
+        "model_or_variant": null,
+        "attributes": {
+          "number_pad": {
+            "value": true,
+            "source_field": "features[3]",
+            "source_text": "⌨【FULL SIZE & SENSITIVELY RESPONSIVE】A full-size keyboard with a convenient numeric keypad and multi-function keys to improve work efficiency. It features with hotkeys like Mute, play/pause, backward and forward, volume up and down, helping you to increase your workflow and productivity."
+          }
+        },
+        "product_text": "Keluowan Wireless Keyboard Slim USB 2.4GHZ Full Size Wireless Keyboards Ergonomic Design with Numeric Keypad for Computer Laptop Desktop PC Surface Smart TV and Windows XP/10/8/7, Silver 📜【ERGONOMIC & SLIM DESIGN】This keyboard comes with feet and non-slip silicone pads to keep it at the optimal tilt while preventing sliding and wrist injuries after long sessions of typing. The wireless keyboard's slim design ensures that it can be tucked easily into a backpack or the pocket of your laptop. 📶【2.4GHZ WIRELESS TECH & MULTI-DEVICE CONNECTION】The 2.4Ghz wireless technology is that offering approximately 32ft of the range which decreases the number of long cords that you may have to use with your devices, where there is no worry about carrying the extra leads. making it a perfect choice for iMac, MacBook, Laptop, PC, Windows, IOS, Mac OS, Android. 💻【SCISSOR MECHANISM & LOW PROFILE KEYSTROKES】This wireless keyboard equips Scissor-switch construction low-profile keys, silent to press and rebound quickly, improving your work efficiency. The scissor mechanism beneath each key provides you with a remarkably comfortable and precise typing experience. ⌨【FULL SIZE & SENSITIVELY RESPONSIVE】A full-size keyboard with a convenient numeric keypad and multi-function keys to improve work efficiency. ",
+        "citations": []
+      }
+    ]
+  }
+]

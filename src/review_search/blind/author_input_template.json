@@ -1,0 +1,21 @@
+{
+  "author": "",
+  "author_saw_development_rankings": null,
+  "tasks": [
+    {
+      "stratum": "scenario",
+      "request": "",
+      "query": {
+        "category": "",
+        "budget_usd": null,
+        "budget_op": null,
+        "scenario": "",
+        "must": [],
+        "preferences": []
+      },
+      "solution_status": "verified_solvable",
+      "verification_note": "",
+      "reference_item_ids": []
+    }
+  ]
+}

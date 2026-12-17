@@ -1,0 +1,1368 @@
+{
+  "cases": [
+    {
+      "query_id": "integration_earbuds",
+      "config": "text",
+      "previous_top2": [
+        "B09PN6YZVP",
+        "B0BL79KPTX"
+      ],
+      "reviewed_top2": [
+        "B09PN6YZVP",
+        "B0BL79KPTX"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_earbuds",
+      "config": "text_review",
+      "previous_top2": [
+        "B09DB8XK9Y",
+        "B0BKGXHMRW"
+      ],
+      "reviewed_top2": [
+        "B09DB8XK9Y",
+        "B0BKGXHMRW"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_earbuds",
+      "config": "text_als",
+      "previous_top2": [
+        "B09PN6YZVP",
+        "B0BL79KPTX"
+      ],
+      "reviewed_top2": [
+        "B09PN6YZVP",
+        "B0BL79KPTX"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_earbuds",
+      "config": "full",
+      "previous_top2": [
+        "B09DB8XK9Y",
+        "B0BKGXHMRW"
+      ],
+      "reviewed_top2": [
+        "B09DB8XK9Y",
+        "B0BKGXHMRW"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_keyboard",
+      "config": "text",
+      "previous_top2": [
+        "B003EGY6Y8",
+        "B09R6V6KLL"
+      ],
+      "reviewed_top2": [
+        "B003EGY6Y8",
+        "B09R6V6KLL"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_keyboard",
+      "config": "text_review",
+      "previous_top2": [
+        "B09X983942",
+        "B003EGY6Y8"
+      ],
+      "reviewed_top2": [
+        "B09X983942",
+        "B003EGY6Y8"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_keyboard",
+      "config": "text_als",
+      "previous_top2": [
+        "B003EGY6Y8",
+        "B09R6V6KLL"
+      ],
+      "reviewed_top2": [
+        "B003EGY6Y8",
+        "B09R6V6KLL"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_keyboard",
+      "config": "full",
+      "previous_top2": [
+        "B09X983942",
+        "B003EGY6Y8"
+      ],
+      "reviewed_top2": [
+        "B09X983942",
+        "B003EGY6Y8"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_headphones",
+      "config": "text",
+      "previous_top2": [
+        "B0B6SQMZ4P",
+        "B081RBT9HM"
+      ],
+      "reviewed_top2": [
+        "B0B6SQMZ4P",
+        "B081RBT9HM"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_headphones",
+      "config": "text_review",
+      "previous_top2": [
+        "B094ZNRZMD",
+        "B0B6SQMZ4P"
+      ],
+      "reviewed_top2": [
+        "B094ZNRZMD",
+        "B0B6SQMZ4P"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_headphones",
+      "config": "text_als",
+      "previous_top2": [
+        "B0B6SQMZ4P",
+        "B081RBT9HM"
+      ],
+      "reviewed_top2": [
+        "B0B6SQMZ4P",
+        "B081RBT9HM"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_headphones",
+      "config": "full",
+      "previous_top2": [
+        "B094ZNRZMD",
+        "B0B6SQMZ4P"
+      ],
+      "reviewed_top2": [
+        "B094ZNRZMD",
+        "B0B6SQMZ4P"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_speakers",
+      "config": "text",
+      "previous_top2": [
+        "B09BDBFXY9",
+        "B0967MXGRH"
+      ],
+      "reviewed_top2": [
+        "B09BDBFXY9",
+        "B0967MXGRH"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_speakers",
+      "config": "text_review",
+      "previous_top2": [
+        "B0967MXGRH",
+        "B0C22RVP35"
+      ],
+      "reviewed_top2": [
+        "B0967MXGRH",
+        "B0C22RVP35"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_speakers",
+      "config": "text_als",
+      "previous_top2": [
+        "B09BDBFXY9",
+        "B0967MXGRH"
+      ],
+      "reviewed_top2": [
+        "B09BDBFXY9",
+        "B0967MXGRH"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_speakers",
+      "config": "full",
+      "previous_top2": [
+        "B0967MXGRH",
+        "B0C22RVP35"
+      ],
+      "reviewed_top2": [
+        "B0967MXGRH",
+        "B0C22RVP35"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_computers",
+      "config": "text",
+      "previous_top2": [
+        "B09WYFWH2Y",
+        "B00HARCHZ2"
+      ],
+      "reviewed_top2": [
+        "B09WYFWH2Y",
+        "B00HARCHZ2"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_computers",
+      "config": "text_review",
+      "previous_top2": [
+        "B019K2QQPQ",
+        "B09WYFWH2Y"
+      ],
+      "reviewed_top2": [
+        "B019K2QQPQ",
+        "B09WYFWH2Y"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_computers",
+      "config": "text_als",
+      "previous_top2": [
+        "B09WYFWH2Y",
+        "B00HARCHZ2"
+      ],
+      "reviewed_top2": [
+        "B09WYFWH2Y",
+        "B00HARCHZ2"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_computers",
+      "config": "full",
+      "previous_top2": [
+        "B019K2QQPQ",
+        "B09WYFWH2Y"
+      ],
+      "reviewed_top2": [
+        "B019K2QQPQ",
+        "B09WYFWH2Y"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_monitors",
+      "config": "text",
+      "previous_top2": [
+        "B0B97BKQJV",
+        "B09R234T64"
+      ],
+      "reviewed_top2": [
+        "B0B97BKQJV",
+        "B09R234T64"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_monitors",
+      "config": "text_review",
+      "previous_top2": [
+        "B07H8P9QX2",
+        "B0B97BKQJV"
+      ],
+      "reviewed_top2": [
+        "B07H8P9QX2",
+        "B0B97BKQJV"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_monitors",
+      "config": "text_als",
+      "previous_top2": [
+        "B0B97BKQJV",
+        "B09R234T64"
+      ],
+      "reviewed_top2": [
+        "B0B97BKQJV",
+        "B09R234T64"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_monitors",
+      "config": "full",
+      "previous_top2": [
+        "B07H8P9QX2",
+        "B0B97BKQJV"
+      ],
+      "reviewed_top2": [
+        "B07H8P9QX2",
+        "B0B97BKQJV"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_mobile_phones",
+      "config": "text",
+      "previous_top2": [],
+      "reviewed_top2": [],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_mobile_phones",
+      "config": "text_review",
+      "previous_top2": [],
+      "reviewed_top2": [],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_mobile_phones",
+      "config": "text_als",
+      "previous_top2": [],
+      "reviewed_top2": [],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_mobile_phones",
+      "config": "full",
+      "previous_top2": [],
+      "reviewed_top2": [],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_cameras",
+      "config": "text",
+      "previous_top2": [
+        "B074QK3268",
+        "B0BFF7418N"
+      ],
+      "reviewed_top2": [
+        "B074QK3268",
+        "B0BFF7418N"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_cameras",
+      "config": "text_review",
+      "previous_top2": [
+        "B0BLVS2ZBS",
+        "B09V28P31X"
+      ],
+      "reviewed_top2": [
+        "B0BLVS2ZBS",
+        "B09V28P31X"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_cameras",
+      "config": "text_als",
+      "previous_top2": [
+        "B074QK3268",
+        "B0BFF7418N"
+      ],
+      "reviewed_top2": [
+        "B074QK3268",
+        "B0BFF7418N"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_cameras",
+      "config": "full",
+      "previous_top2": [
+        "B0BLVS2ZBS",
+        "B09V28P31X"
+      ],
+      "reviewed_top2": [
+        "B0BLVS2ZBS",
+        "B09V28P31X"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_networking",
+      "config": "text",
+      "previous_top2": [
+        "B00KXBPCIQ",
+        "B07VRMWST8"
+      ],
+      "reviewed_top2": [
+        "B00KXBPCIQ",
+        "B07VRMWST8"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_networking",
+      "config": "text_review",
+      "previous_top2": [
+        "B0BZLMCK51",
+        "B00KXBPCIQ"
+      ],
+      "reviewed_top2": [
+        "B0BZLMCK51",
+        "B00KXBPCIQ"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_networking",
+      "config": "text_als",
+      "previous_top2": [
+        "B00KXBPCIQ",
+        "B07VRMWST8"
+      ],
+      "reviewed_top2": [
+        "B00KXBPCIQ",
+        "B07VRMWST8"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_networking",
+      "config": "full",
+      "previous_top2": [
+        "B0BZLMCK51",
+        "B00KXBPCIQ"
+      ],
+      "reviewed_top2": [
+        "B0BZLMCK51",
+        "B00KXBPCIQ"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_storage",
+      "config": "text",
+      "previous_top2": [
+        "B08141WKKT",
+        "B08N6WN124"
+      ],
+      "reviewed_top2": [
+        "B08141WKKT",
+        "B08N6WN124"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_storage",
+      "config": "text_review",
+      "previous_top2": [
+        "B00H97YVBG",
+        "B07PGLCMPG"
+      ],
+      "reviewed_top2": [
+        "B00H97YVBG",
+        "B07PGLCMPG"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_storage",
+      "config": "text_als",
+      "previous_top2": [
+        "B08141WKKT",
+        "B08N6WN124"
+      ],
+      "reviewed_top2": [
+        "B08141WKKT",
+        "B08N6WN124"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_storage",
+      "config": "full",
+      "previous_top2": [
+        "B00H97YVBG",
+        "B07PGLCMPG"
+      ],
+      "reviewed_top2": [
+        "B00H97YVBG",
+        "B07PGLCMPG"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_accessories",
+      "config": "text",
+      "previous_top2": [
+        "B001GV6A3S",
+        "B06ZYCJ6H8"
+      ],
+      "reviewed_top2": [
+        "B001GV6A3S",
+        "B06ZYCJ6H8"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_accessories",
+      "config": "text_review",
+      "previous_top2": [
+        "B08397HN5Z",
+        "B07BHXPYPV"
+      ],
+      "reviewed_top2": [
+        "B08397HN5Z",
+        "B07BHXPYPV"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_accessories",
+      "config": "text_als",
+      "previous_top2": [
+        "B001GV6A3S",
+        "B06ZYCJ6H8"
+      ],
+      "reviewed_top2": [
+        "B001GV6A3S",
+        "B06ZYCJ6H8"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_accessories",
+      "config": "full",
+      "previous_top2": [
+        "B08397HN5Z",
+        "B07BHXPYPV"
+      ],
+      "reviewed_top2": [
+        "B08397HN5Z",
+        "B07BHXPYPV"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_computer_components",
+      "config": "text",
+      "previous_top2": [
+        "B07Z1BK7NG",
+        "B00KFNEFUI"
+      ],
+      "reviewed_top2": [
+        "B07Z1BK7NG",
+        "B00KFNEFUI"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_computer_components",
+      "config": "text_review",
+      "previous_top2": [
+        "B07Z1BK7NG",
+        "B07RWDZ3HG"
+      ],
+      "reviewed_top2": [
+        "B07Z1BK7NG",
+        "B07RWDZ3HG"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_computer_components",
+      "config": "text_als",
+      "previous_top2": [
+        "B07Z1BK7NG",
+        "B00KFNEFUI"
+      ],
+      "reviewed_top2": [
+        "B07Z1BK7NG",
+        "B00KFNEFUI"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_computer_components",
+      "config": "full",
+      "previous_top2": [
+        "B07Z1BK7NG",
+        "B07RWDZ3HG"
+      ],
+      "reviewed_top2": [
+        "B07Z1BK7NG",
+        "B07RWDZ3HG"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_computer_peripherals",
+      "config": "text",
+      "previous_top2": [
+        "B0B4GK8FBL",
+        "B08S7BP784"
+      ],
+      "reviewed_top2": [
+        "B0B4GK8FBL",
+        "B08S7BP784"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_computer_peripherals",
+      "config": "text_review",
+      "previous_top2": [
+        "B0B4GK8FBL",
+        "B0BLWF2S7N"
+      ],
+      "reviewed_top2": [
+        "B0B4GK8FBL",
+        "B0BLWF2S7N"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_computer_peripherals",
+      "config": "text_als",
+      "previous_top2": [
+        "B0B4GK8FBL",
+        "B08S7BP784"
+      ],
+      "reviewed_top2": [
+        "B0B4GK8FBL",
+        "B08S7BP784"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_computer_peripherals",
+      "config": "full",
+      "previous_top2": [
+        "B0B4GK8FBL",
+        "B0BLWF2S7N"
+      ],
+      "reviewed_top2": [
+        "B0B4GK8FBL",
+        "B0BLWF2S7N"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_television_video",
+      "config": "text",
+      "previous_top2": [
+        "B081J3K35P",
+        "B00QFFL10C"
+      ],
+      "reviewed_top2": [
+        "B081J3K35P",
+        "B00QFFL10C"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_television_video",
+      "config": "text_review",
+      "previous_top2": [
+        "B081J3K35P",
+        "B00QFFL10C"
+      ],
+      "reviewed_top2": [
+        "B081J3K35P",
+        "B00QFFL10C"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_television_video",
+      "config": "text_als",
+      "previous_top2": [
+        "B081J3K35P",
+        "B00QFFL10C"
+      ],
+      "reviewed_top2": [
+        "B081J3K35P",
+        "B00QFFL10C"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_television_video",
+      "config": "full",
+      "previous_top2": [
+        "B081J3K35P",
+        "B00QFFL10C"
+      ],
+      "reviewed_top2": [
+        "B081J3K35P",
+        "B00QFFL10C"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_audio",
+      "config": "text",
+      "previous_top2": [
+        "B018ILAA2K",
+        "B00S92C4YG"
+      ],
+      "reviewed_top2": [
+        "B018ILAA2K",
+        "B00S92C4YG"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_audio",
+      "config": "text_review",
+      "previous_top2": [
+        "B0B6RKJ4VV",
+        "B0BHT1MV95"
+      ],
+      "reviewed_top2": [
+        "B0B6RKJ4VV",
+        "B0BHT1MV95"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_audio",
+      "config": "text_als",
+      "previous_top2": [
+        "B018ILAA2K",
+        "B00S92C4YG"
+      ],
+      "reviewed_top2": [
+        "B018ILAA2K",
+        "B00S92C4YG"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_audio",
+      "config": "full",
+      "previous_top2": [
+        "B0B6RKJ4VV",
+        "B0BHT1MV95"
+      ],
+      "reviewed_top2": [
+        "B0B6RKJ4VV",
+        "B0BHT1MV95"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_wearables",
+      "config": "text",
+      "previous_top2": [
+        "B09MJRJQBJ",
+        "B09MSKVQWW"
+      ],
+      "reviewed_top2": [
+        "B09MJRJQBJ",
+        "B09MSKVQWW"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_wearables",
+      "config": "text_review",
+      "previous_top2": [
+        "B09MJRJQBJ",
+        "B09MSKVQWW"
+      ],
+      "reviewed_top2": [
+        "B09MJRJQBJ",
+        "B09MSKVQWW"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_wearables",
+      "config": "text_als",
+      "previous_top2": [
+        "B09MJRJQBJ",
+        "B09MSKVQWW"
+      ],
+      "reviewed_top2": [
+        "B09MJRJQBJ",
+        "B09MSKVQWW"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_wearables",
+      "config": "full",
+      "previous_top2": [
+        "B09MJRJQBJ",
+        "B09MSKVQWW"
+      ],
+      "reviewed_top2": [
+        "B09MJRJQBJ",
+        "B09MSKVQWW"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_camera_photo",
+      "config": "text",
+      "previous_top2": [
+        "B092RXK3YV",
+        "B0BVYXDPW4"
+      ],
+      "reviewed_top2": [
+        "B092RXK3YV",
+        "B0BVYXDPW4"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_camera_photo",
+      "config": "text_review",
+      "previous_top2": [
+        "B07BRX61RB",
+        "B014TUZ92U"
+      ],
+      "reviewed_top2": [
+        "B07BRX61RB",
+        "B014TUZ92U"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_camera_photo",
+      "config": "text_als",
+      "previous_top2": [
+        "B092RXK3YV",
+        "B0BVYXDPW4"
+      ],
+      "reviewed_top2": [
+        "B092RXK3YV",
+        "B0BVYXDPW4"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_camera_photo",
+      "config": "full",
+      "previous_top2": [
+        "B07BRX61RB",
+        "B014TUZ92U"
+      ],
+      "reviewed_top2": [
+        "B07BRX61RB",
+        "B014TUZ92U"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_gps",
+      "config": "text",
+      "previous_top2": [],
+      "reviewed_top2": [],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_gps",
+      "config": "text_review",
+      "previous_top2": [],
+      "reviewed_top2": [],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_gps",
+      "config": "text_als",
+      "previous_top2": [],
+      "reviewed_top2": [],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_gps",
+      "config": "full",
+      "previous_top2": [],
+      "reviewed_top2": [],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_car_electronics",
+      "config": "text",
+      "previous_top2": [
+        "B00XK7J5GU",
+        "B0007LCKNC"
+      ],
+      "reviewed_top2": [
+        "B00XK7J5GU",
+        "B0007LCKNC"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_car_electronics",
+      "config": "text_review",
+      "previous_top2": [
+        "B08MX2RVNT",
+        "B07CRTDMC3"
+      ],
+      "reviewed_top2": [
+        "B08MX2RVNT",
+        "B07CRTDMC3"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_car_electronics",
+      "config": "text_als",
+      "previous_top2": [
+        "B00XK7J5GU",
+        "B0007LCKNC"
+      ],
+      "reviewed_top2": [
+        "B00XK7J5GU",
+        "B0007LCKNC"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_car_electronics",
+      "config": "full",
+      "previous_top2": [
+        "B08MX2RVNT",
+        "B07CRTDMC3"
+      ],
+      "reviewed_top2": [
+        "B08MX2RVNT",
+        "B07CRTDMC3"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_ebook_readers",
+      "config": "text",
+      "previous_top2": [
+        "1450559883",
+        "B09V8F3P91"
+      ],
+      "reviewed_top2": [
+        "1450559883",
+        "B09V8F3P91"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_ebook_readers",
+      "config": "text_review",
+      "previous_top2": [
+        "1450559883",
+        "B09V8F3P91"
+      ],
+      "reviewed_top2": [
+        "1450559883",
+        "B09V8F3P91"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_ebook_readers",
+      "config": "text_als",
+      "previous_top2": [
+        "1450559883",
+        "B09V8F3P91"
+      ],
+      "reviewed_top2": [
+        "1450559883",
+        "B09V8F3P91"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_ebook_readers",
+      "config": "full",
+      "previous_top2": [
+        "1450559883",
+        "B09V8F3P91"
+      ],
+      "reviewed_top2": [
+        "1450559883",
+        "B09V8F3P91"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_other_electronics",
+      "config": "text",
+      "previous_top2": [
+        "B0BPSKPRBM",
+        "B00FPVNU6A"
+      ],
+      "reviewed_top2": [
+        "B0BPSKPRBM",
+        "B00FPVNU6A"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_other_electronics",
+      "config": "text_review",
+      "previous_top2": [
+        "B08TJ3JC8Y",
+        "B0BXZ4D1C2"
+      ],
+      "reviewed_top2": [
+        "B08TJ3JC8Y",
+        "B0BXZ4D1C2"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_other_electronics",
+      "config": "text_als",
+      "previous_top2": [
+        "B0BPSKPRBM",
+        "B00FPVNU6A"
+      ],
+      "reviewed_top2": [
+        "B0BPSKPRBM",
+        "B00FPVNU6A"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_other_electronics",
+      "config": "full",
+      "previous_top2": [
+        "B08TJ3JC8Y",
+        "B0BXZ4D1C2"
+      ],
+      "reviewed_top2": [
+        "B08TJ3JC8Y",
+        "B0BXZ4D1C2"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_keyboard_quiet",
+      "config": "text",
+      "previous_top2": [
+        "B0BJ2VD62T",
+        "B075M92NQV"
+      ],
+      "reviewed_top2": [
+        "B0BJ2VD62T",
+        "B075M92NQV"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_keyboard_quiet",
+      "config": "text_review",
+      "previous_top2": [
+        "B075M92NQV",
+        "B0B913XQX7"
+      ],
+      "reviewed_top2": [
+        "B075M92NQV",
+        "B0B913XQX7"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_keyboard_quiet",
+      "config": "text_als",
+      "previous_top2": [
+        "B0BJ2VD62T",
+        "B075M92NQV"
+      ],
+      "reviewed_top2": [
+        "B0BJ2VD62T",
+        "B075M92NQV"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_keyboard_quiet",
+      "config": "full",
+      "previous_top2": [
+        "B075M92NQV",
+        "B0B913XQX7"
+      ],
+      "reviewed_top2": [
+        "B075M92NQV",
+        "B0B913XQX7"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_empty_budget",
+      "config": "text",
+      "previous_top2": [],
+      "reviewed_top2": [],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_empty_budget",
+      "config": "text_review",
+      "previous_top2": [],
+      "reviewed_top2": [],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_empty_budget",
+      "config": "text_als",
+      "previous_top2": [],
+      "reviewed_top2": [],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_empty_budget",
+      "config": "full",
+      "previous_top2": [],
+      "reviewed_top2": [],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_unknown_category",
+      "config": "text",
+      "previous_top2": [],
+      "reviewed_top2": [],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_unknown_category",
+      "config": "text_review",
+      "previous_top2": [],
+      "reviewed_top2": [],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_unknown_category",
+      "config": "text_als",
+      "previous_top2": [],
+      "reviewed_top2": [],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_unknown_category",
+      "config": "full",
+      "previous_top2": [],
+      "reviewed_top2": [],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_demo_keyboard",
+      "config": "text",
+      "previous_top2": [
+        "B0B7ZQKWVN",
+        "B075M92NQV"
+      ],
+      "reviewed_top2": [
+        "B0B7ZQKWVN",
+        "B075M92NQV"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_demo_keyboard",
+      "config": "text_review",
+      "previous_top2": [
+        "B075M92NQV",
+        "B0BBDQRTWY"
+      ],
+      "reviewed_top2": [
+        "B075M92NQV",
+        "B0BBDQRTWY"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_demo_keyboard",
+      "config": "text_als",
+      "previous_top2": [
+        "B0BBDQRTWY",
+        "B075M92NQV"
+      ],
+      "reviewed_top2": [
+        "B0BBDQRTWY",
+        "B075M92NQV"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_demo_keyboard",
+      "config": "full",
+      "previous_top2": [
+        "B075M92NQV",
+        "B0BBDQRTWY"
+      ],
+      "reviewed_top2": [
+        "B075M92NQV",
+        "B0BBDQRTWY"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_earbuds_fit",
+      "config": "text",
+      "previous_top2": [
+        "B0BF45JLWL",
+        "B0BKGXHMRW"
+      ],
+      "reviewed_top2": [
+        "B0BF45JLWL",
+        "B0BKGXHMRW"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_earbuds_fit",
+      "config": "text_review",
+      "previous_top2": [
+        "B09DB8XK9Y",
+        "B0BZ6XH3LC"
+      ],
+      "reviewed_top2": [
+        "B09DB8XK9Y",
+        "B0BZ6XH3LC"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_earbuds_fit",
+      "config": "text_als",
+      "previous_top2": [
+        "B0BF45JLWL",
+        "B0BKGXHMRW"
+      ],
+      "reviewed_top2": [
+        "B0BF45JLWL",
+        "B0BKGXHMRW"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    },
+    {
+      "query_id": "integration_earbuds_fit",
+      "config": "full",
+      "previous_top2": [
+        "B09DB8XK9Y",
+        "B0BZ6XH3LC"
+      ],
+      "reviewed_top2": [
+        "B09DB8XK9Y",
+        "B0BZ6XH3LC"
+      ],
+      "order_changed": false,
+      "set_changed": false
+    }
+  ],
+  "requests": 104,
+  "top2_order_changed": 0,
+  "top2_set_changed": 0,
+  "note": "Technical probes only; ranking changes are not relevance gains."
+}

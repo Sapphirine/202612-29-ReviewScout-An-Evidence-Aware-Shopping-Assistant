@@ -1,0 +1,12 @@
+{
+  "python": "3.14.0",
+  "platform": "macOS-15.7.9-arm64-arm-64bit-Mach-O",
+  "packages": {
+    "numpy": "2.4.2",
+    "pyarrow": "26.0.1",
+    "pyspark": "4.0.1",
+    "pytest": "9.2.0"
+  },
+  "spark_started_this_run": false,
+  "als_reused": true
+}

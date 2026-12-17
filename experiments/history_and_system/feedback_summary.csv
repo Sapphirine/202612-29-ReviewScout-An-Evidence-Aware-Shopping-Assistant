@@ -1,0 +1,5 @@
+﻿mode,stars,profiles,usable,top3_signal,changed_vs_baseline,changed_1_vs_5
+text_als,1,20,20,20,20,0
+text_als,5,20,20,20,20,0
+itemknn,1,20,0,0,1,0
+itemknn,5,20,20,0,1,0

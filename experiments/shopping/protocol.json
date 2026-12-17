@@ -1,0 +1,31 @@
+{
+  "tasks_sha256": "623159fc58304087733bb77797bbe0e100a2715ca96ea6ef2eb7892564710860",
+  "release": "217eb2412793da59aba68d8a0e4a7dbd9c1fd845495daf03127b4cd8c2c05775",
+  "index": {
+    "release": "217eb2412793da59aba68d8a0e4a7dbd9c1fd845495daf03127b4cd8c2c05775",
+    "evidence": "fec87b211824600e3b9061adde728efb2c57f2f61995e5a8c695d48187d6ae33",
+    "model_manifest": "910fc192af0990f384aa9a797d887aed0769d2cb3b59615a5e07dea57b9c31a4",
+    "index_code": "672cc0ef276cb51843d0e3b3ff918a7901b85bcbb9fa063c622a9141e1d7c267",
+    "encoder_code": "53cdfdc58d2c2de4b2b095b8abc27a99c8f7a80e0092b9dee9ba144e95d4057f",
+    "shape": [
+      112990,
+      384
+    ],
+    "vectors": "4d2c7a47b6e82ce4c5f8c2950ed9f0c0061fd65b405ec6993b5bf890d8a1628e"
+  },
+  "code": "65a85b0ccd25dccab6b731af14544658128f601b5ed0cf9766333be8e91be6e8",
+  "primary": "QHit@3, M3 vs M0, 24 scenarios; exploratory; practical difference 0.05",
+  "methods": [
+    "M0 training distinct users",
+    "M1 product BM25",
+    "M2 lexical product + reviews",
+    "M3 M2 + semantic reviews"
+  ],
+  "controls": "shared eligible IDs, anonymous, frozen queries + model tokens; exact and empty controls separate",
+  "metrics": "2 qualifies, 1 partial, 0/hard_unknown/hard_violation zero; pooled graded nDCG@3 (zero if no gain)",
+  "judging": "single assistant catalog assessment, method and rank masked, no reviews or generated claims; not independent",
+  "latency": "CPU rank only incl. common eligibility pass, excludes model load, UI and LLM, 3 warmed cycles",
+  "ties": "item ID; 100 randomized popularity tie permutations",
+  "seed": 7,
+  "bootstrap": 10000
+}

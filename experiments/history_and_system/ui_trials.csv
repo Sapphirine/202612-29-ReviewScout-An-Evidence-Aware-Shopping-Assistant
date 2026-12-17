@@ -1,0 +1,151 @@
+﻿cycle,mode,query,ms,status,cards,executed,algorithm,feedback,ids
+0,+ Review Semantic Search,Find headphones under $80,8787.331200030167,ok,3,review_semantic,active,0,B094ZNRZMD|B0B6SQMZ4P|B09WTY86N6
+0,+ Review Semantic Search,Find a keyboard under $50,113.33720001857728,ok,3,review_semantic,active,0,B09X983942|B0BKFX6FWW|B09R6V6KLL
+0,+ Review Semantic Search,Find earbuds under $60,98.07279997039586,ok,3,review_semantic,active,0,B0BKGXHMRW|B0BZ6XH3LC|B09DB8XK9Y
+0,+ Review Semantic Search,Find a monitor under $160,102.41709998808801,ok,3,review_semantic,active,0,B09SJ9192T|B0B97BKQJV|B07H8P9QX2
+0,+ Review Semantic Search,Find a speaker under $100,100.99690000060946,ok,3,review_semantic,active,0,B0C22RVP35|B00XJB88OW|B0967MXGRH
+0,+ Review Semantic Search,Find cameras under $120,119.83219999819994,ok,3,review_semantic,active,0,B0BLVS2ZBS|B09V28P31X|B0BF59V2F7
+0,Base Agent,Find headphones under $80,98.06260000914335,ok,3,text,,0,B0B6SQMZ4P|B081RBT9HM|B09414PJ6Q
+0,Base Agent,Find a keyboard under $50,81.63109997985885,ok,3,text,,0,B003EGY6Y8|B09R6V6KLL|B09X983942
+0,Base Agent,Find earbuds under $60,86.20960003463551,ok,3,text,,0,B09PN6YZVP|B0BL79KPTX|B0BC82D47P
+0,Base Agent,Find a monitor under $160,83.79950001835823,ok,3,text,,0,B0B97BKQJV|B0B2D6Z7P9|B00BH88LVE
+0,Base Agent,Find a speaker under $100,83.24619999621063,ok,3,text,,0,B09BDBFXY9|B0967MXGRH|B08XSF1KCX
+0,Base Agent,Find cameras under $120,95.19389999331906,ok,3,text,,0,B0BFF7418N|B0BLVS2ZBS|B0B97CMMRT
+0,+ Reviews & Item-KNN,Find headphones under $80,83.37730000494048,ok,3,itemknn,inactive,0,B094ZNRZMD|B0B6SQMZ4P|B09WTY86N6
+0,+ Reviews & Item-KNN,Find a keyboard under $50,85.82570002181455,ok,3,itemknn,inactive,0,B09X983942|B003EGY6Y8|B0BKFX6FWW
+0,+ Reviews & Item-KNN,Find earbuds under $60,84.29720002459362,ok,3,itemknn,inactive,0,B0BKGXHMRW|B09DB8XK9Y|B0BZ6XH3LC
+0,+ Reviews & Item-KNN,Find a monitor under $160,83.54610000969842,ok,3,itemknn,inactive,0,B09SJ9192T|B0B97BKQJV|B07H8P9QX2
+0,+ Reviews & Item-KNN,Find a speaker under $100,96.2326000444591,ok,3,itemknn,inactive,0,B0967MXGRH|B0C22RVP35|B0BNYV9SPD
+0,+ Reviews & Item-KNN,Find cameras under $120,98.56610000133514,ok,3,itemknn,inactive,0,B0BLVS2ZBS|B09V28P31X|B0B97CMMRT
+0,+ Product Reviews,Find headphones under $80,84.10310000181198,ok,3,text_review,,0,B094ZNRZMD|B0B6SQMZ4P|B09WTY86N6
+0,+ Product Reviews,Find a keyboard under $50,85.10049997130409,ok,3,text_review,,0,B09X983942|B003EGY6Y8|B0BKFX6FWW
+0,+ Product Reviews,Find earbuds under $60,88.73059996403754,ok,3,text_review,,0,B0BKGXHMRW|B09DB8XK9Y|B0BZ6XH3LC
+0,+ Product Reviews,Find a monitor under $160,98.21229998487979,ok,3,text_review,,0,B09SJ9192T|B0B97BKQJV|B07H8P9QX2
+0,+ Product Reviews,Find a speaker under $100,103.50970004219562,ok,3,text_review,,0,B0967MXGRH|B0C22RVP35|B0BNYV9SPD
+0,+ Product Reviews,Find cameras under $120,113.84589999215677,ok,3,text_review,,0,B0BLVS2ZBS|B09V28P31X|B0B97CMMRT
+0,+ ALS,Find headphones under $80,95.79729998949915,ok,3,text_als,,0,B0B6SQMZ4P|B081RBT9HM|B09414PJ6Q
+0,+ ALS,Find a keyboard under $50,89.96710000792518,ok,3,text_als,,0,B003EGY6Y8|B09R6V6KLL|B09X983942
+0,+ ALS,Find earbuds under $60,113.53390000294894,ok,3,text_als,,0,B09PN6YZVP|B0BL79KPTX|B0BC82D47P
+0,+ ALS,Find a monitor under $160,103.12250000424683,ok,3,text_als,,0,B0B97BKQJV|B0B2D6Z7P9|B00BH88LVE
+0,+ ALS,Find a speaker under $100,102.9040000285022,ok,3,text_als,,0,B09BDBFXY9|B0967MXGRH|B08XSF1KCX
+0,+ ALS,Find cameras under $120,125.32049999572337,ok,3,text_als,,0,B0BFF7418N|B0BLVS2ZBS|B0B97CMMRT
+1,+ ALS,Find headphones under $80,99.50260003097355,ok,3,text_als,,0,B0B6SQMZ4P|B081RBT9HM|B09414PJ6Q
+1,+ ALS,Find a keyboard under $50,297.94220003532246,ok,3,text_als,,0,B003EGY6Y8|B09R6V6KLL|B09X983942
+1,+ ALS,Find earbuds under $60,94.76249996805564,ok,3,text_als,,0,B09PN6YZVP|B0BL79KPTX|B0BC82D47P
+1,+ ALS,Find a monitor under $160,91.3979999604635,ok,3,text_als,,0,B0B97BKQJV|B0B2D6Z7P9|B00BH88LVE
+1,+ ALS,Find a speaker under $100,98.16080000018701,ok,3,text_als,,0,B09BDBFXY9|B0967MXGRH|B08XSF1KCX
+1,+ ALS,Find cameras under $120,108.77039999468252,ok,3,text_als,,0,B0BFF7418N|B0BLVS2ZBS|B0B97CMMRT
+1,+ Reviews & Item-KNN,Find headphones under $80,90.88529995642602,ok,3,itemknn,inactive,0,B094ZNRZMD|B0B6SQMZ4P|B09WTY86N6
+1,+ Reviews & Item-KNN,Find a keyboard under $50,87.65469997888431,ok,3,itemknn,inactive,0,B09X983942|B003EGY6Y8|B0BKFX6FWW
+1,+ Reviews & Item-KNN,Find earbuds under $60,83.99320003809407,ok,3,itemknn,inactive,0,B0BKGXHMRW|B09DB8XK9Y|B0BZ6XH3LC
+1,+ Reviews & Item-KNN,Find a monitor under $160,84.44509998662397,ok,3,itemknn,inactive,0,B09SJ9192T|B0B97BKQJV|B07H8P9QX2
+1,+ Reviews & Item-KNN,Find a speaker under $100,86.63789997808635,ok,3,itemknn,inactive,0,B0967MXGRH|B0C22RVP35|B0BNYV9SPD
+1,+ Reviews & Item-KNN,Find cameras under $120,300.4607000038959,ok,3,itemknn,inactive,0,B0BLVS2ZBS|B09V28P31X|B0B97CMMRT
+1,+ Product Reviews,Find headphones under $80,98.0007000034675,ok,3,text_review,,0,B094ZNRZMD|B0B6SQMZ4P|B09WTY86N6
+1,+ Product Reviews,Find a keyboard under $50,98.91960001550615,ok,3,text_review,,0,B09X983942|B003EGY6Y8|B0BKFX6FWW
+1,+ Product Reviews,Find earbuds under $60,98.81389996735379,ok,3,text_review,,0,B0BKGXHMRW|B09DB8XK9Y|B0BZ6XH3LC
+1,+ Product Reviews,Find a monitor under $160,102.25880000507459,ok,3,text_review,,0,B09SJ9192T|B0B97BKQJV|B07H8P9QX2
+1,+ Product Reviews,Find a speaker under $100,118.33850003313273,ok,3,text_review,,0,B0967MXGRH|B0C22RVP35|B0BNYV9SPD
+1,+ Product Reviews,Find cameras under $120,116.02050001965836,ok,3,text_review,,0,B0BLVS2ZBS|B09V28P31X|B0B97CMMRT
+1,+ Review Semantic Search,Find headphones under $80,118.5391999897547,ok,3,review_semantic,active,0,B094ZNRZMD|B0B6SQMZ4P|B09WTY86N6
+1,+ Review Semantic Search,Find a keyboard under $50,102.97850001370534,ok,3,review_semantic,active,0,B09X983942|B0BKFX6FWW|B09R6V6KLL
+1,+ Review Semantic Search,Find earbuds under $60,318.01119999727234,ok,3,review_semantic,active,0,B0BKGXHMRW|B0BZ6XH3LC|B09DB8XK9Y
+1,+ Review Semantic Search,Find a monitor under $160,96.1576999980025,ok,3,review_semantic,active,0,B09SJ9192T|B0B97BKQJV|B07H8P9QX2
+1,+ Review Semantic Search,Find a speaker under $100,117.52259999047965,ok,3,review_semantic,active,0,B0C22RVP35|B00XJB88OW|B0967MXGRH
+1,+ Review Semantic Search,Find cameras under $120,115.65469997003675,ok,3,review_semantic,active,0,B0BLVS2ZBS|B09V28P31X|B0BF59V2F7
+1,Base Agent,Find headphones under $80,84.19660001527518,ok,3,text,,0,B0B6SQMZ4P|B081RBT9HM|B09414PJ6Q
+1,Base Agent,Find a keyboard under $50,85.16770001733676,ok,3,text,,0,B003EGY6Y8|B09R6V6KLL|B09X983942
+1,Base Agent,Find earbuds under $60,97.06860000733286,ok,3,text,,0,B09PN6YZVP|B0BL79KPTX|B0BC82D47P
+1,Base Agent,Find a monitor under $160,97.63729997212067,ok,3,text,,0,B0B97BKQJV|B0B2D6Z7P9|B00BH88LVE
+1,Base Agent,Find a speaker under $100,94.05620000325143,ok,3,text,,0,B09BDBFXY9|B0967MXGRH|B08XSF1KCX
+1,Base Agent,Find cameras under $120,119.50959998648614,ok,3,text,,0,B0BFF7418N|B0BLVS2ZBS|B0B97CMMRT
+2,+ Reviews & Item-KNN,Find headphones under $80,103.94370002904907,ok,3,itemknn,inactive,0,B094ZNRZMD|B0B6SQMZ4P|B09WTY86N6
+2,+ Reviews & Item-KNN,Find a keyboard under $50,92.0559999649413,ok,3,itemknn,inactive,0,B09X983942|B003EGY6Y8|B0BKFX6FWW
+2,+ Reviews & Item-KNN,Find earbuds under $60,98.8507000147365,ok,3,itemknn,inactive,0,B0BKGXHMRW|B09DB8XK9Y|B0BZ6XH3LC
+2,+ Reviews & Item-KNN,Find a monitor under $160,100.22360004950315,ok,3,itemknn,inactive,0,B09SJ9192T|B0B97BKQJV|B07H8P9QX2
+2,+ Reviews & Item-KNN,Find a speaker under $100,99.80900003574789,ok,3,itemknn,inactive,0,B0967MXGRH|B0C22RVP35|B0BNYV9SPD
+2,+ Reviews & Item-KNN,Find cameras under $120,118.3545000385493,ok,3,itemknn,inactive,0,B0BLVS2ZBS|B09V28P31X|B0B97CMMRT
+2,+ ALS,Find headphones under $80,92.35039999475703,ok,3,text_als,,0,B0B6SQMZ4P|B081RBT9HM|B09414PJ6Q
+2,+ ALS,Find a keyboard under $50,100.51319998456165,ok,3,text_als,,0,B003EGY6Y8|B09R6V6KLL|B09X983942
+2,+ ALS,Find earbuds under $60,98.61829999135807,ok,3,text_als,,0,B09PN6YZVP|B0BL79KPTX|B0BC82D47P
+2,+ ALS,Find a monitor under $160,300.2672999864444,ok,3,text_als,,0,B0B97BKQJV|B0B2D6Z7P9|B00BH88LVE
+2,+ ALS,Find a speaker under $100,100.37450003437698,ok,3,text_als,,0,B09BDBFXY9|B0967MXGRH|B08XSF1KCX
+2,+ ALS,Find cameras under $120,105.38600001018494,ok,3,text_als,,0,B0BFF7418N|B0BLVS2ZBS|B0B97CMMRT
+2,Base Agent,Find headphones under $80,92.38699998240918,ok,3,text,,0,B0B6SQMZ4P|B081RBT9HM|B09414PJ6Q
+2,Base Agent,Find a keyboard under $50,95.29480000492185,ok,3,text,,0,B003EGY6Y8|B09R6V6KLL|B09X983942
+2,Base Agent,Find earbuds under $60,91.94319997914135,ok,3,text,,0,B09PN6YZVP|B0BL79KPTX|B0BC82D47P
+2,Base Agent,Find a monitor under $160,93.26330001931638,ok,3,text,,0,B0B97BKQJV|B0B2D6Z7P9|B00BH88LVE
+2,Base Agent,Find a speaker under $100,117.11389996344224,ok,3,text,,0,B09BDBFXY9|B0967MXGRH|B08XSF1KCX
+2,Base Agent,Find cameras under $120,116.27699999371544,ok,3,text,,0,B0BFF7418N|B0BLVS2ZBS|B0B97CMMRT
+2,+ Product Reviews,Find headphones under $80,318.32249998115003,ok,3,text_review,,0,B094ZNRZMD|B0B6SQMZ4P|B09WTY86N6
+2,+ Product Reviews,Find a keyboard under $50,99.65990000637248,ok,3,text_review,,0,B09X983942|B003EGY6Y8|B0BKFX6FWW
+2,+ Product Reviews,Find earbuds under $60,99.55789998639375,ok,3,text_review,,0,B0BKGXHMRW|B09DB8XK9Y|B0BZ6XH3LC
+2,+ Product Reviews,Find a monitor under $160,88.37820001645014,ok,3,text_review,,0,B09SJ9192T|B0B97BKQJV|B07H8P9QX2
+2,+ Product Reviews,Find a speaker under $100,100.12759995879605,ok,3,text_review,,0,B0967MXGRH|B0C22RVP35|B0BNYV9SPD
+2,+ Product Reviews,Find cameras under $120,117.34329996397719,ok,3,text_review,,0,B0BLVS2ZBS|B09V28P31X|B0B97CMMRT
+2,+ Review Semantic Search,Find headphones under $80,117.70999996224418,ok,3,review_semantic,active,0,B094ZNRZMD|B0B6SQMZ4P|B09WTY86N6
+2,+ Review Semantic Search,Find a keyboard under $50,105.3651999682188,ok,3,review_semantic,active,0,B09X983942|B0BKFX6FWW|B09R6V6KLL
+2,+ Review Semantic Search,Find earbuds under $60,100.2462999895215,ok,3,review_semantic,active,0,B0BKGXHMRW|B0BZ6XH3LC|B09DB8XK9Y
+2,+ Review Semantic Search,Find a monitor under $160,102.44889999739826,ok,3,review_semantic,active,0,B09SJ9192T|B0B97BKQJV|B07H8P9QX2
+2,+ Review Semantic Search,Find a speaker under $100,337.18219998991117,ok,3,review_semantic,active,0,B0C22RVP35|B00XJB88OW|B0967MXGRH
+2,+ Review Semantic Search,Find cameras under $120,119.97910001082346,ok,3,review_semantic,active,0,B0BLVS2ZBS|B09V28P31X|B0BF59V2F7
+3,+ Product Reviews,Find headphones under $80,110.2818000363186,ok,3,text_review,,0,B094ZNRZMD|B0B6SQMZ4P|B09WTY86N6
+3,+ Product Reviews,Find a keyboard under $50,92.00579999014735,ok,3,text_review,,0,B09X983942|B003EGY6Y8|B0BKFX6FWW
+3,+ Product Reviews,Find earbuds under $60,99.31410005083308,ok,3,text_review,,0,B0BKGXHMRW|B09DB8XK9Y|B0BZ6XH3LC
+3,+ Product Reviews,Find a monitor under $160,116.21539999032393,ok,3,text_review,,0,B09SJ9192T|B0B97BKQJV|B07H8P9QX2
+3,+ Product Reviews,Find a speaker under $100,118.82600001990795,ok,3,text_review,,0,B0967MXGRH|B0C22RVP35|B0BNYV9SPD
+3,+ Product Reviews,Find cameras under $120,114.44179998943582,ok,3,text_review,,0,B0BLVS2ZBS|B09V28P31X|B0B97CMMRT
+3,+ ALS,Find headphones under $80,103.66139997495338,ok,3,text_als,,0,B0B6SQMZ4P|B081RBT9HM|B09414PJ6Q
+3,+ ALS,Find a keyboard under $50,301.31700000492856,ok,3,text_als,,0,B003EGY6Y8|B09R6V6KLL|B09X983942
+3,+ ALS,Find earbuds under $60,89.91239999886602,ok,3,text_als,,0,B09PN6YZVP|B0BL79KPTX|B0BC82D47P
+3,+ ALS,Find a monitor under $160,117.621399986092,ok,3,text_als,,0,B0B97BKQJV|B0B2D6Z7P9|B00BH88LVE
+3,+ ALS,Find a speaker under $100,89.76149995578453,ok,3,text_als,,0,B09BDBFXY9|B0967MXGRH|B08XSF1KCX
+3,+ ALS,Find cameras under $120,110.48819997813553,ok,3,text_als,,0,B0BFF7418N|B0BLVS2ZBS|B0B97CMMRT
+3,Base Agent,Find headphones under $80,97.9393000015989,ok,3,text,,0,B0B6SQMZ4P|B081RBT9HM|B09414PJ6Q
+3,Base Agent,Find a keyboard under $50,101.40819998923689,ok,3,text,,0,B003EGY6Y8|B09R6V6KLL|B09X983942
+3,Base Agent,Find earbuds under $60,89.21210002154112,ok,3,text,,0,B09PN6YZVP|B0BL79KPTX|B0BC82D47P
+3,Base Agent,Find a monitor under $160,91.01420000661165,ok,3,text,,0,B0B97BKQJV|B0B2D6Z7P9|B00BH88LVE
+3,Base Agent,Find a speaker under $100,299.08440000144765,ok,3,text,,0,B09BDBFXY9|B0967MXGRH|B08XSF1KCX
+3,Base Agent,Find cameras under $120,120.09390001185238,ok,3,text,,0,B0BFF7418N|B0BLVS2ZBS|B0B97CMMRT
+3,+ Review Semantic Search,Find headphones under $80,121.68540002312511,ok,3,review_semantic,active,0,B094ZNRZMD|B0B6SQMZ4P|B09WTY86N6
+3,+ Review Semantic Search,Find a keyboard under $50,117.0634999871254,ok,3,review_semantic,active,0,B09X983942|B0BKFX6FWW|B09R6V6KLL
+3,+ Review Semantic Search,Find earbuds under $60,117.50110000139102,ok,3,review_semantic,active,0,B0BKGXHMRW|B0BZ6XH3LC|B09DB8XK9Y
+3,+ Review Semantic Search,Find a monitor under $160,116.50639999425039,ok,3,review_semantic,active,0,B09SJ9192T|B0B97BKQJV|B07H8P9QX2
+3,+ Review Semantic Search,Find a speaker under $100,100.82469996996224,ok,3,review_semantic,active,0,B0C22RVP35|B00XJB88OW|B0967MXGRH
+3,+ Review Semantic Search,Find cameras under $120,132.7333000372164,ok,3,review_semantic,active,0,B0BLVS2ZBS|B09V28P31X|B0BF59V2F7
+3,+ Reviews & Item-KNN,Find headphones under $80,100.09970003739,ok,3,itemknn,inactive,0,B094ZNRZMD|B0B6SQMZ4P|B09WTY86N6
+3,+ Reviews & Item-KNN,Find a keyboard under $50,293.6220999690704,ok,3,itemknn,inactive,0,B09X983942|B003EGY6Y8|B0BKFX6FWW
+3,+ Reviews & Item-KNN,Find earbuds under $60,96.63360001286492,ok,3,itemknn,inactive,0,B0BKGXHMRW|B09DB8XK9Y|B0BZ6XH3LC
+3,+ Reviews & Item-KNN,Find a monitor under $160,100.25499999755993,ok,3,itemknn,inactive,0,B09SJ9192T|B0B97BKQJV|B07H8P9QX2
+3,+ Reviews & Item-KNN,Find a speaker under $100,97.87960001267493,ok,3,itemknn,inactive,0,B0967MXGRH|B0C22RVP35|B0BNYV9SPD
+3,+ Reviews & Item-KNN,Find cameras under $120,105.52340000867844,ok,3,itemknn,inactive,0,B0BLVS2ZBS|B09V28P31X|B0B97CMMRT
+4,+ Product Reviews,Find headphones under $80,100.39989999495447,ok,3,text_review,,0,B094ZNRZMD|B0B6SQMZ4P|B09WTY86N6
+4,+ Product Reviews,Find a keyboard under $50,95.92930000508204,ok,3,text_review,,0,B09X983942|B003EGY6Y8|B0BKFX6FWW
+4,+ Product Reviews,Find earbuds under $60,88.83259998401627,ok,3,text_review,,0,B0BKGXHMRW|B09DB8XK9Y|B0BZ6XH3LC
+4,+ Product Reviews,Find a monitor under $160,93.16819999366999,ok,3,text_review,,0,B09SJ9192T|B0B97BKQJV|B07H8P9QX2
+4,+ Product Reviews,Find a speaker under $100,101.34819999802858,ok,3,text_review,,0,B0967MXGRH|B0C22RVP35|B0BNYV9SPD
+4,+ Product Reviews,Find cameras under $120,338.61109998542815,ok,3,text_review,,0,B0BLVS2ZBS|B09V28P31X|B0B97CMMRT
+4,+ ALS,Find headphones under $80,91.06529998825863,ok,3,text_als,,0,B0B6SQMZ4P|B081RBT9HM|B09414PJ6Q
+4,+ ALS,Find a keyboard under $50,89.52019998105243,ok,3,text_als,,0,B003EGY6Y8|B09R6V6KLL|B09X983942
+4,+ ALS,Find earbuds under $60,90.52029997110367,ok,3,text_als,,0,B09PN6YZVP|B0BL79KPTX|B0BC82D47P
+4,+ ALS,Find a monitor under $160,97.68359997542575,ok,3,text_als,,0,B0B97BKQJV|B0B2D6Z7P9|B00BH88LVE
+4,+ ALS,Find a speaker under $100,101.48149996530265,ok,3,text_als,,0,B09BDBFXY9|B0967MXGRH|B08XSF1KCX
+4,+ ALS,Find cameras under $120,118.044100003317,ok,3,text_als,,0,B0BFF7418N|B0BLVS2ZBS|B0B97CMMRT
+4,+ Review Semantic Search,Find headphones under $80,113.30480000469834,ok,3,review_semantic,active,0,B094ZNRZMD|B0B6SQMZ4P|B09WTY86N6
+4,+ Review Semantic Search,Find a keyboard under $50,106.85739998007193,ok,3,review_semantic,active,0,B09X983942|B0BKFX6FWW|B09R6V6KLL
+4,+ Review Semantic Search,Find earbuds under $60,118.62330004805699,ok,3,review_semantic,active,0,B0BKGXHMRW|B0BZ6XH3LC|B09DB8XK9Y
+4,+ Review Semantic Search,Find a monitor under $160,100.07470002165064,ok,3,review_semantic,active,0,B09SJ9192T|B0B97BKQJV|B07H8P9QX2
+4,+ Review Semantic Search,Find a speaker under $100,100.09640001226217,ok,3,review_semantic,active,0,B0C22RVP35|B00XJB88OW|B0967MXGRH
+4,+ Review Semantic Search,Find cameras under $120,127.66610004473478,ok,3,review_semantic,active,0,B0BLVS2ZBS|B09V28P31X|B0BF59V2F7
+4,+ Reviews & Item-KNN,Find headphones under $80,101.68720001820475,ok,3,itemknn,inactive,0,B094ZNRZMD|B0B6SQMZ4P|B09WTY86N6
+4,+ Reviews & Item-KNN,Find a keyboard under $50,117.66609997721389,ok,3,itemknn,inactive,0,B09X983942|B003EGY6Y8|B0BKFX6FWW
+4,+ Reviews & Item-KNN,Find earbuds under $60,116.21870001545176,ok,3,itemknn,inactive,0,B0BKGXHMRW|B09DB8XK9Y|B0BZ6XH3LC
+4,+ Reviews & Item-KNN,Find a monitor under $160,100.29349999967963,ok,3,itemknn,inactive,0,B09SJ9192T|B0B97BKQJV|B07H8P9QX2
+4,+ Reviews & Item-KNN,Find a speaker under $100,86.1556000309065,ok,3,itemknn,inactive,0,B0967MXGRH|B0C22RVP35|B0BNYV9SPD
+4,+ Reviews & Item-KNN,Find cameras under $120,104.80659996392205,ok,3,itemknn,inactive,0,B0BLVS2ZBS|B09V28P31X|B0B97CMMRT
+4,Base Agent,Find headphones under $80,283.4242000244558,ok,3,text,,0,B0B6SQMZ4P|B081RBT9HM|B09414PJ6Q
+4,Base Agent,Find a keyboard under $50,87.28199999313802,ok,3,text,,0,B003EGY6Y8|B09R6V6KLL|B09X983942
+4,Base Agent,Find earbuds under $60,107.27239999687299,ok,3,text,,0,B09PN6YZVP|B0BL79KPTX|B0BC82D47P
+4,Base Agent,Find a monitor under $160,93.25469995383173,ok,3,text,,0,B0B97BKQJV|B0B2D6Z7P9|B00BH88LVE
+4,Base Agent,Find a speaker under $100,100.87570000905544,ok,3,text,,0,B09BDBFXY9|B0967MXGRH|B08XSF1KCX
+4,Base Agent,Find cameras under $120,117.48319998150691,ok,3,text,,0,B0BFF7418N|B0BLVS2ZBS|B0B97CMMRT

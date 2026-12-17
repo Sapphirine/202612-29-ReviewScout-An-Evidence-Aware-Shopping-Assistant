@@ -1,0 +1,2290 @@
+[
+  {
+    "case_id": "Q01",
+    "solution_status": "verified_solvable",
+    "stratum": "scenario",
+    "arms": {
+      "before_lexical": [
+        "debf0972174b4b34",
+        "e34c8b86348747a7",
+        "73b464412b054771"
+      ],
+      "after_lexical": [
+        "debf0972174b4b34",
+        "e34c8b86348747a7",
+        "73b464412b054771"
+      ],
+      "before_review_semantic": [
+        "debf0972174b4b34",
+        "73b464412b054771",
+        "e34c8b86348747a7"
+      ],
+      "after_review_semantic": [
+        "debf0972174b4b34",
+        "73b464412b054771",
+        "e34c8b86348747a7"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "07dc51b3c4064edc",
+        "b6a16125f7314c8b",
+        "f441991920914a40"
+      ],
+      "after_lexical": [
+        "07dc51b3c4064edc",
+        "b6a16125f7314c8b",
+        "f441991920914a40"
+      ],
+      "before_review_semantic": [
+        "07dc51b3c4064edc",
+        "afb00905f6a14abc",
+        "b6a16125f7314c8b"
+      ],
+      "after_review_semantic": [
+        "07dc51b3c4064edc",
+        "afb00905f6a14abc",
+        "b6a16125f7314c8b"
+      ]
+    },
+    "decoder": {
+      "debf0972174b4b34": "B094ZNRZMD",
+      "e34c8b86348747a7": "B082T33642",
+      "73b464412b054771": "B09WTY86N6"
+    }
+  },
+  {
+    "case_id": "Q02",
+    "solution_status": "verified_solvable",
+    "stratum": "scenario",
+    "arms": {
+      "before_lexical": [
+        "e0e081c1e55c43f5",
+        "2b33a467b04549ce",
+        "93e7de669c1d4bbf"
+      ],
+      "after_lexical": [
+        "e0e081c1e55c43f5",
+        "2b33a467b04549ce",
+        "93e7de669c1d4bbf"
+      ],
+      "before_review_semantic": [
+        "2b33a467b04549ce",
+        "93e7de669c1d4bbf",
+        "e0e081c1e55c43f5"
+      ],
+      "after_review_semantic": [
+        "2b33a467b04549ce",
+        "93e7de669c1d4bbf",
+        "e0e081c1e55c43f5"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "6b08de55c4704bf6",
+        "1bdc1e9f284841d8",
+        "9485d0ebc4014d5d"
+      ],
+      "after_lexical": [
+        "6b08de55c4704bf6",
+        "1bdc1e9f284841d8",
+        "9485d0ebc4014d5d"
+      ],
+      "before_review_semantic": [
+        "1bdc1e9f284841d8",
+        "911653d3d8644b24",
+        "6b7d2ed743034702"
+      ],
+      "after_review_semantic": [
+        "1bdc1e9f284841d8",
+        "911653d3d8644b24",
+        "6b7d2ed743034702"
+      ]
+    },
+    "decoder": {
+      "e0e081c1e55c43f5": "B09GV2PSSP",
+      "2b33a467b04549ce": "B08VNLSM15",
+      "93e7de669c1d4bbf": "B094ZNRZMD"
+    }
+  },
+  {
+    "case_id": "Q03",
+    "solution_status": "verified_solvable",
+    "stratum": "scenario",
+    "arms": {
+      "before_lexical": [
+        "524e363bd3ce44cd",
+        "cfbd18b23c71420f",
+        "4e2a7e7bb1f24ba1"
+      ],
+      "after_lexical": [
+        "524e363bd3ce44cd",
+        "cfbd18b23c71420f",
+        "4e2a7e7bb1f24ba1"
+      ],
+      "before_review_semantic": [
+        "e3dda6df22534923",
+        "524e363bd3ce44cd",
+        "4e2a7e7bb1f24ba1"
+      ],
+      "after_review_semantic": [
+        "e3dda6df22534923",
+        "524e363bd3ce44cd",
+        "4e2a7e7bb1f24ba1"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "08a70a08097343d2",
+        "b7db9c880e754df9",
+        "30172bb6149649d4"
+      ],
+      "after_lexical": [
+        "08a70a08097343d2",
+        "b7db9c880e754df9",
+        "30172bb6149649d4"
+      ],
+      "before_review_semantic": [
+        "7594d78a8942410d",
+        "b31c6e1554de4d42",
+        "30172bb6149649d4"
+      ],
+      "after_review_semantic": [
+        "7594d78a8942410d",
+        "b31c6e1554de4d42",
+        "30172bb6149649d4"
+      ]
+    },
+    "decoder": {
+      "524e363bd3ce44cd": "B094ZNRZMD",
+      "cfbd18b23c71420f": "B0017NVNP0",
+      "4e2a7e7bb1f24ba1": "B00VA0HBDI",
+      "e3dda6df22534923": "B0BL78QGLK"
+    }
+  },
+  {
+    "case_id": "Q04",
+    "solution_status": "verified_solvable",
+    "stratum": "exact",
+    "arms": {
+      "before_lexical": [
+        "0a3f42d2c3f746fd",
+        "9c0dff07cb2a46a1",
+        "bbb733fafda94e44"
+      ],
+      "after_lexical": [
+        "0a3f42d2c3f746fd"
+      ],
+      "before_review_semantic": [
+        "9c0dff07cb2a46a1",
+        "0a3f42d2c3f746fd",
+        "bbb733fafda94e44"
+      ],
+      "after_review_semantic": [
+        "0a3f42d2c3f746fd"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "4e8d431082454eb8",
+        "97a9187f7dd24dca",
+        "5e63dfb212274383"
+      ],
+      "after_lexical": [
+        "4e8d431082454eb8"
+      ],
+      "before_review_semantic": [
+        "bf1ecf1cf95a4e5f",
+        "364c93abfa9f485a",
+        "cc31bd3dff774f98"
+      ],
+      "after_review_semantic": [
+        "364c93abfa9f485a"
+      ]
+    },
+    "decoder": {
+      "0a3f42d2c3f746fd": "B00N315ZLM",
+      "9c0dff07cb2a46a1": "B0BB5B1H73",
+      "bbb733fafda94e44": "B09WTY86N6"
+    }
+  },
+  {
+    "case_id": "Q05",
+    "solution_status": "verified_solvable",
+    "stratum": "exact",
+    "arms": {
+      "before_lexical": [
+        "2a00432e09d04cdb",
+        "201251bff18945b2",
+        "31298dcdfef64639"
+      ],
+      "after_lexical": [
+        "2a00432e09d04cdb"
+      ],
+      "before_review_semantic": [
+        "2a00432e09d04cdb",
+        "201251bff18945b2",
+        "31298dcdfef64639"
+      ],
+      "after_review_semantic": [
+        "2a00432e09d04cdb"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "dcd6bbd096534a64",
+        "892323b7bc594e04",
+        "8e4d00d7f13244d0"
+      ],
+      "after_lexical": [
+        "dcd6bbd096534a64"
+      ],
+      "before_review_semantic": [
+        "0169c46da58442e3",
+        "892323b7bc594e04",
+        "8e4d00d7f13244d0"
+      ],
+      "after_review_semantic": [
+        "0169c46da58442e3"
+      ]
+    },
+    "decoder": {
+      "2a00432e09d04cdb": "B07DD79G31",
+      "201251bff18945b2": "B0BL78QGLK",
+      "31298dcdfef64639": "B082T33642"
+    }
+  },
+  {
+    "case_id": "Q06",
+    "solution_status": "verified_no_solution",
+    "stratum": "no_solution_or_uncertain",
+    "arms": {
+      "before_lexical": [
+        "043b5c9df6a94ae0",
+        "8e950884d67b4601",
+        "089b46ef88e34b4d"
+      ],
+      "after_lexical": [],
+      "before_review_semantic": [
+        "043b5c9df6a94ae0",
+        "8e950884d67b4601",
+        "acf36748888f4eac"
+      ],
+      "after_review_semantic": []
+    },
+    "citations": {
+      "before_lexical": [
+        "80d573d49b7b4f67",
+        "752a1770a4814862",
+        "0737ce505f184154"
+      ],
+      "after_lexical": [],
+      "before_review_semantic": [
+        "d01684363f824686",
+        "f20cc2f59cab4f75",
+        "b0bcf80f44d84be2"
+      ],
+      "after_review_semantic": []
+    },
+    "decoder": {
+      "043b5c9df6a94ae0": "B00JYFT4PO",
+      "8e950884d67b4601": "B09WTY86N6",
+      "089b46ef88e34b4d": "B071RBLY8S",
+      "acf36748888f4eac": "B0BL78QGLK"
+    }
+  },
+  {
+    "case_id": "Q07",
+    "solution_status": "verified_solvable",
+    "stratum": "scenario",
+    "arms": {
+      "before_lexical": [
+        "9cb1aed7067b49a2",
+        "39f4f7097bb3498c",
+        "8336ad5edb5b4246"
+      ],
+      "after_lexical": [
+        "9cb1aed7067b49a2",
+        "39f4f7097bb3498c",
+        "8336ad5edb5b4246"
+      ],
+      "before_review_semantic": [
+        "39f4f7097bb3498c",
+        "9cb1aed7067b49a2",
+        "8336ad5edb5b4246"
+      ],
+      "after_review_semantic": [
+        "39f4f7097bb3498c",
+        "9cb1aed7067b49a2",
+        "8336ad5edb5b4246"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "b5a6cbf0d3b7472f",
+        "329a74d1382d4aa6",
+        "068cf310fd044296"
+      ],
+      "after_lexical": [
+        "b5a6cbf0d3b7472f",
+        "329a74d1382d4aa6",
+        "068cf310fd044296"
+      ],
+      "before_review_semantic": [
+        "329a74d1382d4aa6",
+        "b5a6cbf0d3b7472f",
+        "f6f05d68a7ac457d"
+      ],
+      "after_review_semantic": [
+        "329a74d1382d4aa6",
+        "b5a6cbf0d3b7472f",
+        "f6f05d68a7ac457d"
+      ]
+    },
+    "decoder": {
+      "9cb1aed7067b49a2": "B0BZ6XH3LC",
+      "39f4f7097bb3498c": "B0C4FBB8LN",
+      "8336ad5edb5b4246": "B0BWH9Y3JS"
+    }
+  },
+  {
+    "case_id": "Q08",
+    "solution_status": "verified_solvable",
+    "stratum": "scenario",
+    "arms": {
+      "before_lexical": [
+        "3b3b9522e03b4122",
+        "bcadc303c93540ae",
+        "1f16c7865d91455f"
+      ],
+      "after_lexical": [
+        "3b3b9522e03b4122",
+        "bcadc303c93540ae",
+        "1f16c7865d91455f"
+      ],
+      "before_review_semantic": [
+        "3b3b9522e03b4122",
+        "bcadc303c93540ae",
+        "1f16c7865d91455f"
+      ],
+      "after_review_semantic": [
+        "3b3b9522e03b4122",
+        "bcadc303c93540ae",
+        "1f16c7865d91455f"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "32806ad9bb1e4cd8",
+        "859cdbc6b6d443cf",
+        "dac2896ef19b4a55"
+      ],
+      "after_lexical": [
+        "32806ad9bb1e4cd8",
+        "859cdbc6b6d443cf",
+        "dac2896ef19b4a55"
+      ],
+      "before_review_semantic": [
+        "15a67e18a002453f",
+        "ac112928e72d48a7",
+        "53ab10b2c4914f3a"
+      ],
+      "after_review_semantic": [
+        "15a67e18a002453f",
+        "ac112928e72d48a7",
+        "53ab10b2c4914f3a"
+      ]
+    },
+    "decoder": {
+      "3b3b9522e03b4122": "B0C48TKVX7",
+      "bcadc303c93540ae": "B08Y5LDGQB",
+      "1f16c7865d91455f": "B0BZ6XH3LC"
+    }
+  },
+  {
+    "case_id": "Q09",
+    "solution_status": "verified_solvable",
+    "stratum": "scenario",
+    "arms": {
+      "before_lexical": [
+        "198942e08b304f6d",
+        "70ea4379a8c648af",
+        "7a35b44775ba47b6"
+      ],
+      "after_lexical": [
+        "198942e08b304f6d",
+        "70ea4379a8c648af",
+        "7a35b44775ba47b6"
+      ],
+      "before_review_semantic": [
+        "198942e08b304f6d",
+        "70ea4379a8c648af",
+        "7f477190fd4945db"
+      ],
+      "after_review_semantic": [
+        "198942e08b304f6d",
+        "70ea4379a8c648af",
+        "7f477190fd4945db"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "df5d31f5042d4e6c",
+        "e79b7c4464ef4e71",
+        "77edc986fb8a42f4"
+      ],
+      "after_lexical": [
+        "df5d31f5042d4e6c",
+        "e79b7c4464ef4e71",
+        "77edc986fb8a42f4"
+      ],
+      "before_review_semantic": [
+        "b0c8f4c5de454967",
+        "e79b7c4464ef4e71",
+        "656fe5b4570046e4"
+      ],
+      "after_review_semantic": [
+        "b0c8f4c5de454967",
+        "e79b7c4464ef4e71",
+        "656fe5b4570046e4"
+      ]
+    },
+    "decoder": {
+      "198942e08b304f6d": "B0BZ6XH3LC",
+      "70ea4379a8c648af": "B0B37WTM91",
+      "7a35b44775ba47b6": "B0BLCGPBDM",
+      "7f477190fd4945db": "B079ZNCN64"
+    }
+  },
+  {
+    "case_id": "Q10",
+    "solution_status": "verified_solvable",
+    "stratum": "exact",
+    "arms": {
+      "before_lexical": [
+        "f91ae50212ac411a",
+        "162c8fc9c7de4139",
+        "24d487575ec44927"
+      ],
+      "after_lexical": [
+        "f91ae50212ac411a",
+        "24d487575ec44927"
+      ],
+      "before_review_semantic": [
+        "f91ae50212ac411a",
+        "162c8fc9c7de4139",
+        "0effe1843fec4e99"
+      ],
+      "after_review_semantic": [
+        "24d487575ec44927",
+        "f91ae50212ac411a"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "cb017e577372443b",
+        "d0843b7df1884520",
+        "57812c4a8dc848c1"
+      ],
+      "after_lexical": [
+        "cb017e577372443b",
+        "57812c4a8dc848c1"
+      ],
+      "before_review_semantic": [
+        "33d50166ecd04b93",
+        "ac3bae474a304183",
+        "a7f925f44f524323"
+      ],
+      "after_review_semantic": [
+        "3df99de3c73e46e6",
+        "33d50166ecd04b93"
+      ]
+    },
+    "decoder": {
+      "f91ae50212ac411a": "B07QKX28XR",
+      "162c8fc9c7de4139": "B079ZNCN64",
+      "24d487575ec44927": "B08S7D289N",
+      "0effe1843fec4e99": "B0B76TJ8LS"
+    }
+  },
+  {
+    "case_id": "Q11",
+    "solution_status": "verified_solvable",
+    "stratum": "exact",
+    "arms": {
+      "before_lexical": [
+        "c6662a069fc74dd2",
+        "a8a8176cd0234f55",
+        "feacf6af90944868"
+      ],
+      "after_lexical": [
+        "c6662a069fc74dd2",
+        "adf72e13369d4c32"
+      ],
+      "before_review_semantic": [
+        "a8a8176cd0234f55",
+        "feacf6af90944868",
+        "97be196ee7ae43b6"
+      ],
+      "after_review_semantic": [
+        "c6662a069fc74dd2",
+        "adf72e13369d4c32"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "1d0b812660be44a4",
+        "aab08ab93bc04ba3",
+        "6960469fd2e24bbe"
+      ],
+      "after_lexical": [
+        "1d0b812660be44a4",
+        "87a201c0e0d34e4f"
+      ],
+      "before_review_semantic": [
+        "b4cfee5914074b6d",
+        "ac101f696d1245ce",
+        "ce2e6e41da6249df"
+      ],
+      "after_review_semantic": [
+        "1d0b812660be44a4",
+        "87a201c0e0d34e4f"
+      ]
+    },
+    "decoder": {
+      "c6662a069fc74dd2": "B0913F9PD5",
+      "a8a8176cd0234f55": "B0BZ6XH3LC",
+      "feacf6af90944868": "B09DB8XK9Y",
+      "adf72e13369d4c32": "B092MP13M6",
+      "97be196ee7ae43b6": "B079ZNCN64"
+    }
+  },
+  {
+    "case_id": "Q12",
+    "solution_status": "verified_no_solution",
+    "stratum": "no_solution_or_uncertain",
+    "arms": {
+      "before_lexical": [
+        "aa1d336519cf41c9",
+        "067798f054fd490b",
+        "679ce8e22c134888"
+      ],
+      "after_lexical": [],
+      "before_review_semantic": [
+        "aa1d336519cf41c9",
+        "067798f054fd490b",
+        "679ce8e22c134888"
+      ],
+      "after_review_semantic": []
+    },
+    "citations": {
+      "before_lexical": [
+        "8eaae12d06444f40",
+        "bcc6d2ee13c245e1",
+        "c42bf7e42f244ea6"
+      ],
+      "after_lexical": [],
+      "before_review_semantic": [
+        "f07afc84647a49fc",
+        "bcc6d2ee13c245e1",
+        "40ef2a51f01f4f6e"
+      ],
+      "after_review_semantic": []
+    },
+    "decoder": {
+      "aa1d336519cf41c9": "B09DB8XK9Y",
+      "067798f054fd490b": "B0BKGXHMRW",
+      "679ce8e22c134888": "B0B3MKYSFC"
+    }
+  },
+  {
+    "case_id": "Q13",
+    "solution_status": "verified_solvable",
+    "stratum": "scenario",
+    "arms": {
+      "before_lexical": [
+        "1da2d80fb9894a42",
+        "98de368d5a2c43c7",
+        "48ab5026c5114dfb"
+      ],
+      "after_lexical": [
+        "1da2d80fb9894a42",
+        "98de368d5a2c43c7",
+        "48ab5026c5114dfb"
+      ],
+      "before_review_semantic": [
+        "98de368d5a2c43c7",
+        "1da2d80fb9894a42",
+        "48ab5026c5114dfb"
+      ],
+      "after_review_semantic": [
+        "98de368d5a2c43c7",
+        "1da2d80fb9894a42",
+        "48ab5026c5114dfb"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "9571d68151654fde",
+        "6d9b2accf84c4c95"
+      ],
+      "after_lexical": [
+        "9571d68151654fde",
+        "6d9b2accf84c4c95"
+      ],
+      "before_review_semantic": [
+        "6d9b2accf84c4c95",
+        "1d0a0945b3cd4317"
+      ],
+      "after_review_semantic": [
+        "6d9b2accf84c4c95",
+        "1d0a0945b3cd4317"
+      ]
+    },
+    "decoder": {
+      "1da2d80fb9894a42": "B0BBDQRTWY",
+      "98de368d5a2c43c7": "B0B913XQX7",
+      "48ab5026c5114dfb": "B09KXMCQJW"
+    }
+  },
+  {
+    "case_id": "Q14",
+    "solution_status": "verified_solvable",
+    "stratum": "scenario",
+    "arms": {
+      "before_lexical": [
+        "a362497572b94ae7",
+        "ebbb8b9d55ce42f7",
+        "c165a7d2bb3745e4"
+      ],
+      "after_lexical": [
+        "a362497572b94ae7",
+        "ebbb8b9d55ce42f7",
+        "c165a7d2bb3745e4"
+      ],
+      "before_review_semantic": [
+        "ebbb8b9d55ce42f7",
+        "a362497572b94ae7",
+        "a3df2ab01ffa4af1"
+      ],
+      "after_review_semantic": [
+        "ebbb8b9d55ce42f7",
+        "a362497572b94ae7",
+        "a3df2ab01ffa4af1"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "27ea18b3c86f4716",
+        "6dfb7b1b06914f1d",
+        "ddbeb8269db14dbd"
+      ],
+      "after_lexical": [
+        "27ea18b3c86f4716",
+        "6dfb7b1b06914f1d",
+        "ddbeb8269db14dbd"
+      ],
+      "before_review_semantic": [
+        "583d1daf1e6646eb",
+        "2fe741276cf242f6",
+        "b62334e3e0f64ec3"
+      ],
+      "after_review_semantic": [
+        "583d1daf1e6646eb",
+        "2fe741276cf242f6",
+        "b62334e3e0f64ec3"
+      ]
+    },
+    "decoder": {
+      "a362497572b94ae7": "B00SK0FOHG",
+      "ebbb8b9d55ce42f7": "B09X983942",
+      "c165a7d2bb3745e4": "B0B913XQX7",
+      "a3df2ab01ffa4af1": "B0BKFX6FWW"
+    }
+  },
+  {
+    "case_id": "Q15",
+    "solution_status": "verified_solvable",
+    "stratum": "scenario",
+    "arms": {
+      "before_lexical": [
+        "39755251b0c54ff9",
+        "e830c2fcd8a34a84",
+        "9ca716808349403d"
+      ],
+      "after_lexical": [
+        "39755251b0c54ff9",
+        "e830c2fcd8a34a84",
+        "9ca716808349403d"
+      ],
+      "before_review_semantic": [
+        "6935f9da451b4ae2",
+        "39755251b0c54ff9",
+        "e830c2fcd8a34a84"
+      ],
+      "after_review_semantic": [
+        "6935f9da451b4ae2",
+        "39755251b0c54ff9",
+        "e830c2fcd8a34a84"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "d9737cb571394bc5",
+        "337c797693a24b7e",
+        "171cb82234034b09"
+      ],
+      "after_lexical": [
+        "d9737cb571394bc5",
+        "337c797693a24b7e",
+        "171cb82234034b09"
+      ],
+      "before_review_semantic": [
+        "7ba6859a021f4a0d",
+        "ac76b5b79f49423c",
+        "dc90fbadd93446d5"
+      ],
+      "after_review_semantic": [
+        "7ba6859a021f4a0d",
+        "ac76b5b79f49423c",
+        "dc90fbadd93446d5"
+      ]
+    },
+    "decoder": {
+      "39755251b0c54ff9": "B0C3HCYF6Z",
+      "e830c2fcd8a34a84": "B075M92NQV",
+      "9ca716808349403d": "B0BBDQRTWY",
+      "6935f9da451b4ae2": "B003EGY6Y8"
+    }
+  },
+  {
+    "case_id": "Q16",
+    "solution_status": "verified_solvable",
+    "stratum": "exact",
+    "arms": {
+      "before_lexical": [
+        "5fd406236a5249a5",
+        "0c252ed961104c8f",
+        "80773f9b56b343d1"
+      ],
+      "after_lexical": [
+        "80773f9b56b343d1"
+      ],
+      "before_review_semantic": [
+        "0c252ed961104c8f",
+        "5fd406236a5249a5",
+        "80773f9b56b343d1"
+      ],
+      "after_review_semantic": [
+        "80773f9b56b343d1"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "c937716969b24bc1",
+        "15c28d3698324820"
+      ],
+      "after_lexical": [],
+      "before_review_semantic": [
+        "28d41756cbcd4adc",
+        "2316ad6143a1480a"
+      ],
+      "after_review_semantic": []
+    },
+    "decoder": {
+      "5fd406236a5249a5": "B0B913XQX7",
+      "0c252ed961104c8f": "B0BBDQRTWY",
+      "80773f9b56b343d1": "B09KXMCQJW"
+    }
+  },
+  {
+    "case_id": "Q17",
+    "solution_status": "verified_solvable",
+    "stratum": "exact",
+    "arms": {
+      "before_lexical": [
+        "fb121f933ee14b24",
+        "749da68acb3e4aa5",
+        "9dd4f105346243a2"
+      ],
+      "after_lexical": [
+        "ada1480dfe594c69"
+      ],
+      "before_review_semantic": [
+        "fb121f933ee14b24",
+        "749da68acb3e4aa5",
+        "9dd4f105346243a2"
+      ],
+      "after_review_semantic": [
+        "ada1480dfe594c69"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "f986f3b0654c4fab",
+        "97af3f3755ee48ba",
+        "4bc8dd376b3041c9"
+      ],
+      "after_lexical": [],
+      "before_review_semantic": [
+        "df7bd8e2e4374c7a",
+        "df73a9d7cda146b5",
+        "e55d77a26d1b4c06"
+      ],
+      "after_review_semantic": []
+    },
+    "decoder": {
+      "fb121f933ee14b24": "B077QGS9C6",
+      "749da68acb3e4aa5": "B09X983942",
+      "9dd4f105346243a2": "B0BKFX6FWW",
+      "ada1480dfe594c69": "B009KZJ27S"
+    }
+  },
+  {
+    "case_id": "Q18",
+    "solution_status": "verified_no_solution",
+    "stratum": "no_solution_or_uncertain",
+    "arms": {
+      "before_lexical": [],
+      "after_lexical": [],
+      "before_review_semantic": [],
+      "after_review_semantic": []
+    },
+    "citations": {
+      "before_lexical": [],
+      "after_lexical": [],
+      "before_review_semantic": [],
+      "after_review_semantic": []
+    },
+    "decoder": {}
+  },
+  {
+    "case_id": "Q19",
+    "solution_status": "verified_solvable",
+    "stratum": "scenario",
+    "arms": {
+      "before_lexical": [
+        "13124b4748474a77",
+        "ae888f24e6e8405b",
+        "16f2ba71d585493d"
+      ],
+      "after_lexical": [
+        "13124b4748474a77",
+        "ae888f24e6e8405b",
+        "16f2ba71d585493d"
+      ],
+      "before_review_semantic": [
+        "ae888f24e6e8405b",
+        "13124b4748474a77",
+        "16f2ba71d585493d"
+      ],
+      "after_review_semantic": [
+        "ae888f24e6e8405b",
+        "13124b4748474a77",
+        "16f2ba71d585493d"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "b0c1b0d86cc64a36",
+        "92b66c41650a4a39"
+      ],
+      "after_lexical": [
+        "b0c1b0d86cc64a36",
+        "92b66c41650a4a39"
+      ],
+      "before_review_semantic": [
+        "d29da7aa5f9345be",
+        "b0c1b0d86cc64a36",
+        "1bde414b64ac435d"
+      ],
+      "after_review_semantic": [
+        "d29da7aa5f9345be",
+        "b0c1b0d86cc64a36",
+        "1bde414b64ac435d"
+      ]
+    },
+    "decoder": {
+      "13124b4748474a77": "B0B97BKQJV",
+      "ae888f24e6e8405b": "B07H8P9QX2",
+      "16f2ba71d585493d": "B0BYRMDDCP"
+    }
+  },
+  {
+    "case_id": "Q20",
+    "solution_status": "verified_solvable",
+    "stratum": "scenario",
+    "arms": {
+      "before_lexical": [
+        "08497142cdec4773",
+        "b1f80041396e4c6c",
+        "5068e0499a324d1f"
+      ],
+      "after_lexical": [
+        "08497142cdec4773",
+        "b1f80041396e4c6c",
+        "5068e0499a324d1f"
+      ],
+      "before_review_semantic": [
+        "08497142cdec4773",
+        "b1f80041396e4c6c",
+        "5068e0499a324d1f"
+      ],
+      "after_review_semantic": [
+        "08497142cdec4773",
+        "b1f80041396e4c6c",
+        "5068e0499a324d1f"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "4e5356d6f28d48ae"
+      ],
+      "after_lexical": [
+        "4e5356d6f28d48ae"
+      ],
+      "before_review_semantic": [
+        "89649df57ef44119",
+        "d8b43f9452e641c4",
+        "30d050e0a6cb4708"
+      ],
+      "after_review_semantic": [
+        "89649df57ef44119",
+        "d8b43f9452e641c4",
+        "30d050e0a6cb4708"
+      ]
+    },
+    "decoder": {
+      "08497142cdec4773": "B07H8P9QX2",
+      "b1f80041396e4c6c": "B0B97BKQJV",
+      "5068e0499a324d1f": "B0BXTHNR2K"
+    }
+  },
+  {
+    "case_id": "Q21",
+    "solution_status": "verified_solvable",
+    "stratum": "scenario",
+    "arms": {
+      "before_lexical": [
+        "a172203c93f340be",
+        "97e5e8e25343470f",
+        "b96072774946499b"
+      ],
+      "after_lexical": [
+        "a172203c93f340be",
+        "97e5e8e25343470f",
+        "b96072774946499b"
+      ],
+      "before_review_semantic": [
+        "a172203c93f340be",
+        "97e5e8e25343470f",
+        "b96072774946499b"
+      ],
+      "after_review_semantic": [
+        "a172203c93f340be",
+        "97e5e8e25343470f",
+        "b96072774946499b"
+      ]
+    },
+    "citations": {
+      "before_lexical": [],
+      "after_lexical": [],
+      "before_review_semantic": [],
+      "after_review_semantic": []
+    },
+    "decoder": {
+      "a172203c93f340be": "B00BH88LVE",
+      "97e5e8e25343470f": "B00W0CLQZO",
+      "b96072774946499b": "B00MJA4UB4"
+    }
+  },
+  {
+    "case_id": "Q22",
+    "solution_status": "verified_solvable",
+    "stratum": "exact",
+    "arms": {
+      "before_lexical": [
+        "5e537fe778304a21",
+        "96de1da3a8e94b24",
+        "c5fa11811ad6442a"
+      ],
+      "after_lexical": [
+        "2cc8cd7e9dc34272"
+      ],
+      "before_review_semantic": [
+        "5e537fe778304a21",
+        "96de1da3a8e94b24",
+        "c5fa11811ad6442a"
+      ],
+      "after_review_semantic": [
+        "2cc8cd7e9dc34272"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "4450ec61599a4556",
+        "528cf8c7489c4719",
+        "500a431deacf4bf9"
+      ],
+      "after_lexical": [],
+      "before_review_semantic": [
+        "c0b1ac4b17574fa9",
+        "e702ea8f8ef244a9",
+        "858cc2d41ca44383"
+      ],
+      "after_review_semantic": []
+    },
+    "decoder": {
+      "5e537fe778304a21": "B0BYSXD4DZ",
+      "96de1da3a8e94b24": "B09SJ9192T",
+      "c5fa11811ad6442a": "B07H8P9QX2",
+      "2cc8cd7e9dc34272": "B08WTKY535"
+    }
+  },
+  {
+    "case_id": "Q23",
+    "solution_status": "verified_solvable",
+    "stratum": "exact",
+    "arms": {
+      "before_lexical": [
+        "e1448914c21c45d2",
+        "7f6cfc3eb930483a",
+        "9f24e524bff54a3b"
+      ],
+      "after_lexical": [
+        "e1448914c21c45d2"
+      ],
+      "before_review_semantic": [
+        "7f6cfc3eb930483a",
+        "e1448914c21c45d2",
+        "9f24e524bff54a3b"
+      ],
+      "after_review_semantic": [
+        "e1448914c21c45d2"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "118fc91914c4492b",
+        "deed21da2c564c9d",
+        "f3c0dc45fbce45fb"
+      ],
+      "after_lexical": [
+        "118fc91914c4492b"
+      ],
+      "before_review_semantic": [
+        "deed21da2c564c9d",
+        "118fc91914c4492b",
+        "90d0114f708f4f2e"
+      ],
+      "after_review_semantic": [
+        "118fc91914c4492b"
+      ]
+    },
+    "decoder": {
+      "e1448914c21c45d2": "B0BKTFD71R",
+      "7f6cfc3eb930483a": "B0BYSXD4DZ",
+      "9f24e524bff54a3b": "B0BNT11NYH"
+    }
+  },
+  {
+    "case_id": "Q24",
+    "solution_status": "verified_no_solution",
+    "stratum": "no_solution_or_uncertain",
+    "arms": {
+      "before_lexical": [
+        "6fa1ef81927d443a",
+        "f1b1777a9d904c08",
+        "fad23408f140492b"
+      ],
+      "after_lexical": [],
+      "before_review_semantic": [
+        "6fa1ef81927d443a",
+        "f1b1777a9d904c08",
+        "fad23408f140492b"
+      ],
+      "after_review_semantic": []
+    },
+    "citations": {
+      "before_lexical": [
+        "400078435d204d23",
+        "4db2fe9143614060",
+        "a6a0208b206149a3"
+      ],
+      "after_lexical": [],
+      "before_review_semantic": [
+        "400078435d204d23",
+        "4db2fe9143614060",
+        "a6a0208b206149a3"
+      ],
+      "after_review_semantic": []
+    },
+    "decoder": {
+      "6fa1ef81927d443a": "B0BYSXD4DZ",
+      "f1b1777a9d904c08": "B0BNT11NYH",
+      "fad23408f140492b": "B0BXTHNR2K"
+    }
+  },
+  {
+    "case_id": "Q25",
+    "solution_status": "verified_solvable",
+    "stratum": "scenario",
+    "arms": {
+      "before_lexical": [
+        "b6e0d0ca36fc42ec",
+        "cac79df3aec24e20",
+        "c6e914bb59ab44db"
+      ],
+      "after_lexical": [
+        "b6e0d0ca36fc42ec",
+        "cac79df3aec24e20",
+        "c6e914bb59ab44db"
+      ],
+      "before_review_semantic": [
+        "b6e0d0ca36fc42ec",
+        "cac79df3aec24e20",
+        "c6e914bb59ab44db"
+      ],
+      "after_review_semantic": [
+        "b6e0d0ca36fc42ec",
+        "cac79df3aec24e20",
+        "c6e914bb59ab44db"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "3f42d39c161d4dc9",
+        "d2a7b0fd19674802",
+        "7cfe0fe4b1444ca1"
+      ],
+      "after_lexical": [
+        "3f42d39c161d4dc9",
+        "d2a7b0fd19674802",
+        "7cfe0fe4b1444ca1"
+      ],
+      "before_review_semantic": [
+        "42c8c9f19a71467a",
+        "63523f81bd264253",
+        "7cfe0fe4b1444ca1"
+      ],
+      "after_review_semantic": [
+        "42c8c9f19a71467a",
+        "63523f81bd264253",
+        "7cfe0fe4b1444ca1"
+      ]
+    },
+    "decoder": {
+      "b6e0d0ca36fc42ec": "B0B786PFYJ",
+      "cac79df3aec24e20": "B0BNY1L4JP",
+      "c6e914bb59ab44db": "B07THRBHPG"
+    }
+  },
+  {
+    "case_id": "Q26",
+    "solution_status": "verified_solvable",
+    "stratum": "scenario",
+    "arms": {
+      "before_lexical": [
+        "68af9d9a7ebd49bf",
+        "accb205112d94642",
+        "937ef9aee0704717"
+      ],
+      "after_lexical": [
+        "68af9d9a7ebd49bf",
+        "accb205112d94642",
+        "937ef9aee0704717"
+      ],
+      "before_review_semantic": [
+        "68af9d9a7ebd49bf",
+        "5ac121d21bcb4b56",
+        "17fe48ca108e43c5"
+      ],
+      "after_review_semantic": [
+        "68af9d9a7ebd49bf",
+        "5ac121d21bcb4b56",
+        "17fe48ca108e43c5"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "b1b1836c28c640da",
+        "1290e3d8afa145cf",
+        "089b0b22a8104eda"
+      ],
+      "after_lexical": [
+        "b1b1836c28c640da",
+        "1290e3d8afa145cf",
+        "089b0b22a8104eda"
+      ],
+      "before_review_semantic": [
+        "b1b1836c28c640da",
+        "112839edc9d44c23",
+        "c6be1a46462e4d51"
+      ],
+      "after_review_semantic": [
+        "b1b1836c28c640da",
+        "112839edc9d44c23",
+        "c6be1a46462e4d51"
+      ]
+    },
+    "decoder": {
+      "68af9d9a7ebd49bf": "B07X2586Y5",
+      "accb205112d94642": "B09JK542L2",
+      "937ef9aee0704717": "B0B786PFYJ",
+      "5ac121d21bcb4b56": "B07TJLM1YM",
+      "17fe48ca108e43c5": "B08MQ8KLMF"
+    }
+  },
+  {
+    "case_id": "Q27",
+    "solution_status": "verified_solvable",
+    "stratum": "scenario",
+    "arms": {
+      "before_lexical": [
+        "6b6ca303a47e4a07",
+        "8a8ae7670e1f42fc",
+        "c19e6591610b4f9a"
+      ],
+      "after_lexical": [
+        "6b6ca303a47e4a07",
+        "8a8ae7670e1f42fc",
+        "c19e6591610b4f9a"
+      ],
+      "before_review_semantic": [
+        "6b6ca303a47e4a07",
+        "8a8ae7670e1f42fc",
+        "c19e6591610b4f9a"
+      ],
+      "after_review_semantic": [
+        "6b6ca303a47e4a07",
+        "8a8ae7670e1f42fc",
+        "c19e6591610b4f9a"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "96a8704a3f394cc3",
+        "3e6b405ae94f42a7",
+        "6950006c5efb4265"
+      ],
+      "after_lexical": [
+        "96a8704a3f394cc3",
+        "3e6b405ae94f42a7",
+        "6950006c5efb4265"
+      ],
+      "before_review_semantic": [
+        "9083a4f85e884e2a",
+        "71ea84dae5f144b9",
+        "5e0a1a43c5b649b1"
+      ],
+      "after_review_semantic": [
+        "9083a4f85e884e2a",
+        "71ea84dae5f144b9",
+        "5e0a1a43c5b649b1"
+      ]
+    },
+    "decoder": {
+      "6b6ca303a47e4a07": "B0BV2M6H6H",
+      "8a8ae7670e1f42fc": "B00IN2WJUG",
+      "c19e6591610b4f9a": "B0C4P42WZ1"
+    }
+  },
+  {
+    "case_id": "Q28",
+    "solution_status": "verified_solvable",
+    "stratum": "exact",
+    "arms": {
+      "before_lexical": [
+        "37bf4a7d02eb4f23",
+        "2003c0b88d994ee6",
+        "81f2191b3e6247bf"
+      ],
+      "after_lexical": [
+        "90103c3ec98d459d"
+      ],
+      "before_review_semantic": [
+        "37bf4a7d02eb4f23",
+        "4fd16bfa33f84750",
+        "14f8222692374086"
+      ],
+      "after_review_semantic": [
+        "90103c3ec98d459d"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "5444c05092f747a2",
+        "75e44cb478544faf",
+        "9144d0299cb143c5"
+      ],
+      "after_lexical": [],
+      "before_review_semantic": [
+        "4bb36b96f43347c3",
+        "225ab77d05fe45ee",
+        "7539d8dc8a894948"
+      ],
+      "after_review_semantic": []
+    },
+    "decoder": {
+      "37bf4a7d02eb4f23": "B07RCCCK5G",
+      "2003c0b88d994ee6": "B09JK542L2",
+      "81f2191b3e6247bf": "B07GCK66HL",
+      "90103c3ec98d459d": "B000I7VWKC",
+      "4fd16bfa33f84750": "B0C22RVP35",
+      "14f8222692374086": "B0BNY1L4JP"
+    }
+  },
+  {
+    "case_id": "Q29",
+    "solution_status": "verified_solvable",
+    "stratum": "exact",
+    "arms": {
+      "before_lexical": [
+        "0445a3fd05ea42f1",
+        "f43ef2cd440b4f75",
+        "93b24afd566c4b5b"
+      ],
+      "after_lexical": [
+        "b4fa5faad57e4da7"
+      ],
+      "before_review_semantic": [
+        "0445a3fd05ea42f1",
+        "f43ef2cd440b4f75",
+        "93b24afd566c4b5b"
+      ],
+      "after_review_semantic": [
+        "b4fa5faad57e4da7"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "5c59e859fa4d4d5e",
+        "c705853942ba4367",
+        "f347a8a2c0624983"
+      ],
+      "after_lexical": [
+        "438f3d3d74f84706"
+      ],
+      "before_review_semantic": [
+        "c79d36294073406f",
+        "abad22faa67546b0",
+        "98e7a592d42242de"
+      ],
+      "after_review_semantic": [
+        "438f3d3d74f84706"
+      ]
+    },
+    "decoder": {
+      "0445a3fd05ea42f1": "B07GCK66HL",
+      "f43ef2cd440b4f75": "B0B786PFYJ",
+      "93b24afd566c4b5b": "B0BNY1L4JP",
+      "b4fa5faad57e4da7": "B0C1QWKBT5"
+    }
+  },
+  {
+    "case_id": "Q30",
+    "solution_status": "verified_no_solution",
+    "stratum": "no_solution_or_uncertain",
+    "arms": {
+      "before_lexical": [
+        "be808842d45b4955",
+        "ee5a931a8cb747d6",
+        "37d04ba613ea44fc"
+      ],
+      "after_lexical": [],
+      "before_review_semantic": [
+        "be808842d45b4955",
+        "ee5a931a8cb747d6",
+        "787ea374f44a4808"
+      ],
+      "after_review_semantic": []
+    },
+    "citations": {
+      "before_lexical": [
+        "e9e93ec709834de4",
+        "b7dc13eae237448b",
+        "9fb34cbbdf734131"
+      ],
+      "after_lexical": [],
+      "before_review_semantic": [
+        "8b9d8095900e49b0",
+        "558a07f0c822437d",
+        "00d805d6164e44ff"
+      ],
+      "after_review_semantic": []
+    },
+    "decoder": {
+      "be808842d45b4955": "B008QQ9SB2",
+      "ee5a931a8cb747d6": "B07RCCCK5G",
+      "37d04ba613ea44fc": "B0BNYV9SPD",
+      "787ea374f44a4808": "B0C22RVP35"
+    }
+  },
+  {
+    "case_id": "Q31",
+    "solution_status": "verified_solvable",
+    "stratum": "scenario",
+    "arms": {
+      "before_lexical": [
+        "62a6b37d30644b20",
+        "43c44fb95b6940fe",
+        "88a4d27c9b624c5f"
+      ],
+      "after_lexical": [
+        "62a6b37d30644b20",
+        "43c44fb95b6940fe",
+        "88a4d27c9b624c5f"
+      ],
+      "before_review_semantic": [
+        "88a4d27c9b624c5f",
+        "43c44fb95b6940fe",
+        "a084915758eb4916"
+      ],
+      "after_review_semantic": [
+        "88a4d27c9b624c5f",
+        "43c44fb95b6940fe",
+        "a084915758eb4916"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "59eb990865704f7f",
+        "8fc3fc37f28b4852",
+        "310587d5a0d24ceb"
+      ],
+      "after_lexical": [
+        "59eb990865704f7f",
+        "8fc3fc37f28b4852",
+        "310587d5a0d24ceb"
+      ],
+      "before_review_semantic": [
+        "545bcdd3bd8d44dc",
+        "a02794183f294bf0",
+        "712b53baec7b4ce8"
+      ],
+      "after_review_semantic": [
+        "545bcdd3bd8d44dc",
+        "a02794183f294bf0",
+        "712b53baec7b4ce8"
+      ]
+    },
+    "decoder": {
+      "62a6b37d30644b20": "B0BB8JB7MC",
+      "43c44fb95b6940fe": "B098D94F83",
+      "88a4d27c9b624c5f": "B09DXXSS9Z",
+      "a084915758eb4916": "B0BSMH71XL"
+    }
+  },
+  {
+    "case_id": "Q32",
+    "solution_status": "verified_solvable",
+    "stratum": "scenario",
+    "arms": {
+      "before_lexical": [
+        "3da33f1ad9e440e9",
+        "1017665f473f42e6",
+        "f75cc3a75327494f"
+      ],
+      "after_lexical": [
+        "3da33f1ad9e440e9",
+        "1017665f473f42e6",
+        "f75cc3a75327494f"
+      ],
+      "before_review_semantic": [
+        "3da33f1ad9e440e9",
+        "f75cc3a75327494f",
+        "c99837af535147c8"
+      ],
+      "after_review_semantic": [
+        "3da33f1ad9e440e9",
+        "f75cc3a75327494f",
+        "c99837af535147c8"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "7bb92235a91d409d",
+        "2e65ed36414544c4",
+        "94140891b04346b8"
+      ],
+      "after_lexical": [
+        "7bb92235a91d409d",
+        "2e65ed36414544c4",
+        "94140891b04346b8"
+      ],
+      "before_review_semantic": [
+        "d357b4f4c78f498a",
+        "d74bfb2846fc4644",
+        "42fc6a5397754a34"
+      ],
+      "after_review_semantic": [
+        "d357b4f4c78f498a",
+        "d74bfb2846fc4644",
+        "42fc6a5397754a34"
+      ]
+    },
+    "decoder": {
+      "3da33f1ad9e440e9": "B098D94F83",
+      "1017665f473f42e6": "B092TJJ5QB",
+      "f75cc3a75327494f": "B0C3YTPTH8",
+      "c99837af535147c8": "B0998X1F7G"
+    }
+  },
+  {
+    "case_id": "Q33",
+    "solution_status": "verified_solvable",
+    "stratum": "scenario",
+    "arms": {
+      "before_lexical": [
+        "ffc129f52e9f48df",
+        "992ae15ddb674e10",
+        "91cc41a755d5430e"
+      ],
+      "after_lexical": [
+        "ffc129f52e9f48df",
+        "992ae15ddb674e10",
+        "91cc41a755d5430e"
+      ],
+      "before_review_semantic": [
+        "ffc129f52e9f48df",
+        "992ae15ddb674e10",
+        "a1d8d8d4c245427a"
+      ],
+      "after_review_semantic": [
+        "ffc129f52e9f48df",
+        "992ae15ddb674e10",
+        "a1d8d8d4c245427a"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "fcf7aa6c334f40de",
+        "a3970c71a5994c65",
+        "02171d6db080426d"
+      ],
+      "after_lexical": [
+        "fcf7aa6c334f40de",
+        "a3970c71a5994c65",
+        "02171d6db080426d"
+      ],
+      "before_review_semantic": [
+        "fcf7aa6c334f40de",
+        "8fb36282584a4cbb",
+        "ca3fd65d924f4400"
+      ],
+      "after_review_semantic": [
+        "fcf7aa6c334f40de",
+        "8fb36282584a4cbb",
+        "ca3fd65d924f4400"
+      ]
+    },
+    "decoder": {
+      "ffc129f52e9f48df": "B0998X1F7G",
+      "992ae15ddb674e10": "B098D94F83",
+      "91cc41a755d5430e": "B0057XCUXK",
+      "a1d8d8d4c245427a": "B0C3YTPTH8"
+    }
+  },
+  {
+    "case_id": "Q34",
+    "solution_status": "verified_solvable",
+    "stratum": "exact",
+    "arms": {
+      "before_lexical": [
+        "9d3bd7433be74d7d",
+        "b3d64c974eba48ca",
+        "6edd81d49f0a406d"
+      ],
+      "after_lexical": [
+        "65c7868fe6404e1d"
+      ],
+      "before_review_semantic": [
+        "9d3bd7433be74d7d",
+        "6edd81d49f0a406d",
+        "b3d64c974eba48ca"
+      ],
+      "after_review_semantic": [
+        "65c7868fe6404e1d"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "7351931a6b114ebd",
+        "d1aff8b2dc714856",
+        "8f02fff08150451f"
+      ],
+      "after_lexical": [
+        "c3cf4827fa414073"
+      ],
+      "before_review_semantic": [
+        "fe32e662c6504d61",
+        "8f02fff08150451f",
+        "b77e9e68f9744d7c"
+      ],
+      "after_review_semantic": [
+        "21e42267167142a9"
+      ]
+    },
+    "decoder": {
+      "9d3bd7433be74d7d": "B007TISRBK",
+      "b3d64c974eba48ca": "B0B1TXQSBV",
+      "6edd81d49f0a406d": "B005DP9SQO",
+      "65c7868fe6404e1d": "B0792GRZ2D"
+    }
+  },
+  {
+    "case_id": "Q35",
+    "solution_status": "verified_solvable",
+    "stratum": "exact",
+    "arms": {
+      "before_lexical": [
+        "132373db80714561",
+        "4fd47665704346e1",
+        "dd7ce40179bb45a0"
+      ],
+      "after_lexical": [
+        "34175d5dffbe4ca9"
+      ],
+      "before_review_semantic": [
+        "132373db80714561",
+        "4fd47665704346e1",
+        "a5689676ef754bb1"
+      ],
+      "after_review_semantic": [
+        "34175d5dffbe4ca9"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "5823abe80e2046d5",
+        "83573073554648e8",
+        "5f7586170ee741a5"
+      ],
+      "after_lexical": [],
+      "before_review_semantic": [
+        "7a371522ba5e4a6a",
+        "6814d9272ab641ec",
+        "afd724d005a44862"
+      ],
+      "after_review_semantic": []
+    },
+    "decoder": {
+      "132373db80714561": "B098D94F83",
+      "4fd47665704346e1": "B0C3YTPTH8",
+      "dd7ce40179bb45a0": "B0057XCUXK",
+      "34175d5dffbe4ca9": "B0C2H3ZP4V",
+      "a5689676ef754bb1": "B097XYJYTD"
+    }
+  },
+  {
+    "case_id": "Q36",
+    "solution_status": "verified_no_solution",
+    "stratum": "no_solution_or_uncertain",
+    "arms": {
+      "before_lexical": [
+        "9293e0fa7d094964",
+        "81ff20d2855f426d",
+        "ec67409a42734e1e"
+      ],
+      "after_lexical": [],
+      "before_review_semantic": [
+        "9293e0fa7d094964",
+        "81ff20d2855f426d",
+        "ec67409a42734e1e"
+      ],
+      "after_review_semantic": []
+    },
+    "citations": {
+      "before_lexical": [
+        "92d6bc90b7a14f98",
+        "9ef280347ce9488a",
+        "477d4061ee634120"
+      ],
+      "after_lexical": [],
+      "before_review_semantic": [
+        "92d6bc90b7a14f98",
+        "99303d6ad9604331",
+        "477d4061ee634120"
+      ],
+      "after_review_semantic": []
+    },
+    "decoder": {
+      "9293e0fa7d094964": "B0B1TXQSBV",
+      "81ff20d2855f426d": "B007TISRBK",
+      "ec67409a42734e1e": "B0C2VZS9YP"
+    }
+  },
+  {
+    "case_id": "Q37",
+    "solution_status": "verified_solvable",
+    "stratum": "scenario",
+    "arms": {
+      "before_lexical": [
+        "7146109645f44664",
+        "dcd919d0382e4f8b",
+        "9c35472132164223"
+      ],
+      "after_lexical": [
+        "7146109645f44664",
+        "dcd919d0382e4f8b",
+        "9c35472132164223"
+      ],
+      "before_review_semantic": [
+        "7146109645f44664",
+        "dcd919d0382e4f8b",
+        "9c35472132164223"
+      ],
+      "after_review_semantic": [
+        "7146109645f44664",
+        "dcd919d0382e4f8b",
+        "9c35472132164223"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "b628894a04004b14"
+      ],
+      "after_lexical": [
+        "b628894a04004b14"
+      ],
+      "before_review_semantic": [
+        "ec5adef47bb448ac",
+        "00e753c24ba348fc",
+        "e5b037b0bddc451d"
+      ],
+      "after_review_semantic": [
+        "ec5adef47bb448ac",
+        "00e753c24ba348fc",
+        "e5b037b0bddc451d"
+      ]
+    },
+    "decoder": {
+      "7146109645f44664": "B0B216XWMZ",
+      "dcd919d0382e4f8b": "B01JOFIBV6",
+      "9c35472132164223": "B0BX977PC7"
+    }
+  },
+  {
+    "case_id": "Q38",
+    "solution_status": "verified_solvable",
+    "stratum": "scenario",
+    "arms": {
+      "before_lexical": [
+        "389ba41138f04b6a",
+        "c4e4a33d422e4807",
+        "5374eb38b8d84ee5"
+      ],
+      "after_lexical": [
+        "389ba41138f04b6a",
+        "c4e4a33d422e4807",
+        "5374eb38b8d84ee5"
+      ],
+      "before_review_semantic": [
+        "389ba41138f04b6a",
+        "c4e4a33d422e4807",
+        "5374eb38b8d84ee5"
+      ],
+      "after_review_semantic": [
+        "389ba41138f04b6a",
+        "c4e4a33d422e4807",
+        "5374eb38b8d84ee5"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "23de24fa2926449d",
+        "366abed7274140d1"
+      ],
+      "after_lexical": [
+        "23de24fa2926449d",
+        "366abed7274140d1"
+      ],
+      "before_review_semantic": [
+        "23de24fa2926449d",
+        "c432a53625a3469c",
+        "8589fab155a34b2d"
+      ],
+      "after_review_semantic": [
+        "23de24fa2926449d",
+        "c432a53625a3469c",
+        "8589fab155a34b2d"
+      ]
+    },
+    "decoder": {
+      "389ba41138f04b6a": "B00634PLTW",
+      "c4e4a33d422e4807": "B0B216XWMZ",
+      "5374eb38b8d84ee5": "B01JOFIBV6"
+    }
+  },
+  {
+    "case_id": "Q39",
+    "solution_status": "verified_solvable",
+    "stratum": "scenario",
+    "arms": {
+      "before_lexical": [
+        "a3cc104bd3aa4b78",
+        "ba448d3cd6c3442f",
+        "baf6a206a9984fa1"
+      ],
+      "after_lexical": [
+        "a3cc104bd3aa4b78",
+        "ba448d3cd6c3442f",
+        "baf6a206a9984fa1"
+      ],
+      "before_review_semantic": [
+        "ba448d3cd6c3442f",
+        "a3cc104bd3aa4b78",
+        "baf6a206a9984fa1"
+      ],
+      "after_review_semantic": [
+        "ba448d3cd6c3442f",
+        "a3cc104bd3aa4b78",
+        "baf6a206a9984fa1"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "27d47d7e24cb4afd"
+      ],
+      "after_lexical": [
+        "27d47d7e24cb4afd"
+      ],
+      "before_review_semantic": [
+        "7a38ad61c4ab437d"
+      ],
+      "after_review_semantic": [
+        "7a38ad61c4ab437d"
+      ]
+    },
+    "decoder": {
+      "a3cc104bd3aa4b78": "B092TPJG7S",
+      "ba448d3cd6c3442f": "B09VXSG598",
+      "baf6a206a9984fa1": "B000NSBBJI"
+    }
+  },
+  {
+    "case_id": "Q40",
+    "solution_status": "verified_solvable",
+    "stratum": "exact",
+    "arms": {
+      "before_lexical": [
+        "a22ad774447541b6",
+        "d927ded86fe34ce3",
+        "35d8573823c249ef"
+      ],
+      "after_lexical": [
+        "a22ad774447541b6"
+      ],
+      "before_review_semantic": [
+        "a22ad774447541b6",
+        "d927ded86fe34ce3",
+        "35d8573823c249ef"
+      ],
+      "after_review_semantic": [
+        "a22ad774447541b6"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "9c290bb799b44816",
+        "ceadccf6d0ef4b20",
+        "f6b0281e99db4dde"
+      ],
+      "after_lexical": [
+        "9c290bb799b44816"
+      ],
+      "before_review_semantic": [
+        "aebff7a5f3414240",
+        "b367d3270ba04dd1",
+        "ab7f85af4f2d44e5"
+      ],
+      "after_review_semantic": [
+        "aebff7a5f3414240"
+      ]
+    },
+    "decoder": {
+      "a22ad774447541b6": "B00IF0JAIU",
+      "d927ded86fe34ce3": "B01FB654PI",
+      "35d8573823c249ef": "B09P4NGVWB"
+    }
+  },
+  {
+    "case_id": "Q41",
+    "solution_status": "verified_solvable",
+    "stratum": "exact",
+    "arms": {
+      "before_lexical": [
+        "e1dd49a233244647",
+        "8419bd8c160d48b5",
+        "a3320c63651b44d1"
+      ],
+      "after_lexical": [
+        "e1dd49a233244647"
+      ],
+      "before_review_semantic": [
+        "e1dd49a233244647",
+        "a3320c63651b44d1",
+        "8419bd8c160d48b5"
+      ],
+      "after_review_semantic": [
+        "e1dd49a233244647"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "6cfe4ba2bc04457e",
+        "09e9d13cb8174003",
+        "9691844e815c4147"
+      ],
+      "after_lexical": [
+        "6cfe4ba2bc04457e"
+      ],
+      "before_review_semantic": [
+        "bcad371bd8134b3e",
+        "6cd6ca802fd44765",
+        "09e9d13cb8174003"
+      ],
+      "after_review_semantic": [
+        "bcad371bd8134b3e"
+      ]
+    },
+    "decoder": {
+      "e1dd49a233244647": "B09BKX5YTW",
+      "8419bd8c160d48b5": "B0BWY5MNCR",
+      "a3320c63651b44d1": "B00TLEXZ8K"
+    }
+  },
+  {
+    "case_id": "Q42",
+    "solution_status": "verified_no_solution",
+    "stratum": "no_solution_or_uncertain",
+    "arms": {
+      "before_lexical": [
+        "1c0267e755aa4db7",
+        "aad1193d0bbc4571",
+        "e15605693c3c4ba5"
+      ],
+      "after_lexical": [],
+      "before_review_semantic": [
+        "1c0267e755aa4db7",
+        "aad1193d0bbc4571",
+        "e15605693c3c4ba5"
+      ],
+      "after_review_semantic": []
+    },
+    "citations": {
+      "before_lexical": [
+        "ab4da3c731734b7d",
+        "c8a4bddbc501488a",
+        "6c7feedb71b24b24"
+      ],
+      "after_lexical": [],
+      "before_review_semantic": [
+        "ab4da3c731734b7d",
+        "d0e4268faafc4e69",
+        "e6377d68e8bc45aa"
+      ],
+      "after_review_semantic": []
+    },
+    "decoder": {
+      "1c0267e755aa4db7": "B0BZLMCK51",
+      "aad1193d0bbc4571": "B00IF0JAIU",
+      "e15605693c3c4ba5": "B09P4NGVWB"
+    }
+  },
+  {
+    "case_id": "Q43",
+    "solution_status": "verified_solvable",
+    "stratum": "scenario",
+    "arms": {
+      "before_lexical": [
+        "184bffca67914edd",
+        "063968b4aa2a4b8b",
+        "18e50700389b4539"
+      ],
+      "after_lexical": [
+        "184bffca67914edd",
+        "063968b4aa2a4b8b",
+        "18e50700389b4539"
+      ],
+      "before_review_semantic": [
+        "184bffca67914edd",
+        "18e50700389b4539",
+        "063968b4aa2a4b8b"
+      ],
+      "after_review_semantic": [
+        "184bffca67914edd",
+        "18e50700389b4539",
+        "063968b4aa2a4b8b"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "626004f33186460c",
+        "470309d81b684aa0",
+        "823eaff018ae491f"
+      ],
+      "after_lexical": [
+        "626004f33186460c",
+        "470309d81b684aa0",
+        "823eaff018ae491f"
+      ],
+      "before_review_semantic": [
+        "40256f5f2ffc46c0",
+        "c6781ea9aa864cab",
+        "470309d81b684aa0"
+      ],
+      "after_review_semantic": [
+        "40256f5f2ffc46c0",
+        "c6781ea9aa864cab",
+        "470309d81b684aa0"
+      ]
+    },
+    "decoder": {
+      "184bffca67914edd": "B0BFF7418N",
+      "063968b4aa2a4b8b": "B07HGGHZ46",
+      "18e50700389b4539": "B0BF59V2F7"
+    }
+  },
+  {
+    "case_id": "Q44",
+    "solution_status": "verified_solvable",
+    "stratum": "scenario",
+    "arms": {
+      "before_lexical": [
+        "be9279044619415a",
+        "3f41b132bda546a8",
+        "d0d250d986ce4155"
+      ],
+      "after_lexical": [
+        "be9279044619415a",
+        "3f41b132bda546a8",
+        "d0d250d986ce4155"
+      ],
+      "before_review_semantic": [
+        "be9279044619415a",
+        "3f41b132bda546a8",
+        "d0d250d986ce4155"
+      ],
+      "after_review_semantic": [
+        "be9279044619415a",
+        "3f41b132bda546a8",
+        "d0d250d986ce4155"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "ff2e9b5082114747",
+        "f0c3b370d68a43b2",
+        "5278703264e74bce"
+      ],
+      "after_lexical": [
+        "ff2e9b5082114747",
+        "f0c3b370d68a43b2",
+        "5278703264e74bce"
+      ],
+      "before_review_semantic": [
+        "726f9268a3cb4eb1",
+        "e124f7451be643f4",
+        "5278703264e74bce"
+      ],
+      "after_review_semantic": [
+        "726f9268a3cb4eb1",
+        "e124f7451be643f4",
+        "5278703264e74bce"
+      ]
+    },
+    "decoder": {
+      "be9279044619415a": "B0BF59V2F7",
+      "3f41b132bda546a8": "B0BRB63HHY",
+      "d0d250d986ce4155": "B0B97CMMRT"
+    }
+  },
+  {
+    "case_id": "Q45",
+    "solution_status": "verified_solvable",
+    "stratum": "scenario",
+    "arms": {
+      "before_lexical": [
+        "8aacc53a77be4d1f",
+        "3e5dd068e5354d17",
+        "6c181a0a4e9a4425"
+      ],
+      "after_lexical": [
+        "8aacc53a77be4d1f",
+        "3e5dd068e5354d17",
+        "6c181a0a4e9a4425"
+      ],
+      "before_review_semantic": [
+        "8aacc53a77be4d1f",
+        "3e5dd068e5354d17",
+        "6c181a0a4e9a4425"
+      ],
+      "after_review_semantic": [
+        "8aacc53a77be4d1f",
+        "3e5dd068e5354d17",
+        "6c181a0a4e9a4425"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "9f265b8cd150488c",
+        "565008dee967483d",
+        "6508f73eac91462f"
+      ],
+      "after_lexical": [
+        "9f265b8cd150488c",
+        "565008dee967483d",
+        "6508f73eac91462f"
+      ],
+      "before_review_semantic": [
+        "9f265b8cd150488c",
+        "9c99a7f171b44cd6",
+        "6508f73eac91462f"
+      ],
+      "after_review_semantic": [
+        "9f265b8cd150488c",
+        "9c99a7f171b44cd6",
+        "6508f73eac91462f"
+      ]
+    },
+    "decoder": {
+      "8aacc53a77be4d1f": "B003LL3CLY",
+      "3e5dd068e5354d17": "B0021XW3YU",
+      "6c181a0a4e9a4425": "B002IVVD8C"
+    }
+  },
+  {
+    "case_id": "Q46",
+    "solution_status": "verified_solvable",
+    "stratum": "exact",
+    "arms": {
+      "before_lexical": [
+        "099e151108134b79",
+        "272892a0c2154403",
+        "d894e6ac52684aac"
+      ],
+      "after_lexical": [
+        "099e151108134b79"
+      ],
+      "before_review_semantic": [
+        "099e151108134b79",
+        "272892a0c2154403",
+        "8f2a2fee298244f3"
+      ],
+      "after_review_semantic": [
+        "099e151108134b79"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "74727473bd4545bc",
+        "9330b5206c8b42ab",
+        "94d9b260437c4e34"
+      ],
+      "after_lexical": [
+        "74727473bd4545bc"
+      ],
+      "before_review_semantic": [
+        "74727473bd4545bc",
+        "63ccfce286f1449d",
+        "8dcc1dd4593245c0"
+      ],
+      "after_review_semantic": [
+        "74727473bd4545bc"
+      ]
+    },
+    "decoder": {
+      "099e151108134b79": "B001SER460",
+      "272892a0c2154403": "B003LL3CLY",
+      "d894e6ac52684aac": "B0BLVS2ZBS",
+      "8f2a2fee298244f3": "B002IVVD8C"
+    }
+  },
+  {
+    "case_id": "Q47",
+    "solution_status": "verified_solvable",
+    "stratum": "exact",
+    "arms": {
+      "before_lexical": [
+        "fbef9cc26a814af0",
+        "5ab4fa779f75408d",
+        "a8b348a051aa4c35"
+      ],
+      "after_lexical": [
+        "fbef9cc26a814af0"
+      ],
+      "before_review_semantic": [
+        "fbef9cc26a814af0",
+        "720d75901d75467f",
+        "5ab4fa779f75408d"
+      ],
+      "after_review_semantic": [
+        "fbef9cc26a814af0"
+      ]
+    },
+    "citations": {
+      "before_lexical": [
+        "93aaac9a44ee4f71",
+        "6959bf2d3e8c4ea4",
+        "004c530fc74b4f5c"
+      ],
+      "after_lexical": [
+        "93aaac9a44ee4f71"
+      ],
+      "before_review_semantic": [
+        "f160e0b1f5f04c52",
+        "d7cfd809a3fe4e34",
+        "4ae42d9876d84c1c"
+      ],
+      "after_review_semantic": [
+        "f160e0b1f5f04c52"
+      ]
+    },
+    "decoder": {
+      "fbef9cc26a814af0": "B00PHRVHZS",
+      "5ab4fa779f75408d": "B00HQDBLDO",
+      "a8b348a051aa4c35": "B0BLVS2ZBS",
+      "720d75901d75467f": "B00K893ZVE"
+    }
+  },
+  {
+    "case_id": "Q48",
+    "solution_status": "verified_no_solution",
+    "stratum": "no_solution_or_uncertain",
+    "arms": {
+      "before_lexical": [
+        "606c16329fd14b81",
+        "0f1867d525c745c1",
+        "d0a97d0dee28466e"
+      ],
+      "after_lexical": [],
+      "before_review_semantic": [
+        "606c16329fd14b81",
+        "0f1867d525c745c1",
+        "b9452c9041aa4b3a"
+      ],
+      "after_review_semantic": []
+    },
+    "citations": {
+      "before_lexical": [
+        "9b58bb873f974f07",
+        "6318ee1c6cd24058",
+        "01a41505659746dc"
+      ],
+      "after_lexical": [],
+      "before_review_semantic": [
+        "20f21c5ec6494f6f",
+        "b8a823f5221f485c",
+        "40eeadf249094c7f"
+      ],
+      "after_review_semantic": []
+    },
+    "decoder": {
+      "606c16329fd14b81": "B00PHRVHZS",
+      "0f1867d525c745c1": "B09V28P31X",
+      "d0a97d0dee28466e": "B00HQDBLDO",
+      "b9452c9041aa4b3a": "B0BF59V2F7"
+    }
+  }
+]

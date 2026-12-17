@@ -1,0 +1,29 @@
+{
+  "validation": [
+    {
+      "method": "popularity",
+      "users": 2059,
+      "episodes": 2120,
+      "recall_at_10": 0.2412781285413631,
+      "ndcg_at_10": 0.13391789880663243
+    },
+    {
+      "method": "explicit_als",
+      "users": 2059,
+      "episodes": 2120,
+      "recall_at_10": 0.14541848793912904,
+      "ndcg_at_10": 0.07653128215178084
+    },
+    {
+      "method": "itemknn",
+      "users": 2059,
+      "episodes": 2120,
+      "recall_at_10": 0.21909907722195238,
+      "ndcg_at_10": 0.11672778903758284
+    }
+  ],
+  "selected": "popularity",
+  "criterion": "validation user-macro nDCG@10; no new hyperparameter search",
+  "graph_sha256": "7497c4f59c4431b1c2481b8ba02d8b42723b587440e0873bf0d6d9d56b0a5f44",
+  "test_previously_seen": true
+}

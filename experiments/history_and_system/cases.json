@@ -1,0 +1,1007 @@
+[
+  {
+    "case": 1,
+    "group": "budget",
+    "turns": [
+      {
+        "text": "Find a quiet keyboard under $80",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "Make it under $60",
+        "category": "keyboard",
+        "budget_usd": 60,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      }
+    ]
+  },
+  {
+    "case": 2,
+    "group": "budget",
+    "turns": [
+      {
+        "text": "Find a quiet keyboard under $80",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "At most $46.",
+        "category": "keyboard",
+        "budget_usd": 46,
+        "budget_op": "lte",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      }
+    ]
+  },
+  {
+    "case": 3,
+    "group": "budget",
+    "turns": [
+      {
+        "text": "Find a quiet keyboard under $80",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "Change the budget to under $64",
+        "category": "keyboard",
+        "budget_usd": 64,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      }
+    ]
+  },
+  {
+    "case": 4,
+    "group": "budget",
+    "turns": [
+      {
+        "text": "Find a quiet keyboard under $80",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "Below $50",
+        "category": "keyboard",
+        "budget_usd": 50,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      }
+    ]
+  },
+  {
+    "case": 5,
+    "group": "budget",
+    "turns": [
+      {
+        "text": "Find a quiet keyboard under $80",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "Up to $40",
+        "category": "keyboard",
+        "budget_usd": 40,
+        "budget_op": "lte",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      }
+    ]
+  },
+  {
+    "case": 6,
+    "group": "category",
+    "turns": [
+      {
+        "text": "Find a quiet keyboard under $80 with a number pad",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": true,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "Find headphones under $80",
+        "category": "headphones",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": false,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      }
+    ]
+  },
+  {
+    "case": 7,
+    "group": "category",
+    "turns": [
+      {
+        "text": "Find a quiet keyboard under $80 with a number pad",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": true,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "Find a computer under $1000",
+        "category": "computers",
+        "budget_usd": 1000,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": false,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      }
+    ]
+  },
+  {
+    "case": 8,
+    "group": "category",
+    "turns": [
+      {
+        "text": "Find a quiet keyboard under $80 with a number pad",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": true,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "Find a camera under $150",
+        "category": "cameras",
+        "budget_usd": 150,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": false,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      }
+    ]
+  },
+  {
+    "case": 9,
+    "group": "category",
+    "turns": [
+      {
+        "text": "Find a quiet keyboard under $80 with a number pad",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": true,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "Find earbuds under $50",
+        "category": "earbuds",
+        "budget_usd": 50,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": false,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      }
+    ]
+  },
+  {
+    "case": 10,
+    "group": "category",
+    "turns": [
+      {
+        "text": "Find a quiet keyboard under $80 with a number pad",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": true,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "Find a monitor under $140",
+        "category": "monitors",
+        "budget_usd": 140,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": false,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      }
+    ]
+  },
+  {
+    "case": 11,
+    "group": "features",
+    "turns": [
+      {
+        "text": "Find a quiet keyboard under $80 with a number pad",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": true,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "Find a quiet keyboard under $50 and keep the number pad",
+        "category": "keyboard",
+        "budget_usd": 50,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": true,
+        "min_price_usd": null,
+        "min_price_op": null
+      }
+    ]
+  },
+  {
+    "case": 12,
+    "group": "features",
+    "turns": [
+      {
+        "text": "Find a quiet keyboard under $80 with a number pad",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": true,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "Find a quiet keyboard under $55",
+        "category": "keyboard",
+        "budget_usd": 55,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      }
+    ]
+  },
+  {
+    "case": 13,
+    "group": "features",
+    "turns": [
+      {
+        "text": "Find a quiet keyboard under $80 with a number pad",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": true,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "Find a quiet keyboard under $65 and keep my number pad",
+        "category": "keyboard",
+        "budget_usd": 65,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": true,
+        "min_price_usd": null,
+        "min_price_op": null
+      }
+    ]
+  },
+  {
+    "case": 14,
+    "group": "features",
+    "turns": [
+      {
+        "text": "Find a quiet keyboard under $80 with a number pad",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": true,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "Change the budget to under $64 and remove the number pad requirement.",
+        "category": "keyboard",
+        "budget_usd": 64,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      }
+    ]
+  },
+  {
+    "case": 15,
+    "group": "features",
+    "turns": [
+      {
+        "text": "Find a quiet keyboard under $80",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "A number pad is required",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": true,
+        "min_price_usd": null,
+        "min_price_op": null
+      }
+    ]
+  },
+  {
+    "case": 16,
+    "group": "clarify",
+    "turns": [
+      {
+        "text": "Find a quiet keyboard under $80",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "cheaper",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "clarification",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "At most $46.",
+        "category": "keyboard",
+        "budget_usd": 46,
+        "budget_op": "lte",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      }
+    ]
+  },
+  {
+    "case": 17,
+    "group": "clarify",
+    "turns": [
+      {
+        "text": "Find a quiet keyboard under $80",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "Something cheaper, maybe.",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "clarification",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "At most $46.",
+        "category": "keyboard",
+        "budget_usd": 46,
+        "budget_op": "lte",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      }
+    ]
+  },
+  {
+    "case": 18,
+    "group": "clarify",
+    "turns": [
+      {
+        "text": "Find a quiet keyboard under $80",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "A little cheaper, maybe.",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "clarification",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "At most $46.",
+        "category": "keyboard",
+        "budget_usd": 46,
+        "budget_op": "lte",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      }
+    ]
+  },
+  {
+    "case": 19,
+    "group": "clarify",
+    "turns": [
+      {
+        "text": "Find a quiet keyboard under $80",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "Anything cheaper?",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "clarification",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "At most $46.",
+        "category": "keyboard",
+        "budget_usd": 46,
+        "budget_op": "lte",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      }
+    ]
+  },
+  {
+    "case": 20,
+    "group": "clarify",
+    "turns": [
+      {
+        "text": "Find a quiet keyboard under $80",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "A bit cheaper",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "clarification",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "At most $46.",
+        "category": "keyboard",
+        "budget_usd": 46,
+        "budget_op": "lte",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      }
+    ]
+  },
+  {
+    "case": 21,
+    "group": "conflict",
+    "turns": [
+      {
+        "text": "Find a quiet keyboard under $80",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "more than $100 and under $80",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "price_conflict",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "Make it under $50",
+        "category": "keyboard",
+        "budget_usd": 50,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      }
+    ]
+  },
+  {
+    "case": 22,
+    "group": "conflict",
+    "turns": [
+      {
+        "text": "Find a quiet keyboard under $80",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "above $90 and below $55",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "price_conflict",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "Make it under $50",
+        "category": "keyboard",
+        "budget_usd": 50,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      }
+    ]
+  },
+  {
+    "case": 23,
+    "group": "conflict",
+    "turns": [
+      {
+        "text": "Find a quiet keyboard under $80",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "at least $90 and under $40",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "price_conflict",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "Make it under $50",
+        "category": "keyboard",
+        "budget_usd": 50,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      }
+    ]
+  },
+  {
+    "case": 24,
+    "group": "conflict",
+    "turns": [
+      {
+        "text": "Find a quiet keyboard under $80",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "between $90 and $20",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "price_conflict",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "Make it under $50",
+        "category": "keyboard",
+        "budget_usd": 50,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      }
+    ]
+  },
+  {
+    "case": 25,
+    "group": "conflict",
+    "turns": [
+      {
+        "text": "Find a quiet keyboard under $80",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "more than $60 and under $60",
+        "category": "keyboard",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "price_conflict",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "Make it under $50",
+        "category": "keyboard",
+        "budget_usd": 50,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": true,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      }
+    ]
+  },
+  {
+    "case": 26,
+    "group": "empty",
+    "turns": [
+      {
+        "text": "Find headphones under $80",
+        "category": "headphones",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": false,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "Make it under $0.01",
+        "category": "headphones",
+        "budget_usd": 0.01,
+        "budget_op": "lt",
+        "status": "no_matches",
+        "quiet": false,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "Make it under $80",
+        "category": "headphones",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": false,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      }
+    ]
+  },
+  {
+    "case": 27,
+    "group": "empty",
+    "turns": [
+      {
+        "text": "Find a keyboard under $60",
+        "category": "keyboard",
+        "budget_usd": 60,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": false,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "Make it under $0.01",
+        "category": "keyboard",
+        "budget_usd": 0.01,
+        "budget_op": "lt",
+        "status": "no_matches",
+        "quiet": false,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "Make it under $60",
+        "category": "keyboard",
+        "budget_usd": 60,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": false,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      }
+    ]
+  },
+  {
+    "case": 28,
+    "group": "empty",
+    "turns": [
+      {
+        "text": "Find a camera under $100",
+        "category": "cameras",
+        "budget_usd": 100,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": false,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "Make it under $0.01",
+        "category": "cameras",
+        "budget_usd": 0.01,
+        "budget_op": "lt",
+        "status": "no_matches",
+        "quiet": false,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "Make it under $100",
+        "category": "cameras",
+        "budget_usd": 100,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": false,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      }
+    ]
+  },
+  {
+    "case": 29,
+    "group": "empty",
+    "turns": [
+      {
+        "text": "Find earbuds under $60",
+        "category": "earbuds",
+        "budget_usd": 60,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": false,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "Make it under $0.01",
+        "category": "earbuds",
+        "budget_usd": 0.01,
+        "budget_op": "lt",
+        "status": "no_matches",
+        "quiet": false,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "Make it under $60",
+        "category": "earbuds",
+        "budget_usd": 60,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": false,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      }
+    ]
+  },
+  {
+    "case": 30,
+    "group": "empty",
+    "turns": [
+      {
+        "text": "Find a monitor under $140",
+        "category": "monitors",
+        "budget_usd": 140,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": false,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "Make it under $0.01",
+        "category": "monitors",
+        "budget_usd": 0.01,
+        "budget_op": "lt",
+        "status": "no_matches",
+        "quiet": false,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      {
+        "text": "Make it under $140",
+        "category": "monitors",
+        "budget_usd": 140,
+        "budget_op": "lt",
+        "status": "ok",
+        "quiet": false,
+        "pad": false,
+        "min_price_usd": null,
+        "min_price_op": null
+      }
+    ]
+  }
+]

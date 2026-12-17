@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "source": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/meta_categories/meta_Electronics.jsonl",
+    "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+    "requested_bytes": 67108864,
+    "bytes": 67104395,
+    "rows": 18329,
+    "sha256": "100d39f2c334e558839ea9587551d9b2e46fa0bd965dc70f5262e465f5ea873d",
+    "content_range": "bytes 0-67108863/5246144134",
+    "seconds": 8.369329800014384,
+    "sampling": "bounded complete-record prefix, not representative",
+    "downloaded_utc": "2026-12-09T02:47:51Z"
+  },
+  "reviews": {
+    "source": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Electronics.jsonl",
+    "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+    "requested_bytes": 536870912,
+    "bytes": 536870482,
+    "rows": 934934,
+    "sha256": "273b76a728fefd82db69f6b6b3b05cd19f31bf44e6716fe6eb1883497bdca0d2",
+    "content_range": "bytes 0-536870481 (assembled contiguous ranges)",
+    "seconds": 52.219357799971476,
+    "sampling": "bounded complete-record prefix extended at pinned revision; not representative",
+    "downloaded_utc": "2026-12-09T03:08:51Z"
+  }
+}

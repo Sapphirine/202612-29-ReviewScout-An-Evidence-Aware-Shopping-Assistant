@@ -1,0 +1,366 @@
+{
+  "author": "independent AI subagent",
+  "author_saw_development_rankings": false,
+  "tasks": [
+    {
+      "case_id": "S01",
+      "request": "I take notes in a small lecture hall. Find me a keyboard with subdued keystrokes for less than $19.99.",
+      "query": {
+        "category": "keyboard",
+        "budget_usd": 19.99,
+        "budget_op": "lt",
+        "scenario": "typing",
+        "must": [],
+        "preferences": [
+          "quiet typing"
+        ]
+      },
+      "aspect": "quiet_typing"
+    },
+    {
+      "case_id": "S02",
+      "request": "My partner sleeps while I finish writing at night. Which keyboard would make little noise as I type? I can spend up to $19.99.",
+      "query": {
+        "category": "keyboard",
+        "budget_usd": 19.99,
+        "budget_op": "lte",
+        "scenario": "typing",
+        "must": [],
+        "preferences": [
+          "quiet typing"
+        ]
+      },
+      "aspect": "quiet_typing"
+    },
+    {
+      "case_id": "S03",
+      "request": "I share a desk area with someone who spends all day proofreading. I need a keyboard with a soft typing sound for under $25.99.",
+      "query": {
+        "category": "keyboard",
+        "budget_usd": 25.99,
+        "budget_op": "lt",
+        "scenario": "typing",
+        "must": [],
+        "preferences": [
+          "quiet typing"
+        ]
+      },
+      "aspect": "quiet_typing"
+    },
+    {
+      "case_id": "S04",
+      "request": "I transcribe interviews in a reading room and need something I can type on without breaking the silence. My limit is $25.99 including anything priced exactly at the limit.",
+      "query": {
+        "category": "keyboard",
+        "budget_usd": 25.99,
+        "budget_op": "lte",
+        "scenario": "typing",
+        "must": [],
+        "preferences": [
+          "quiet typing"
+        ]
+      },
+      "aspect": "quiet_typing"
+    },
+    {
+      "case_id": "S05",
+      "request": "I live in a studio and do a lot of early-morning email. Can you find a keyboard that keeps keystroke noise down and costs less than $29.99?",
+      "query": {
+        "category": "keyboard",
+        "budget_usd": 29.99,
+        "budget_op": "lt",
+        "scenario": "typing",
+        "must": [],
+        "preferences": [
+          "quiet typing"
+        ]
+      },
+      "aspect": "quiet_typing"
+    },
+    {
+      "case_id": "S06",
+      "request": "I write captions while recording short videos at my desk. I want a quiet keyboard so the tapping stays out of the recording. Up to $29.99 works.",
+      "query": {
+        "category": "keyboard",
+        "budget_usd": 29.99,
+        "budget_op": "lte",
+        "scenario": "typing",
+        "must": [],
+        "preferences": [
+          "quiet typing"
+        ]
+      },
+      "aspect": "quiet_typing"
+    },
+    {
+      "case_id": "S07",
+      "request": "I am replacing a loud keyboard in my home office. I write for hours and would like a quieter typing sound. Keep the price below $39.99.",
+      "query": {
+        "category": "keyboard",
+        "budget_usd": 39.99,
+        "budget_op": "lt",
+        "scenario": "typing",
+        "must": [],
+        "preferences": [
+          "quiet typing"
+        ]
+      },
+      "aspect": "quiet_typing"
+    },
+    {
+      "case_id": "S08",
+      "request": "My keyboard sounds sharp in the apartment at night. I'd like one for everyday typing that sounds more muted and costs $39.99 or less.",
+      "query": {
+        "category": "keyboard",
+        "budget_usd": 39.99,
+        "budget_op": "lte",
+        "scenario": "typing",
+        "must": [],
+        "preferences": [
+          "quiet typing"
+        ]
+      },
+      "aspect": "quiet_typing"
+    },
+    {
+      "case_id": "S09",
+      "request": "I'm taking notes in a shared study room and don't want each keystroke to carry across the table. What keyboard should I look at for under $45?",
+      "query": {
+        "category": "keyboard",
+        "budget_usd": 45.0,
+        "budget_op": "lt",
+        "scenario": "typing",
+        "must": [],
+        "preferences": [
+          "quiet typing"
+        ]
+      },
+      "aspect": "quiet_typing"
+    },
+    {
+      "case_id": "S10",
+      "request": "I handle live chat from a room where my roommate works too. Find me a low-noise keyboard for steady typing with a $50 maximum.",
+      "query": {
+        "category": "keyboard",
+        "budget_usd": 50.0,
+        "budget_op": "lte",
+        "scenario": "typing",
+        "must": [],
+        "preferences": [
+          "quiet typing"
+        ]
+      },
+      "aspect": "quiet_typing"
+    },
+    {
+      "case_id": "S11",
+      "request": "I need a keyboard to write notes while my kid naps nearby. The quieter it is when typing, the better. My ceiling is $60, and the item needs to come in below it.",
+      "query": {
+        "category": "keyboard",
+        "budget_usd": 60.0,
+        "budget_op": "lt",
+        "scenario": "typing",
+        "must": [],
+        "preferences": [
+          "quiet typing"
+        ]
+      },
+      "aspect": "quiet_typing"
+    },
+    {
+      "case_id": "S12",
+      "request": "I'm entering inventory at a reception desk where clients can hear the keyboard. I'd like the keystrokes to be unobtrusive and can pay up to $70.",
+      "query": {
+        "category": "keyboard",
+        "budget_usd": 70.0,
+        "budget_op": "lte",
+        "scenario": "typing",
+        "must": [],
+        "preferences": [
+          "quiet typing"
+        ]
+      },
+      "aspect": "quiet_typing"
+    },
+    {
+      "case_id": "S13",
+      "request": "I'm looking for headphones for a weekly language exchange. I want the other person to hear my pronunciation clearly. Show me options below $19.99.",
+      "query": {
+        "category": "headphones",
+        "budget_usd": 19.99,
+        "budget_op": "lt",
+        "scenario": "calls",
+        "must": [],
+        "preferences": [
+          "clear microphone"
+        ]
+      },
+      "aspect": "call_microphone"
+    },
+    {
+      "case_id": "S14",
+      "request": "I need headphones for calls with my grandparents. Even when I speak softly, I'd like my words to come through clearly. My maximum is $19.99.",
+      "query": {
+        "category": "headphones",
+        "budget_usd": 19.99,
+        "budget_op": "lte",
+        "scenario": "calls",
+        "must": [],
+        "preferences": [
+          "clear microphone"
+        ]
+      },
+      "aspect": "call_microphone"
+    },
+    {
+      "case_id": "S15",
+      "request": "What headphones under $24.99 have a microphone that keeps my speech intelligible on team calls?",
+      "query": {
+        "category": "headphones",
+        "budget_usd": 24.99,
+        "budget_op": "lt",
+        "scenario": "calls",
+        "must": [],
+        "preferences": [
+          "clear microphone"
+        ]
+      },
+      "aspect": "call_microphone"
+    },
+    {
+      "case_id": "S16",
+      "request": "I'm tutoring remotely and my student has trouble making out some of my words on calls. I'd like headphones with clear voice pickup for $24.99 or less.",
+      "query": {
+        "category": "headphones",
+        "budget_usd": 24.99,
+        "budget_op": "lte",
+        "scenario": "calls",
+        "must": [],
+        "preferences": [
+          "clear microphone"
+        ]
+      },
+      "aspect": "call_microphone"
+    },
+    {
+      "case_id": "S17",
+      "request": "I frequently call suppliers and read out order numbers. Find me headphones with a mic that transmits those numbers clearly. The price has to be less than $45.",
+      "query": {
+        "category": "headphones",
+        "budget_usd": 45.0,
+        "budget_op": "lt",
+        "scenario": "calls",
+        "must": [],
+        "preferences": [
+          "clear microphone"
+        ]
+      },
+      "aspect": "call_microphone"
+    },
+    {
+      "case_id": "S18",
+      "request": "I'm interviewing people over video from my home desk. I want headphones whose mic sends a clear voice to the person at the other end. Up to $65 is fine.",
+      "query": {
+        "category": "headphones",
+        "budget_usd": 65.0,
+        "budget_op": "lte",
+        "scenario": "calls",
+        "must": [],
+        "preferences": [
+          "clear microphone"
+        ]
+      },
+      "aspect": "call_microphone"
+    },
+    {
+      "case_id": "S19",
+      "request": "I use earbuds for quick calls with coworkers and would like them to hear what I say the first time. What can I get for less than $19.99?",
+      "query": {
+        "category": "earbuds",
+        "budget_usd": 19.99,
+        "budget_op": "lt",
+        "scenario": "calls",
+        "must": [],
+        "preferences": [
+          "clear microphone"
+        ]
+      },
+      "aspect": "call_microphone"
+    },
+    {
+      "case_id": "S20",
+      "request": "I'm buying earbuds for weekly audio calls. I can go as high as $19.99, and my priority is a mic that makes my voice easy to understand.",
+      "query": {
+        "category": "earbuds",
+        "budget_usd": 19.99,
+        "budget_op": "lte",
+        "scenario": "calls",
+        "must": [],
+        "preferences": [
+          "clear microphone"
+        ]
+      },
+      "aspect": "call_microphone"
+    },
+    {
+      "case_id": "S21",
+      "request": "I call my study group from a shared apartment. I'd like earbuds with a mic that picks up my speech clearly at conversation volume, for strictly under $29.99.",
+      "query": {
+        "category": "earbuds",
+        "budget_usd": 29.99,
+        "budget_op": "lt",
+        "scenario": "calls",
+        "must": [],
+        "preferences": [
+          "clear microphone"
+        ]
+      },
+      "aspect": "call_microphone"
+    },
+    {
+      "case_id": "S22",
+      "request": "Can you suggest earbuds with crisp microphone pickup for one-on-one video calls? They need to cost $29.99 or less.",
+      "query": {
+        "category": "earbuds",
+        "budget_usd": 29.99,
+        "budget_op": "lte",
+        "scenario": "calls",
+        "must": [],
+        "preferences": [
+          "clear microphone"
+        ]
+      },
+      "aspect": "call_microphone"
+    },
+    {
+      "case_id": "S23",
+      "request": "I'm often on calls from a busy station concourse. Find earbuds that let the person on the line make out my voice clearly, priced below $49.99.",
+      "query": {
+        "category": "earbuds",
+        "budget_usd": 49.99,
+        "budget_op": "lt",
+        "scenario": "calls",
+        "must": [],
+        "preferences": [
+          "clear microphone"
+        ]
+      },
+      "aspect": "call_microphone"
+    },
+    {
+      "case_id": "S24",
+      "request": "I take client calls between appointments. I'd like earbuds that give people on those calls clear speech from my microphone. Show me options up to $49.99.",
+      "query": {
+        "category": "earbuds",
+        "budget_usd": 49.99,
+        "budget_op": "lte",
+        "scenario": "calls",
+        "must": [],
+        "preferences": [
+          "clear microphone"
+        ]
+      },
+      "aspect": "call_microphone"
+    }
+  ]
+}

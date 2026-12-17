@@ -1,0 +1,17 @@
+{
+  "users": 113950,
+  "items": 168551,
+  "ratings": 552218,
+  "sparsity": 0.9999712482094726,
+  "mean_history": 4.846143045195261,
+  "median_history": 2.0,
+  "catalog_items": 18329,
+  "mapped_items": 2977,
+  "test_targets": 1425,
+  "distinct_test_items": 468,
+  "cold_reserved": 28784,
+  "training_cutoff": 1600042806133,
+  "test_start": 1637537490252,
+  "bootstrap": "10000 paired user-macro resamples, seed 7, percentile 95% CI; exploratory",
+  "cutoff_policy": "ceil(p*N), popularity descending then item ID; inclusive column includes all ties"
+}

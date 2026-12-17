@@ -1,0 +1,534 @@
+{
+  "cards": {
+    "4ba1c9d5759044ad": {
+      "verdict": "hard_violation",
+      "note": "蓝牙头带使用内置麦克风，强调无线连接，与吊杆麦克风和插头要求冲突。"
+    },
+    "10e4331962a94b27": {
+      "verdict": "hard_unknown",
+      "note": "有线且支持在线学习和通话，但所述内置麦克风未确认吊杆，插头也未标明为单个TRRS。"
+    },
+    "4552cd871f4e493d": {
+      "verdict": "hard_violation",
+      "note": "明确无麦克风，3.5毫米有线连接无法补足吊杆麦克风要求。"
+    },
+    "8626e14f5e7c49c7": {
+      "verdict": "hard_violation",
+      "note": "商品为绿色iClever HS01，品牌型号和颜色均冲突。"
+    },
+    "3050c09913d64312": {
+      "verdict": "hard_violation",
+      "note": "商品为白色与红色Skullcandy Riff，品牌型号和颜色均冲突。"
+    },
+    "3f900c0165fe4fd8": {
+      "verdict": "2",
+      "note": "24.99美元，标题列明黑色JBL E30有线贴耳耳机，描述也列出可拆连接线及黑色贴耳规格。"
+    },
+    "f17de05952fc4f68": {
+      "verdict": "2",
+      "note": "35.99美元，蓝牙运动耳塞，列出可调硅胶耳挂、标称IP7防水及跑步用途。"
+    },
+    "81ff4a122e614531": {
+      "verdict": "hard_unknown",
+      "note": "无线、防水和跑步用途有说明，未确认过耳耳挂。"
+    },
+    "75bd590a6a964cd0": {
+      "verdict": "hard_unknown",
+      "note": "无线运动耳塞标称IPX5，未确认过耳耳挂。"
+    },
+    "524a1af60ba549d7": {
+      "verdict": "hard_violation",
+      "note": "ZS10 Pro双针可拆线无麦版为紫色，要求黑色。"
+    },
+    "72dee65428e64c96": {
+      "verdict": "hard_violation",
+      "note": "商品为蓝色有麦的7Hz Salnotes Zero，与指定型号、颜色及无麦要求均冲突。"
+    },
+    "025b37dc320348bb": {
+      "verdict": "hard_violation",
+      "note": "商品为JLab JBuds Pro蓝牙耳塞且带麦克风，与指定型号及无麦要求冲突。"
+    },
+    "202e52e5196d4fce": {
+      "verdict": "2",
+      "note": "49.99美元，标题确认黑色无麦KZ ZS10 Pro入耳监听耳机，描述确认双针可拆线。"
+    },
+    "638be14c33564597": {
+      "verdict": "2",
+      "note": "10美元，明确为有线USB全尺寸键盘，有独立数字区并具备低噪按键，适合持续输入发票数字。"
+    },
+    "e81f3607c88d4613": {
+      "verdict": "hard_violation",
+      "note": "数字区存在，但键盘明确通过2.4 GHz无线通信，要求有线USB。"
+    },
+    "710a9cbb43224b89": {
+      "verdict": "hard_violation",
+      "note": "数字区存在，但键盘通过USB接收器无线通信，要求有线USB。"
+    },
+    "34627c1e526d46ea": {
+      "verdict": "2",
+      "note": "15.99美元，标题明确列出银色Keluowan、2.4 GHz USB无线、全尺寸和数字键区。"
+    },
+    "747a323d711f4a5d": {
+      "verdict": "hard_violation",
+      "note": "黑色Verbatim有线USB键盘，与银色Keluowan无线型号要求冲突。"
+    },
+    "d353a2bfa3704b26": {
+      "verdict": "hard_violation",
+      "note": "黑色Guiheng键鼠套装，与银色Keluowan型号要求冲突。"
+    },
+    "7b3b0f6d89f84724": {
+      "verdict": "hard_violation",
+      "note": "虽为曲面24英寸1080p屏幕，刷新率最高75 Hz，低于120 Hz。"
+    },
+    "58fdcd2745544fb3": {
+      "verdict": "hard_violation",
+      "note": "规格为约15英寸、1440×900和60 Hz，尺寸、分辨率和刷新率均冲突。"
+    },
+    "93a73d8c201c4f8b": {
+      "verdict": "2",
+      "note": "129.99美元，24英寸1080p曲面游戏显示器，DisplayPort下可达165 Hz且支持FreeSync。"
+    },
+    "9f11eba89fd44f61": {
+      "verdict": "hard_unknown",
+      "note": "型号、尺寸、分辨率和价格匹配，但标题写USB-C 65 W，功能描述却写90 W，规格无法确认。"
+    },
+    "16bfbb3428324c48": {
+      "verdict": "hard_violation",
+      "note": "商品为飞利浦322E1C，明确为1080p，型号和4K要求均冲突。"
+    },
+    "7d5e94531e124c7d": {
+      "verdict": "hard_violation",
+      "note": "商品为27英寸INNOCN 27C1U-D，与指定32英寸BenQ型号冲突。"
+    },
+    "14b6d6ec31a74311": {
+      "verdict": "hard_unknown",
+      "note": "蓝牙便携和手机兼容有说明，未确认麦克风、免提通话和电脑使用。"
+    },
+    "8ebae5b545e741ee": {
+      "verdict": "hard_unknown",
+      "note": "确认便携蓝牙和内置麦克风的手机免提功能，未确认电脑通话支持。"
+    },
+    "84699ea174134c23": {
+      "verdict": "hard_unknown",
+      "note": "支持便携蓝牙及麦克风会议通话，但设备兼容说明被截断，未确认电脑和手机都支持。"
+    },
+    "ad9ee28b13d14c56": {
+      "verdict": "hard_unknown",
+      "note": "便携蓝牙及内置麦克风可见，所给文字不足以核实电脑和手机免提通话。"
+    },
+    "5cbc0ce9cba54340": {
+      "verdict": "1",
+      "note": "17.99美元，支持所有蓝牙设备并有手机免提麦克风，足以支持基本蓝牙通话；会议室通话表现未说明。"
+    },
+    "01470e6de9c747ad": {
+      "verdict": "hard_violation",
+      "note": "Altec Lansing Mini H2O便携单只蓝牙音箱，与Pyle指定型号及成对要求冲突。"
+    },
+    "457dfa9820744b3c": {
+      "verdict": "hard_violation",
+      "note": "黑色EDUPLINK单只音箱可另配一只，型号、颜色和成对销售要求均冲突。"
+    },
+    "6c3880119a174c49": {
+      "verdict": "hard_violation",
+      "note": "黑色DOSS Traveler单只音箱可另配一只，型号、颜色和成对销售要求均冲突。"
+    },
+    "22e95763ab2e4aa2": {
+      "verdict": "hard_violation",
+      "note": "每只32 GB，但一包仅2个，少于5个。"
+    },
+    "7aa193293e584031": {
+      "verdict": "2",
+      "note": "15.99美元，5只装且每只32 GB，明确支持USB文件存取和多设备传输。"
+    },
+    "75b86d55e445443f": {
+      "verdict": "hard_violation",
+      "note": "10只装但单只仅256 MB，容量不符。"
+    },
+    "cb3e400c43a54349": {
+      "verdict": "hard_violation",
+      "note": "5只装但单只仅16 GB，容量不符。"
+    },
+    "8d2952a62ef54ea1": {
+      "verdict": "hard_violation",
+      "note": "Kepmem 16 GB USB闪存盘包，与Gamerking 256 GB M.2 SATA SSD要求冲突。"
+    },
+    "ee8239f0ec4b4ec9": {
+      "verdict": "hard_violation",
+      "note": "16 GB变形造型USB闪存盘，接口、容量、品牌和产品类型均不符。"
+    },
+    "a17db9f8cede4ff8": {
+      "verdict": "hard_violation",
+      "note": "MOSDART 32 GB USB闪存盘，与Gamerking 256 GB M.2 SATA SSD冲突。"
+    },
+    "010266039cac441b": {
+      "verdict": "hard_violation",
+      "note": "FEBNISCTE 256 MB USB闪存盘包，接口、容量、品牌和产品类型均不符。"
+    },
+    "4c1f82d290ce40a2": {
+      "verdict": "2",
+      "note": "24.99美元，型号为便携TP-Link TL-MR3020，明确支持AP和WISP，并列出旅行和酒店用途。"
+    },
+    "1b00b10b600d4121": {
+      "verdict": "hard_violation",
+      "note": "商品为有线USB转以太网适配器和USB集线器，无独立路由功能。"
+    },
+    "9254634456df4e46": {
+      "verdict": "1",
+      "note": "19.99美元，迷你插墙式设备明确提供路由、AP和Wireless ISP模式；说明以固定场所扩展为主，对旅行使用的支持较弱。"
+    },
+    "ef6f88c4fbd44d46": {
+      "verdict": "2",
+      "note": "91.99美元，标题明确列出Meshforce M3s Midnight Black三件装，描述确认全屋Mesh覆盖。"
+    },
+    "958d1a7d719b4f7c": {
+      "verdict": "hard_violation",
+      "note": "TP-Link Archer T2U为单个USB无线网卡，与指定Meshforce三件装网络系统冲突。"
+    },
+    "951317489e5a461e": {
+      "verdict": "hard_violation",
+      "note": "WAVLINK AC600是户外扩展器，与指定Meshforce M3s三件装冲突。"
+    },
+    "45adcfcf9082462c": {
+      "verdict": "2",
+      "note": "42.47美元，明确为电池供电的户外2.4 GHz Wi-Fi摄像头，带红外夜视，可无电线安装。"
+    },
+    "f117e1f53d8b439a": {
+      "verdict": "hard_unknown",
+      "note": "室外Wi-Fi及夜视有说明，所给资料未确认可用电池供电。"
+    },
+    "4329236245e64e63": {
+      "verdict": "hard_violation",
+      "note": "商品是摄像头太阳能充电板，不能承担摄像头的监控和夜视功能。"
+    },
+    "e5833fe4d1fc4ca7": {
+      "verdict": "hard_violation",
+      "note": "LaView室内安防摄像头，与指定尼康D3200双镜头套装冲突。"
+    },
+    "862b974146664fe4": {
+      "verdict": "hard_violation",
+      "note": "尼康Coolpix L330为不同型号，所述镜头和清单也非指定双镜套装。"
+    },
+    "36f292020b9948b4": {
+      "verdict": "2",
+      "note": "499美元，标题清楚写明Nikon D3200认证翻新双镜头套装，含18–55和55–200毫米镜头。"
+    },
+    "406b75d9b6734db8": {
+      "verdict": "hard_violation",
+      "note": "Canon EOS Rebel SL1与指定尼康型号冲突，仅注明18–55毫米镜头。"
+    }
+  },
+  "citations": {
+    "cf01e6bd011c4ed7": {
+      "verdict": "unsupported",
+      "note": "只提耳机移动，未提吊杆麦克风、插头或辅导。"
+    },
+    "5b037d15beab42a4": {
+      "verdict": "unsupported",
+      "note": "女儿喜欢耳机的评价没有涉及麦克风、插头或辅导。"
+    },
+    "8291618681d942c6": {
+      "verdict": "unsupported",
+      "note": "仅叙述厂商寄换新耳机，无法支持教室插孔和麦克风要求。"
+    },
+    "d131e412565b4163": {
+      "verdict": "unsupported",
+      "note": "仅表达女儿喜欢，未说明吊杆麦克风或插头。"
+    },
+    "5b87c1ffec5d43bb": {
+      "verdict": "unsupported",
+      "note": "一般喜好并未证实JBL E30、黑色或有线贴耳属性。"
+    },
+    "ab8d04f0125b4529": {
+      "verdict": "unsupported",
+      "note": "更换耳机的叙述未提供型号、配色或佩戴形式。"
+    },
+    "6202157e0ad9414f": {
+      "verdict": "unsupported",
+      "note": "喜爱耳机不能支持指定JBL型号及黑色有线款。"
+    },
+    "19026b20325846f4": {
+      "verdict": "unsupported",
+      "note": "一般负面评价没有提供JBL型号、颜色或连接规格。"
+    },
+    "695dfcb95b8a4bd0": {
+      "verdict": "wrong_attribution",
+      "note": "引文中涉及替换故障及拒绝保修的产品明确属于Sony，不能归给JBL E30。"
+    },
+    "06ef0d1cd2064e92": {
+      "verdict": "wrong_attribution",
+      "note": "摘句中明确描述Sony对比耳机一侧故障，没有陈述JBL E30的表现。"
+    },
+    "cc0b01337e234ac2": {
+      "verdict": "support",
+      "note": "明确谈到有耳挂时佩戴更稳，直接佐证防掉落这一运动需求；防水和连接还需商品描述。"
+    },
+    "a3898da3e7d54843": {
+      "verdict": "unsupported",
+      "note": "做清洁和园艺时佩戴三小时，未提供间歇运动时耳挂稳定或防水的证据。"
+    },
+    "b01d6856064648c4": {
+      "verdict": "unsupported",
+      "note": "评价佩戴比以往稳固舒适，但未说明由过耳耳挂带来，也未验证运动防水。"
+    },
+    "46ca5f08959b4ecf": {
+      "verdict": "unsupported",
+      "note": "仅提到订购无线耳塞，未验证运动、过耳钩或防水。"
+    },
+    "27571649e7284b31": {
+      "verdict": "unsupported",
+      "note": "只称购买这些KZ耳机，未确认具体型号、黑色、双针线或无麦版本。"
+    },
+    "4fd7b16d0e33417e": {
+      "verdict": "wrong_attribution",
+      "note": "引文描述需要另购带麦线的版本，而展示款标注随附麦克风；不能用于展示款的无麦状态。"
+    },
+    "d22115b30ac54a8e": {
+      "verdict": "unsupported",
+      "note": "评论计划换另一款JLab，未支持KZ ZS10 Pro或指定版本需求。"
+    },
+    "3efa6e2481cb458a": {
+      "verdict": "unsupported",
+      "note": "只评价耳塞操作复杂，未提供型号、颜色或拆线及麦克风信息。"
+    },
+    "c57a9e0e4fce474f": {
+      "verdict": "unsupported",
+      "note": "点名ZS10 Pro，但只描述自制耳模，无法核实黑色无麦双针版。"
+    },
+    "a192a935a9c44cce": {
+      "verdict": "unsupported",
+      "note": "仅叙述从KZ AS10升级，型号和精确版本规格未在摘句中给出。"
+    },
+    "8a05a5d9095345cf": {
+      "verdict": "unsupported",
+      "note": "同变体评价仅说喜爱，没有讨论数字录入、USB或数字区。"
+    },
+    "6e62bc11dd754e5d": {
+      "verdict": "unsupported",
+      "note": "同变体评论总体评价价格与体验，未指明数字区或有线USB。"
+    },
+    "1071a3e326f948f6": {
+      "verdict": "unsupported",
+      "note": "佐证有数字区及非常规退格键，但无法支持有线USB发票录入需求。"
+    },
+    "9b35fa8795bd4eac": {
+      "verdict": "unsupported",
+      "note": "价格与购买偏好评价未支持指定Keluowan及其连接和键区。"
+    },
+    "b62aacf2a17e4225": {
+      "verdict": "unsupported",
+      "note": "即插即用描述的是展示的Verbatim，未支持Keluowan规格或USB无线。"
+    },
+    "62931385f2934f35": {
+      "verdict": "unsupported",
+      "note": "仅好评此键鼠套装，未列出Keluowan型号或银色及数字区。"
+    },
+    "72cded9917dd4857": {
+      "verdict": "unsupported",
+      "note": "提到数字区中的退格，只支持不同品牌键盘的部分布局属性。"
+    },
+    "61157d29082543c3": {
+      "verdict": "unsupported",
+      "note": "泛泛称赞显示器，未支持赛车游戏、屏幕规格或高刷。"
+    },
+    "ae583fbe2f684b8b": {
+      "verdict": "unsupported",
+      "note": "曲面减轻眼疲劳是局部信息，未支持高刷新率或赛车用途。"
+    },
+    "43e51a70ee1f4c30": {
+      "verdict": "unsupported",
+      "note": "尺寸满足评论者个人需求，未给数字或赛车游戏规格。"
+    },
+    "896cbf3fb5e349d5": {
+      "verdict": "unsupported",
+      "note": "引文对游戏画质有保留，并未证实24英寸曲面、高刷或赛车体验。"
+    },
+    "c11802c5c06c4659": {
+      "verdict": "unsupported",
+      "note": "内置无源USB集线器无法证实USB-C 65 W、型号或屏幕规格。"
+    },
+    "d12223e13c284c06": {
+      "verdict": "wrong_attribution",
+      "note": "4K描述指向评论者另有的Samsung和Monoprice 28英寸显示器，非本卡。"
+    },
+    "39cd03f878394f9e": {
+      "verdict": "unsupported",
+      "note": "提到尚未使用USB-C，无法验证功率、型号或主要规格。"
+    },
+    "5e9b10119ff245c9": {
+      "verdict": "unsupported",
+      "note": "只肯定显示、安装和HDMI/DP，未支持指定BenQ型号及65 W USB-C。"
+    },
+    "b490bf49df9c4c91": {
+      "verdict": "unsupported",
+      "note": "便携蓝牙音箱大小获好评，未验证免提通话或双设备适配。"
+    },
+    "086f2374cd554387": {
+      "verdict": "unsupported",
+      "note": "蓝牙配对简单，未说明和哪些设备配对或用于免提通话。"
+    },
+    "0457e08c48034bbd": {
+      "verdict": "unsupported",
+      "note": "推荐便携蓝牙音箱，未提及会议通话或电脑和手机支持。"
+    },
+    "113303d76cec484f": {
+      "verdict": "unsupported",
+      "note": "体积小和音量大未能支持免提通话及跨设备兼容。"
+    },
+    "285875e2e8b74a0c": {
+      "verdict": "unsupported",
+      "note": "普通蓝牙设备连接体验未验证电脑和手机的免提通话。"
+    },
+    "b5555c95a85e479c": {
+      "verdict": "unsupported",
+      "note": "只谈安静环境下户外使用的可能性，未涉及指定Pyle双只防水套装。"
+    },
+    "b7ce27d9f0bd4bd1": {
+      "verdict": "unsupported",
+      "note": "小音箱的音质判断未说明型号、防水、配色或3.5英寸成对。"
+    },
+    "3e9cb3bbf5da48b2": {
+      "verdict": "unsupported",
+      "note": "播放音质和配对便利不等于成对销售，未支持指定Pyle型号。"
+    },
+    "d2d7dd08533e474c": {
+      "verdict": "unsupported",
+      "note": "引文验证EDUPLINK系列防水这一局部属性，未支持指定Pyle成对购买需求。"
+    },
+    "e0181865089b4e8c": {
+      "verdict": "unsupported",
+      "note": "只评价便携音箱低音，与指定Pyle配色、防水及成对规格不符证。"
+    },
+    "2de2fc9e007840de": {
+      "verdict": "unsupported",
+      "note": "仅谈出行携带及两个月后故障，未验证指定Pyle型号和套装。"
+    },
+    "778714d923f24403": {
+      "verdict": "unknown",
+      "note": "摘句从断裂的“0 flash drives”开始，可见部分仅评价大小和速度，数量容量无法判断。"
+    },
+    "e38678e8a0864e41": {
+      "verdict": "unknown",
+      "note": "引文截断且同时提到128 GB和32 GB，无法核实每只32 GB及至少5只。"
+    },
+    "d22f5448f7d849d1": {
+      "verdict": "wrong_attribution",
+      "note": "引文明确是64 GB USB 3系列变体，展示商品为32 GB USB 2.0。"
+    },
+    "66a56c463c4d4ed4": {
+      "verdict": "unsupported",
+      "note": "仅说每只盘可保存很少照片，未支持一包至少5只且每只32 GB。"
+    },
+    "14c842c657344c05": {
+      "verdict": "unsupported",
+      "note": "支持将文件拷入U盘，却没有该发放需求的盘数和单盘容量。"
+    },
+    "ef2a8374520c4326": {
+      "verdict": "wrong_attribution",
+      "note": "32 GB和速度数据描述用于比较的另一品牌USB 3盘，展示款为16 GB USB 2.0。"
+    },
+    "03f464fd6bff483d": {
+      "verdict": "wrong_attribution",
+      "note": "引文明确是10只32 GB盘，展示的是10只16 GB盘，两者均非指定SSD。"
+    },
+    "46dc886cb9e0476f": {
+      "verdict": "unsupported",
+      "note": "仅说明普通U盘功能，无法支持Gamerking M.2 SATA替换。"
+    },
+    "01cf72bac99044f8": {
+      "verdict": "unsupported",
+      "note": "片段提到128 GB和32 GB U盘，无法支持256 GB Gamerking SSD替换。"
+    },
+    "67cd9aaa39714b57": {
+      "verdict": "unsupported",
+      "note": "评论尺寸、做工和价格，未说明Gamerking、2242、SATA或容量。"
+    },
+    "53fdd6d3beaf4236": {
+      "verdict": "wrong_attribution",
+      "note": "引文明确标128 MB，展示款为256 MB；此外两者均为USB闪存盘。"
+    },
+    "d386359ad62440bf": {
+      "verdict": "unsupported",
+      "note": "泛泛称赞闪存盘，未支持指定SSD品牌、尺寸或接口。"
+    },
+    "dc1b3a72ba3a46ce": {
+      "verdict": "support",
+      "note": "同一展示变体的评论直接验证WISP模式开箱可用这一关键用途；AP和便携性由商品说明给出。"
+    },
+    "885415cfd0ac4a32": {
+      "verdict": "unsupported",
+      "note": "评论用适配器连接无线鼠标键盘，与路由、AP或WISP无关。"
+    },
+    "a9662c36a5d34c6c": {
+      "verdict": "unsupported",
+      "note": "外设和U盘可用只说明集线器用途，未验证路由或网络模式。"
+    },
+    "18914bc47f82473b": {
+      "verdict": "unsupported",
+      "note": "仅称产品好用，未说明AP、WISP或便携路由。"
+    },
+    "212cd42ab4604556": {
+      "verdict": "support",
+      "note": "家中各个房间都获得购买的网速，直接佐证父产品层面的全屋Mesh覆盖；三件装和颜色另需商品信息。"
+    },
+    "ea4a56335a8e49b0": {
+      "verdict": "unsupported",
+      "note": "安装容易不是核心购买要求，未验证全屋覆盖或精确三件装。"
+    },
+    "ba2935ea99a440d2": {
+      "verdict": "unsupported",
+      "note": "只说明无线频段兼容，未证明指定Mesh Wi-Fi套装。"
+    },
+    "98e2627e89d84056": {
+      "verdict": "unsupported",
+      "note": "2.4 GHz速度和浏览用途无从证明指定全屋Mesh套装。"
+    },
+    "78b153dc75d344c9": {
+      "verdict": "unsupported",
+      "note": "远距离覆盖体验没有验证M3s Mesh、黑色或三件装。"
+    },
+    "62b661c8825a44b7": {
+      "verdict": "support",
+      "note": "父产品范围内明确肯定夜视，直接佐证夜间门口监控的一个关键功能；不验证电池。"
+    },
+    "c6cfb90bc9f0444b": {
+      "verdict": "wrong_attribution",
+      "note": "引文点明IP65变体，卡片列的是IP66变体，二者的防护评级不能互相归属。"
+    },
+    "1991e092e7b5495d": {
+      "verdict": "unsupported",
+      "note": "评价Wi-Fi摄像头网络体验，只支持局部属性，未涉及无插座夜间室外监控。"
+    },
+    "c8dafbae4a584d06": {
+      "verdict": "support",
+      "note": "父产品范围内直接验证夜视这一夜间监控关键功能；未验证供电类型。"
+    },
+    "72df9817ee244d92": {
+      "verdict": "unsupported",
+      "note": "只说明评论者运行Wyze摄像头，未证实该太阳能板是完整电池供电夜视摄像头。"
+    },
+    "4ffb59959f004eec": {
+      "verdict": "unsupported",
+      "note": "一般摄像头好评未支持指定翻新尼康双镜头套装。"
+    },
+    "c12053af7ec54f9c": {
+      "verdict": "unsupported",
+      "note": "只表达愿为镜头体验再花钱，没有确认型号、两镜头和翻新。"
+    },
+    "dbe396ad33bb411b": {
+      "verdict": "unsupported",
+      "note": "相机与伸缩镜头对比，不能核实指定尼康双镜头套装。"
+    },
+    "5a7b20cea7ce4a0a": {
+      "verdict": "unsupported",
+      "note": "证实D3200套装有18–55毫米镜头，但未说明第二支镜头或认证翻新，无法支持指定套装。"
+    },
+    "5cfd50364be945ea": {
+      "verdict": "unsupported",
+      "note": "建议分别选购机身镜头，未验证双镜头套装及认证翻新。"
+    },
+    "79ceb01db0a14b45": {
+      "verdict": "wrong_attribution",
+      "note": "Nikon D3200只作为评论者之前使用的相机出现，当前评论卡是Canon。"
+    }
+  }
+}

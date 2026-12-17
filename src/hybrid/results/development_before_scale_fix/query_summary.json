@@ -1,0 +1,160 @@
+{
+  "scope": "B development smoke cases, not C sealed blind tasks or human relevance evaluation",
+  "frozen_plan_sha256": "5abc816cef07b15f2a8955d59f1015a6e278767011c449434a0bb7c4d1538fa0",
+  "protocol_version": 2,
+  "components": {
+    "text": [
+      "BM25"
+    ],
+    "text_review": [
+      "BM25",
+      "review"
+    ],
+    "semantic": [
+      "BM25",
+      "review",
+      "semantic"
+    ],
+    "semantic_rerank": [
+      "BM25",
+      "review",
+      "semantic",
+      "reranker"
+    ],
+    "hybrid": [
+      "BM25",
+      "review",
+      "semantic",
+      "reranker",
+      "Item-KNN"
+    ]
+  },
+  "ranking_source_sha256": {
+    "__init__.py": "c7b3b2f4f76453aae0bd8ef212f3e76ec8af363bb3576721caf4ebffc4f9ae71",
+    "core.py": "ccb7f2d8b553702779d2aba2d09c7c9037297b3c30346e428b2b01d0a6b285f8",
+    "hybrid.py": "d3eb507bb2c93018c24350e0544e89d8513fced320a0a7a522e98bb0b45564f4",
+    "neural.py": "7b4fd1036b4a2a4932013cf167026c6518007d36c28937d60eb6a78f7c2a5076"
+  },
+  "modes": {
+    "text": {
+      "cases": 32,
+      "hard_pass": 32,
+      "evidence_structure_pass": 32,
+      "no_result_cases": [
+        "E01",
+        "E02",
+        "E03",
+        "E05"
+      ],
+      "neural_degraded_cases": [],
+      "elapsed_median_ms": 11.4785,
+      "elapsed_p95_ms": 16.1296
+    },
+    "text_review": {
+      "cases": 32,
+      "hard_pass": 32,
+      "evidence_structure_pass": 32,
+      "no_result_cases": [
+        "E01",
+        "E02",
+        "E03",
+        "E05"
+      ],
+      "neural_degraded_cases": [],
+      "elapsed_median_ms": 14.392,
+      "elapsed_p95_ms": 58.043749999999996
+    },
+    "semantic": {
+      "cases": 32,
+      "hard_pass": 32,
+      "evidence_structure_pass": 32,
+      "no_result_cases": [
+        "E01",
+        "E02",
+        "E03",
+        "E05"
+      ],
+      "neural_degraded_cases": [],
+      "elapsed_median_ms": 21.343,
+      "elapsed_p95_ms": 65.76155
+    },
+    "semantic_rerank": {
+      "cases": 32,
+      "hard_pass": 32,
+      "evidence_structure_pass": 32,
+      "no_result_cases": [
+        "E01",
+        "E02",
+        "E03",
+        "E05"
+      ],
+      "neural_degraded_cases": [],
+      "elapsed_median_ms": 861.816,
+      "elapsed_p95_ms": 1435.56025
+    },
+    "hybrid": {
+      "cases": 32,
+      "hard_pass": 32,
+      "evidence_structure_pass": 32,
+      "no_result_cases": [
+        "E01",
+        "E02",
+        "E03",
+        "E05"
+      ],
+      "neural_degraded_cases": [],
+      "elapsed_median_ms": 856.2025000000001,
+      "elapsed_p95_ms": 1467.2125
+    }
+  },
+  "changes_vs_text": {
+    "text_review": {
+      "changed_cases": 26,
+      "nonempty_cases": 28,
+      "interpretation": "Different ranking is not proof of better relevance"
+    },
+    "semantic": {
+      "changed_cases": 26,
+      "nonempty_cases": 28,
+      "interpretation": "Different ranking is not proof of better relevance"
+    },
+    "semantic_rerank": {
+      "changed_cases": 27,
+      "nonempty_cases": 28,
+      "interpretation": "Different ranking is not proof of better relevance"
+    },
+    "hybrid": {
+      "changed_cases": 27,
+      "nonempty_cases": 28,
+      "interpretation": "Different ranking is not proof of better relevance"
+    }
+  },
+  "query_case_count": 32,
+  "real_training_profiles": 3,
+  "profile_seen_exclusion_pass": 3,
+  "warm_latency": {
+    "n": 10,
+    "p50_ms": 811.5123544994276,
+    "p95_ms": 822.2904107540671,
+    "samples_ms": [
+      807.1145420108223,
+      815.6102920038393,
+      818.5910419997526,
+      825.3171670075972,
+      810.2127919992199,
+      805.3285829955712,
+      817.9725829977542,
+      807.3897090071114,
+      812.8119169996353,
+      810.0110829982441
+    ]
+  },
+  "human_relevance_metrics": null,
+  "real_llm_calls": 0,
+  "limitations": [
+    "No human relevance labels; do not infer ranking improvement from these checks.",
+    "English pretrained models; Chinese input is not validated.",
+    "Latency measured on B CPU, excludes UI and network/LLM.",
+    "Personalization profiles are old training histories, not independent new users."
+  ]
+}

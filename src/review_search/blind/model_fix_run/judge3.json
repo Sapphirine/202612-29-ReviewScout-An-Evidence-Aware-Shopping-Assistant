@@ -1,0 +1,534 @@
+{
+  "cards": {
+    "13124b4748474a77": {
+      "verdict": "hard_violation",
+      "note": "面板分辨率明确为 1440×900，未达到 1080p。"
+    },
+    "ae888f24e6e8405b": {
+      "verdict": "0",
+      "note": "虽为 1080p 且低于 100 美元，24 英寸曲面台式屏不适合随身带到酒店，所列接口为 HDMI 和 VGA。"
+    },
+    "16f2ba71d585493d": {
+      "verdict": "2",
+      "note": "89.99 美元，15.6 英寸便携副屏，1920×1080，具备 USB-C 和 Mini-HDMI，附便携保护套。"
+    },
+    "8aacc53a77be4d1f": {
+      "verdict": "2",
+      "note": "89.99 美元，便携静态数码相机，8 倍光学变焦和光学防抖均明确。"
+    },
+    "6c181a0a4e9a4425": {
+      "verdict": "2",
+      "note": "99.99 美元，10 倍光学变焦和防抖，并有自动识别场景和调整曝光的功能。"
+    },
+    "3e5dd068e5354d17": {
+      "verdict": "2",
+      "note": "79.99 美元，机身紧凑，具有 10 倍光学变焦及光学防抖。"
+    },
+    "787ea374f44a4808": {
+      "verdict": "hard_violation",
+      "note": "JBL 汽车扬声器组合，型号及安装用途均不符合 Jamo 8.5CS 吸顶要求。"
+    },
+    "37d04ba613ea44fc": {
+      "verdict": "hard_violation",
+      "note": "EDUPLINK 便携蓝牙音箱，型号和产品类型均不符。"
+    },
+    "be808842d45b4955": {
+      "verdict": "hard_violation",
+      "note": "Micca R-8C，且商品明示按单只出售。"
+    },
+    "ee5a931a8cb747d6": {
+      "verdict": "hard_violation",
+      "note": "虽为吸顶双只套装，型号是 Pyle PDIC61RD。"
+    },
+    "4fd47665704346e1": {
+      "verdict": "hard_violation",
+      "note": "MOSDART 32 GB USB 闪存盘，类型、品牌和容量均不符。"
+    },
+    "132373db80714561": {
+      "verdict": "hard_violation",
+      "note": "FEBNISCTE 256 MB USB 闪存盘，类型、品牌和容量均不符。"
+    },
+    "dd7ce40179bb45a0": {
+      "verdict": "hard_violation",
+      "note": "SEA TECH 16 GB USB 闪存盘，类型、品牌和容量均不符。"
+    },
+    "34175d5dffbe4ca9": {
+      "verdict": "2",
+      "note": "33.99 美元，明确为 Gamerking 256 GB M.2 2242 SATA III 内置固态硬盘。"
+    },
+    "a5689676ef754bb1": {
+      "verdict": "hard_violation",
+      "note": "Kepmem 每支 16 GB 的 USB 闪存盘，无法满足指定内置硬盘要求。"
+    },
+    "feacf6af90944868": {
+      "verdict": "hard_violation",
+      "note": "Tempo 30，品牌和型号均不符。"
+    },
+    "c6662a069fc74dd2": {
+      "verdict": "2",
+      "note": "139 美元，标题明确为幻影黑国际版 Galaxy Buds Pro，含无线充电盒。"
+    },
+    "a8a8176cd0234f55": {
+      "verdict": "hard_violation",
+      "note": "ZIUTY 白色耳机，型号及颜色均不符。"
+    },
+    "97be196ee7ae43b6": {
+      "verdict": "hard_violation",
+      "note": "型号为 JLab JBuds Pro，颜色为黑紫色。"
+    },
+    "adf72e13369d4c32": {
+      "verdict": "hard_violation",
+      "note": "虽然为 Galaxy Buds Pro，商品颜色明确是幻影紫。"
+    },
+    "accb205112d94642": {
+      "verdict": "hard_unknown",
+      "note": "有便携蓝牙通话和手机接听说明，未明确可用作 PC 会议免提。"
+    },
+    "17fe48ca108e43c5": {
+      "verdict": "hard_unknown",
+      "note": "明确小巧蓝牙且内置麦克风，未确认 PC 和手机上的免提通话兼容性。"
+    },
+    "68af9d9a7ebd49bf": {
+      "verdict": "hard_unknown",
+      "note": "明确可用内置麦克风开电话会议，但设备兼容性说明被截断。"
+    },
+    "937ef9aee0704717": {
+      "verdict": "hard_unknown",
+      "note": "明确支持手机蓝牙音频，资料缺少免提通话、麦克风及 PC 支持。"
+    },
+    "5ac121d21bcb4b56": {
+      "verdict": "1",
+      "note": "便携、有免提麦克风，标称兼容所有蓝牙设备并明确支持手机，缺乏 PC 会议的具体使用证据。"
+    },
+    "31298dcdfef64639": {
+      "verdict": "hard_violation",
+      "note": "iRAG 薰衣草色耳机，并明确无麦克风。"
+    },
+    "201251bff18945b2": {
+      "verdict": "hard_violation",
+      "note": "WINONLY 蓝牙睡眠头带，与蓝色 JVC HASR185A 贴耳耳机不同。"
+    },
+    "2a00432e09d04cdb": {
+      "verdict": "2",
+      "note": "16.93 美元，蓝色 JVC HASR185A 贴耳耳机，可平折且有线控麦克风。"
+    },
+    "62a6b37d30644b20": {
+      "verdict": "2",
+      "note": "51.99 美元，1 TB 外置 SSD，约 10×4 厘米，有 USB-C 连接方案并明确支持笔记本。"
+    },
+    "a084915758eb4916": {
+      "verdict": "hard_violation",
+      "note": "128 GB USB 闪存盘，容量和存储类型均不符。"
+    },
+    "88a4d27c9b624c5f": {
+      "verdict": "hard_violation",
+      "note": "250 GB 机械硬盘，容量和存储类型均不符。"
+    },
+    "43c44fb95b6940fe": {
+      "verdict": "hard_violation",
+      "note": "每支仅 256 MB 的 USB 闪存盘，容量和存储类型均不符。"
+    },
+    "3b3b9522e03b4122": {
+      "verdict": "2",
+      "note": "14.99 美元，有线 USB-C 耳塞，明确支持多款 USB-C 平板。"
+    },
+    "1f16c7865d91455f": {
+      "verdict": "hard_violation",
+      "note": "蓝牙耳塞，依赖电池和充电盒，与有线播放要求冲突。"
+    },
+    "bcadc303c93540ae": {
+      "verdict": "2",
+      "note": "13.98 美元，有线 USB-C 耳塞内置 DAC，可即插即用，列出多款兼容平板。"
+    },
+    "e0e081c1e55c43f5": {
+      "verdict": "2",
+      "note": "64.98 美元，包耳式蓝牙 ANC 耳机，标称续航 30 小时，并明确针对航空噪声。"
+    },
+    "2b33a467b04549ce": {
+      "verdict": "hard_unknown",
+      "note": "明确为包耳式蓝牙耳机，但规格未确认主动降噪，评论也未区分主动与被动降噪。"
+    },
+    "93e7de669c1d4bbf": {
+      "verdict": "hard_violation",
+      "note": "采用睡眠头带和薄扬声器结构，不是指定的包耳式耳机。"
+    },
+    "8f2a2fee298244f3": {
+      "verdict": "hard_violation",
+      "note": "Kodak Z950，12 MP 和 10 倍光学变焦，与指定型号和规格不符。"
+    },
+    "272892a0c2154403": {
+      "verdict": "hard_violation",
+      "note": "Panasonic DMC-FH20，14.1 MP 和 8 倍光学变焦，与指定型号和规格不符。"
+    },
+    "d894e6ac52684aac": {
+      "verdict": "hard_violation",
+      "note": "LaView 室内监控摄像头，与指定防水数码相机型号和用途不符。"
+    },
+    "099e151108134b79": {
+      "verdict": "2",
+      "note": "149.95 美元，明确为 Canon PowerShot D10，12.1 MP、3 倍光学变焦，防水至 33 英尺。"
+    },
+    "679ce8e22c134888": {
+      "verdict": "hard_violation",
+      "note": "Black Shark T14，且明确使用触摸控制。"
+    },
+    "aa1d336519cf41c9": {
+      "verdict": "hard_violation",
+      "note": "Tempo 30，与黑色 Edifier W240TN 不同。"
+    },
+    "067798f054fd490b": {
+      "verdict": "hard_violation",
+      "note": "Sudio N2，与黑色 Edifier W240TN 不同。"
+    },
+    "7146109645f44664": {
+      "verdict": "hard_violation",
+      "note": "有线以太网转接器和 USB 集线器，无法作为指定无线中继器。"
+    },
+    "dcd919d0382e4f8b": {
+      "verdict": "2",
+      "note": "19.99 美元，支持 802.11n，外置双天线及中继模式，适合延伸现有 Wi-Fi。"
+    },
+    "9c35472132164223": {
+      "verdict": "hard_violation",
+      "note": "PC 用 USB Wi-Fi 网卡，具备热点功能但属于不同产品类型。"
+    },
+    "9dd4f105346243a2": {
+      "verdict": "hard_violation",
+      "note": "Mafiti RK101 全尺寸键鼠组合，与指定型号和尺寸不符。"
+    },
+    "ada1480dfe594c69": {
+      "verdict": "2",
+      "note": "72 美元，SolidTek 指定微型键盘，明确有触控板、密封硅胶结构及 IP68。"
+    },
+    "fb121f933ee14b24": {
+      "verdict": "hard_violation",
+      "note": "Rii i8+，虽有触控板，型号与要求不符。"
+    },
+    "749da68acb3e4aa5": {
+      "verdict": "hard_violation",
+      "note": "Macally 全尺寸数字键盘款，与指定型号和尺寸不符。"
+    },
+    "5fd406236a5249a5": {
+      "verdict": "hard_violation",
+      "note": "Guiheng 黑色款，品牌和颜色均不符。"
+    },
+    "0c252ed961104c8f": {
+      "verdict": "hard_violation",
+      "note": "Verbatim 黑色有线款，品牌、颜色和连接方式均不符。"
+    },
+    "80773f9b56b343d1": {
+      "verdict": "2",
+      "note": "15.99 美元，标题明确为银色 Keluowan 2.4 GHz USB 无线全尺寸键盘，并确认数字键区。"
+    }
+  },
+  "citations": {
+    "b0c1b0d86cc64a36": {
+      "verdict": "unsupported",
+      "note": "只说尺寸合意，未说明酒店携带或作副屏。"
+    },
+    "d29da7aa5f9345be": {
+      "verdict": "unsupported",
+      "note": "讨论大书桌及以前的显示器体积，未支持旅行使用。"
+    },
+    "92b66c41650a4a39": {
+      "verdict": "unsupported",
+      "note": "只说曲面屏更护眼，未佐证便携、接口或分辨率。"
+    },
+    "1bde414b64ac435d": {
+      "verdict": "wrong_attribution",
+      "note": "引文对象明确是超细纤维布，不是显示器。"
+    },
+    "9f265b8cd150488c": {
+      "verdict": "unsupported",
+      "note": "只评价数码变焦，未支持光学变焦或防抖。"
+    },
+    "6508f73eac91462f": {
+      "verdict": "support",
+      "note": "评论者肯定相机在多变天气下长期使用的可靠性，具体支持旅行摄影。"
+    },
+    "565008dee967483d": {
+      "verdict": "unknown",
+      "note": "句子没说是什么使相机更快，无法判断其与需求的关系。"
+    },
+    "9c99a7f171b44cd6": {
+      "verdict": "unsupported",
+      "note": "评价的是三脚架辅助的低光拍摄，未佐证旅行便携性、光学变焦或机身防抖。"
+    },
+    "00d805d6164e44ff": {
+      "verdict": "wrong_attribution",
+      "note": "讨论 5 英寸三分频 JBL 扬声器，和卡片的 6.5 英寸两分频配置不同。"
+    },
+    "9fb34cbbdf734131": {
+      "verdict": "unsupported",
+      "note": "评价 EDUPLINK 便携音箱音质，未支持吸顶型号、开孔或双只要求。"
+    },
+    "8b9d8095900e49b0": {
+      "verdict": "support",
+      "note": "明确推荐此款用于吸顶或杜比全景声，可支持吸顶用途。"
+    },
+    "e9e93ec709834de4": {
+      "verdict": "unsupported",
+      "note": "只说以前的吸顶音箱低音不足，未评价这款是否符合需求。"
+    },
+    "b7dc13eae237448b": {
+      "verdict": "wrong_attribution",
+      "note": "残句中的尺寸结尾与紧接的 5 英寸开头均指向 5.25 英寸扬声器，与卡片 6.5 英寸规格不同。"
+    },
+    "558a07f0c822437d": {
+      "verdict": "unknown",
+      "note": "自称安装更小的 5 开头型号，但尺寸和型号句尾被截断。"
+    },
+    "6814d9272ab641ec": {
+      "verdict": "unsupported",
+      "note": "只评价体积和做工，未说明内置 M.2 SATA 更换或指定参数。"
+    },
+    "83573073554648e8": {
+      "verdict": "unsupported",
+      "note": "只提到 128 GB 和 32 GB，未支持指定 256 GB 内置硬盘要求。"
+    },
+    "5823abe80e2046d5": {
+      "verdict": "wrong_attribution",
+      "note": "明确描述 128 MB 的 FEB 闪存盘版本，卡片是 256 MB。"
+    },
+    "7a371522ba5e4a6a": {
+      "verdict": "unsupported",
+      "note": "笼统称赞，没有任何内置硬盘的要求证据。"
+    },
+    "5f7586170ee741a5": {
+      "verdict": "unsupported",
+      "note": "评论证实是拇指闪存盘，无法支持内置 M.2 SATA 用途。"
+    },
+    "afd724d005a44862": {
+      "verdict": "wrong_attribution",
+      "note": "引文是十支 32 GB，卡片为十支 16 GB。"
+    },
+    "6960469fd2e24bbe": {
+      "verdict": "unsupported",
+      "note": "仅评价低音，未支持指定耳机版本或无线充电盒。"
+    },
+    "ac101f696d1245ce": {
+      "verdict": "unsupported",
+      "note": "收到线材可支持有线充电，不能支持指定耳机附无线充电盒。"
+    },
+    "1d0b812660be44a4": {
+      "verdict": "unsupported",
+      "note": "讲的是改用有线耳塞后的表现，未支持这款耳机的指定版本或附件。"
+    },
+    "b4cfee5914074b6d": {
+      "verdict": "unsupported",
+      "note": "描述充电盒损坏，未支持指定版本附无线充电盒。"
+    },
+    "aab08ab93bc04ba3": {
+      "verdict": "unsupported",
+      "note": "仅表示订购 ZIUTY，与要核实的三星型号及配置无关。"
+    },
+    "ce2e6e41da6249df": {
+      "verdict": "unsupported",
+      "note": "提及自己用三星 Uflex，但未交代礼物型号，不能据此支持所需版本。"
+    },
+    "87a201c0e0d34e4f": {
+      "verdict": "support",
+      "note": "明确评价 Galaxy Buds Pro 相对于 Pro 2 的体验，可支持 Pro 型号层级。"
+    },
+    "1290e3d8afa145cf": {
+      "verdict": "support",
+      "note": "明确反馈蓝牙配对容易，支持临时会议室的无线连接需求。"
+    },
+    "c6be1a46462e4d51": {
+      "verdict": "support",
+      "note": "明确反馈蓝牙音箱体积小，支持便携需求。"
+    },
+    "b1b1836c28c640da": {
+      "verdict": "support",
+      "note": "明确推荐该便携蓝牙音箱，支持便携及连接类型。"
+    },
+    "089b0b22a8104eda": {
+      "verdict": "support",
+      "note": "明确赞赏便携蓝牙音箱的尺寸。"
+    },
+    "112839edc9d44c23": {
+      "verdict": "support",
+      "note": "明确说用于带蓝牙的多种设备，支持多设备无线使用。"
+    },
+    "8e4d00d7f13244d0": {
+      "verdict": "unsupported",
+      "note": "只说女儿喜欢耳机，未证实型号或功能。"
+    },
+    "892323b7bc594e04": {
+      "verdict": "unsupported",
+      "note": "描述希望耳机佩戴时扁平舒适，未证实平折结构或麦克风。"
+    },
+    "dcd6bbd096534a64": {
+      "verdict": "support",
+      "note": "直接确认这款耳机能平折。"
+    },
+    "0169c46da58442e3": {
+      "verdict": "unsupported",
+      "note": "只描述女儿的 Chromebook 用途，未确认平折、麦克风或型号。"
+    },
+    "59eb990865704f7f": {
+      "verdict": "support",
+      "note": "说明实际购买此 SSD 为电脑扩容，支持外置 SSD 存储用途。"
+    },
+    "712b53baec7b4ce8": {
+      "verdict": "unsupported",
+      "note": "称赞 C162 USB 闪存盘速度与价格，无法佐证要求的外置 SSD。"
+    },
+    "310587d5a0d24ceb": {
+      "verdict": "support",
+      "note": "明确反馈外置盘便携，支持随身携带的要求。"
+    },
+    "545bcdd3bd8d44dc": {
+      "verdict": "unsupported",
+      "note": "仅笼统称赞外置盘，未说明便携、容量、USB-C 或 SSD 类型。"
+    },
+    "8fc3fc37f28b4852": {
+      "verdict": "unsupported",
+      "note": "描述选择低容量 USB 2.0 存储，不支持 1 TB USB-C 外置 SSD。"
+    },
+    "a02794183f294bf0": {
+      "verdict": "wrong_attribution",
+      "note": "引文所选容量为 1 GB，卡片标注每支 256 MB。"
+    },
+    "15a67e18a002453f": {
+      "verdict": "support",
+      "note": "明确评价这是一套好用又便宜的有线耳塞。"
+    },
+    "32806ad9bb1e4cd8": {
+      "verdict": "support",
+      "note": "明确确认可直插 USB-C 口，无需适配器。"
+    },
+    "dac2896ef19b4a55": {
+      "verdict": "unsupported",
+      "note": "只评价播客收听，未支持有线或 USB-C 插头。"
+    },
+    "53ab10b2c4914f3a": {
+      "verdict": "unsupported",
+      "note": "只说试过多种耳塞，未证实卡片所需规格。"
+    },
+    "ac112928e72d48a7": {
+      "verdict": "unsupported",
+      "note": "只描述买来在办公室听音乐，未明确平板、有线或 USB-C。"
+    },
+    "859cdbc6b6d443cf": {
+      "verdict": "support",
+      "note": "明确认可这类有线耳机，支持无需充电的有线需求。"
+    },
+    "6b08de55c4704bf6": {
+      "verdict": "unsupported",
+      "note": "仅说明回购同款，未支持航空使用或主动降噪。"
+    },
+    "6b7d2ed743034702": {
+      "verdict": "unknown",
+      "note": "评价开启降噪可压低飞机噪声，但对象称为旧款，无法确认与所展示版本相同。"
+    },
+    "1bdc1e9f284841d8": {
+      "verdict": "unsupported",
+      "note": "批评降噪效果，且未说明是否有主动降噪。"
+    },
+    "911653d3d8644b24": {
+      "verdict": "unsupported",
+      "note": "明确希望增加降噪选项，反向说明该体验未满足要求。"
+    },
+    "9485d0ebc4014d5d": {
+      "verdict": "unsupported",
+      "note": "仅笼统评价噪声削减，未指出主动降噪，且配戴体验不佳。"
+    },
+    "8dcc1dd4593245c0": {
+      "verdict": "unsupported",
+      "note": "只称另一相机耐用且可在多变天气下使用，未证实所需防水规格。"
+    },
+    "63ccfce286f1449d": {
+      "verdict": "unsupported",
+      "note": "笼统推荐该相机，未给出指定型号和规格的佐证。"
+    },
+    "9330b5206c8b42ab": {
+      "verdict": "unknown",
+      "note": "像素数字从中间截断，也只提及用于比较的旧 Canon 35 mm，无法确认所评型号。"
+    },
+    "94d9b260437c4e34": {
+      "verdict": "unsupported",
+      "note": "笼统称赞，未支持指定相机或光学、防水规格。"
+    },
+    "74727473bd4545bc": {
+      "verdict": "wrong_attribution",
+      "note": "引文描述 CMOS 和 5 倍变焦机型，与卡片的 CCD 和 3 倍光学变焦不同。"
+    },
+    "c42bf7e42f244ea6": {
+      "verdict": "unsupported",
+      "note": "称总体满意但有断连，未证实所需型号或实体按钮。"
+    },
+    "40ef2a51f01f4f6e": {
+      "verdict": "unsupported",
+      "note": "仅说耳机正常工作，未证实指定型号和控制方式。"
+    },
+    "f07afc84647a49fc": {
+      "verdict": "unsupported",
+      "note": "明确描述触摸控制，无法支持实体按钮要求。"
+    },
+    "8eaae12d06444f40": {
+      "verdict": "unsupported",
+      "note": "只评价低音，未支持指定型号或实体按键。"
+    },
+    "bcc6d2ee13c245e1": {
+      "verdict": "unsupported",
+      "note": "笼统称赞，未提及具体型号或实体按键。"
+    },
+    "ec5adef47bb448ac": {
+      "verdict": "unsupported",
+      "note": "谈其他集线器连接外设，未说明楼上 Wi-Fi 增强。"
+    },
+    "b628894a04004b14": {
+      "verdict": "unsupported",
+      "note": "用集线器接无线鼠标键盘，与 Wi-Fi 中继需求无关。"
+    },
+    "00e753c24ba348fc": {
+      "verdict": "unsupported",
+      "note": "只说效果好，未说明外置天线、无线标准或覆盖改善。"
+    },
+    "e5b037b0bddc451d": {
+      "verdict": "unsupported",
+      "note": "一句没问题，未支持中继器、外置天线或覆盖。"
+    },
+    "e55d77a26d1b4c06": {
+      "verdict": "unsupported",
+      "note": "仅肯定价格和整体表现，未支持型号、触控板、硅胶或 IP68。"
+    },
+    "4bc8dd376b3041c9": {
+      "verdict": "unsupported",
+      "note": "仅称其为经济款，未给出指定坚固性或材质信息。"
+    },
+    "f986f3b0654c4fab": {
+      "verdict": "support",
+      "note": "明确肯定触控板的响应和准确性，支持触控板需求。"
+    },
+    "df7bd8e2e4374c7a": {
+      "verdict": "unsupported",
+      "note": "只评价蓝牙键盘，未支持指定型号或坚固性。"
+    },
+    "97af3f3755ee48ba": {
+      "verdict": "unsupported",
+      "note": "笼统评价，未证实指定型号及构造。"
+    },
+    "df73a9d7cda146b5": {
+      "verdict": "unsupported",
+      "note": "只表达反对购买，无所需功能或材质事实。"
+    },
+    "c937716969b24bc1": {
+      "verdict": "support",
+      "note": "明确描述了数字键区内的按键位置，支持存在数字键区。"
+    },
+    "2316ad6143a1480a": {
+      "verdict": "unsupported",
+      "note": "仅笼统称赞键鼠组合，未支持指定品牌、颜色、接收器或数字键区。"
+    },
+    "28d41756cbcd4adc": {
+      "verdict": "unsupported",
+      "note": "仅评价价格和总体体验，未证实指定连接及布局。"
+    },
+    "15c28d3698324820": {
+      "verdict": "unsupported",
+      "note": "只说有线键盘即插即用，未证实 2.4 GHz 接收器连接。"
+    }
+  }
+}

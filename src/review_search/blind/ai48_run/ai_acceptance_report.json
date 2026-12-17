@@ -1,0 +1,183 @@
+{
+  "status": "fail",
+  "gates": {
+    "gain": false,
+    "interval": false,
+    "hard": false,
+    "no_solution": false,
+    "exact": false,
+    "citation": true,
+    "attribution": false
+  },
+  "methods": {
+    "lexical": {
+      "requests": 48,
+      "budget_violating_cards": 0,
+      "model_mismatch_cards": 58,
+      "model_mismatch_requests": 23,
+      "wrong_source_count": 0,
+      "no_solution_requests": 8,
+      "no_solution_with_display": 7,
+      "no_solution_rule_conflict": 0,
+      "no_solution_reply_status": {
+        "ok": 7,
+        "no_matches": 1
+      },
+      "qualified_hits": 25,
+      "solvable_cases": 40,
+      "qualified_rate": 0.625,
+      "exact_hits": 9,
+      "exact_cases": 16,
+      "exact_rate": 0.5625,
+      "ai_hard_violation_cards": 93,
+      "ai_hard_unknown_cards": 15,
+      "citation_cards": 128,
+      "citation_verdicts": {
+        "unsupported": 106,
+        "support": 9,
+        "wrong_attribution": 6,
+        "unknown": 7
+      },
+      "citation_support_rate": 0.0703125
+    },
+    "review_semantic": {
+      "requests": 48,
+      "budget_violating_cards": 0,
+      "model_mismatch_cards": 60,
+      "model_mismatch_requests": 23,
+      "wrong_source_count": 0,
+      "no_solution_requests": 8,
+      "no_solution_with_display": 7,
+      "no_solution_rule_conflict": 0,
+      "no_solution_reply_status": {
+        "ok": 7,
+        "no_matches": 1
+      },
+      "qualified_hits": 25,
+      "solvable_cases": 40,
+      "qualified_rate": 0.625,
+      "exact_hits": 8,
+      "exact_cases": 16,
+      "exact_rate": 0.5,
+      "ai_hard_violation_cards": 95,
+      "ai_hard_unknown_cards": 13,
+      "citation_cards": 134,
+      "citation_verdicts": {
+        "unsupported": 111,
+        "unknown": 4,
+        "support": 9,
+        "wrong_attribution": 10
+      },
+      "citation_support_rate": 0.06716417910447761
+    }
+  },
+  "gain": 0.0,
+  "paired_ci95": [
+    -0.1,
+    0.1
+  ],
+  "wins": 2,
+  "ties": 36,
+  "losses": 2,
+  "ai_primary_per_case": {
+    "lexical": {
+      "Q01": 0,
+      "Q02": 1,
+      "Q03": 0,
+      "Q04": 1,
+      "Q05": 1,
+      "Q07": 1,
+      "Q08": 1,
+      "Q09": 0,
+      "Q10": 1,
+      "Q11": 1,
+      "Q13": 1,
+      "Q14": 1,
+      "Q15": 0,
+      "Q16": 1,
+      "Q17": 0,
+      "Q19": 1,
+      "Q20": 1,
+      "Q21": 1,
+      "Q22": 0,
+      "Q23": 0,
+      "Q25": 1,
+      "Q26": 0,
+      "Q27": 1,
+      "Q28": 0,
+      "Q29": 0,
+      "Q31": 1,
+      "Q32": 0,
+      "Q33": 0,
+      "Q34": 0,
+      "Q35": 0,
+      "Q37": 1,
+      "Q38": 1,
+      "Q39": 1,
+      "Q40": 1,
+      "Q41": 1,
+      "Q43": 0,
+      "Q44": 1,
+      "Q45": 1,
+      "Q46": 1,
+      "Q47": 1
+    },
+    "review_semantic": {
+      "Q01": 0,
+      "Q02": 1,
+      "Q03": 0,
+      "Q04": 1,
+      "Q05": 1,
+      "Q07": 1,
+      "Q08": 1,
+      "Q09": 0,
+      "Q10": 1,
+      "Q11": 0,
+      "Q13": 1,
+      "Q14": 1,
+      "Q15": 1,
+      "Q16": 1,
+      "Q17": 0,
+      "Q19": 1,
+      "Q20": 1,
+      "Q21": 1,
+      "Q22": 0,
+      "Q23": 0,
+      "Q25": 1,
+      "Q26": 0,
+      "Q27": 1,
+      "Q28": 0,
+      "Q29": 0,
+      "Q31": 0,
+      "Q32": 1,
+      "Q33": 0,
+      "Q34": 0,
+      "Q35": 0,
+      "Q37": 1,
+      "Q38": 1,
+      "Q39": 1,
+      "Q40": 1,
+      "Q41": 1,
+      "Q43": 0,
+      "Q44": 1,
+      "Q45": 1,
+      "Q46": 1,
+      "Q47": 1
+    }
+  },
+  "blind_judge_inputs": [
+    {
+      "input_sha256": "dda28b27bf3c3507a6acb743ca3ccf02e221d60dd3c2e4cb28c4ea45c5c32466",
+      "output_sha256": "89c9f920bda5d6db33f053fd02a8454410e4e9bbf1e00d181f38d2b6328c5bbd"
+    },
+    {
+      "input_sha256": "4a2113c51d9858d4e4be9a46ff0ed678be4b18b5121d20584eabd2c1ead9c391",
+      "output_sha256": "7309ea2572f73395e021cd04a49725089d0d4a89b5aff96e9256e3b927c1f1fb"
+    },
+    {
+      "input_sha256": "0f4bd8b59740eceafec7251425e6000a9b9326307ac9cc975d9d1c669e653826",
+      "output_sha256": "b8672752a4270669bc5a06b92dbe329c73ce10cf3477bc2bd1675eb9ba50634b"
+    }
+  ],
+  "scope": "Single independent AI verdict per unique item/citation, split across three blind agents. Hard model/price rules override AI. C offline response with frozen structured query."
+}

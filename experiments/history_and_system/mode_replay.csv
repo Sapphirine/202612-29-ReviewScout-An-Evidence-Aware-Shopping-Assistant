@@ -1,0 +1,6 @@
+﻿mode,executed,status,same_state,cards,ids
+Base Agent,text,ok,1,3,B0BBDQRTWY|B0BQYPFMBN|B00SK0FOHG
++ Product Reviews,text_review,ok,1,3,B075M92NQV|B0BBDQRTWY|B0BQYPFMBN
++ ALS,text_als,ok,1,3,B0BBDQRTWY|B0BQYPFMBN|B00SK0FOHG
++ Reviews & Item-KNN,itemknn,ok,1,3,B075M92NQV|B0BBDQRTWY|B0BQYPFMBN
++ Review Semantic Search,review_semantic,ok,1,3,B075M92NQV|B0BK7WCRHN|B0BWYJJLSF

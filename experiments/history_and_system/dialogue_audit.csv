@@ -1,0 +1,8 @@
+﻿group,scripts,strict_pass,filter_and_status_pass,turns,strict_turns,filter_and_status_turns
+all,30,25,29,75,70,74
+budget,5,5,5,10,10,10
+category,5,5,5,10,10,10
+clarify,5,5,5,15,15,15
+conflict,5,0,4,15,10,14
+empty,5,5,5,15,15,15
+features,5,5,5,10,10,10

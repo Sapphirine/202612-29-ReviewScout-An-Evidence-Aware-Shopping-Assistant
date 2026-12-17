@@ -1,0 +1,8 @@
+{
+  "sentinels_passed": 95,
+  "sentinels_total": 95,
+  "failures": [],
+  "spark_import_blocked": true,
+  "neural_models_local": true,
+  "release_id": "b-hybrid-20261210-v1"
+}

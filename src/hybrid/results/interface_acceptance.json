@@ -1,0 +1,877 @@
+{
+  "backend": "External B · b-hybrid-20261210-v1",
+  "callable_cases": [
+    {
+      "name": "initial",
+      "query": {
+        "category": "headphones",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "must": [],
+        "preferences": [],
+        "scenario": "commuting",
+        "unsupported_requirements": [],
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      "status": "ok",
+      "cards": 3,
+      "titles": [
+        "Bluetooth Headphones, PowerLocus Bluetooth Headphones Over-Ear, Passive Noise Cancelling Headphone with Microphone, 70Hrs Playtime, Foldable Wireless Headphones,Hi-Fi Deep Bass for Work,Home Office,PC",
+        "KKstorm School Headset for School: Student Headphones Bulk for Classroom Headphones Class Set Bulk Order of Headphones Class Sets of Headphones for Students (Green)",
+        "PRTUKYT 6S Wireless Bluetooth Headphones Over Ear"
+      ],
+      "result": {
+        "explanation": "I found 50 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+        "status": "ok",
+        "cards": [
+          {
+            "item_id": "B09414PJ6Q",
+            "category": "headphones",
+            "title": "Bluetooth Headphones, PowerLocus Bluetooth Headphones Over-Ear, Passive Noise Cancelling Headphone with Microphone, 70Hrs Playtime, Foldable Wireless Headphones,Hi-Fi Deep Bass for Work,Home Office,PC",
+            "product_text": "Bluetooth Headphones, PowerLocus Bluetooth Headphones Over-Ear, Passive Noise Cancelling Headphone with Microphone, 70Hrs Playtime, Foldable Wireless Headphones,Hi-Fi Deep Bass for Work,Home Office,PC 【Concert Hall Experience】– Put the headphones on and feel each instrument behind the song you are listening to. Rediscover your playlists with our upgraded neodymium audio speakers. Superior Hi-Fi Stereo Sound comprises of clear heights and vocals in combination with deep bass technology whenever is needed. Smart technology that adapts to every genre for ultimate feeling. Bluetooth over-ear headphones terrific for any genre music. 【Wireless Headphones with Microphone】– Built-in microphone would ease you during the online classes or home office hours, join online conferences freely with our over ear headphones with microphone. Moonfly wireless headphone has on ear positioned control buttons for volume, songs and play/pause control as well as voice assistant activation. Accepting phone calls is great while your phone is in your pocket. 【COMFORTABLE DESIGN】– Foldable headphones with completely over the ear super soft earmuffs will let you wear this headset freely for long hours. Padded with protein foam and made of premium looking eco-leather, the earmuffs and headband will be ideal fit for any sport activity. bluetooth headphones over ear that match perfectly any bag pack with package included premium hard carry pouch. Extendable sides make those over-ear headphones a perfect gift for any occasion for men, women and kids. 【USB-C Charging & ENDLESS BATTERY LIFE】– Wireless headphones over ear which pairs easily with a single click and ultimate Bluetooth 5.0 connectivity to all Bluetooth enabled devices – iOS, Android, Windows, Mac, Mp3/Mp4, TV etc. Use your bluetooth over ear headphones for weeks without charging with more than 70H battery playtime. Don’t worry if your battery is empty, 3.5mm cable is available anytime for endless audio - noise cancelling wireless and wired headphones. 【2-YEAR WARRANTY RIGHT HERE FOR YOU】– 45 Money back period and worriless warranty plan that will protect you for the next 2 years! Excellent and friendly customer support which will assist you anytime you need help. USA Phone Support – 12h a day, 7 days a week. Our bluetooth headphones with Type-C Fast charging are here to stay! Brand: PowerLocus Color: Black Form Factor: Over Ear Manufacturer: PowerLocus",
+            "price_usd": 29.99,
+            "detail_asin": null,
+            "image_url": "https://m.media-amazon.com/images/I/613BFOCkD-L._AC_SL1500_.jpg",
+            "product_url": null,
+            "attributes": {},
+            "verification": {
+              "model": "unverified",
+              "image_access": "unchecked",
+              "image_consistency": "unchecked",
+              "product_link": "unchecked",
+              "price_scope": "parent_product"
+            },
+            "quote": "",
+            "evidence_id": null,
+            "evidence": [],
+            "evidence_status": "insufficient",
+            "sources": [
+              "text",
+              "semantic",
+              "reranker"
+            ],
+            "component_scores": {
+              "query_relevance": 0.9658227848101265,
+              "itemknn": 0.0
+            },
+            "scene_relevance": {
+              "scene": "commuting",
+              "catalog_hint": "Foldable",
+              "suitability_verified": false,
+              "status": "catalog_hint_only"
+            },
+            "display_metadata": {
+              "price_scope": "parent_product",
+              "price_observed_at": null,
+              "price_applicable_to_displayed_variant": false,
+              "price_label": "Historical parent-product price; date unknown",
+              "live_price_verified": false,
+              "live_stock_verified": false,
+              "image_visually_verified": null,
+              "verification": {
+                "item_id": "B09414PJ6Q",
+                "model": "unverified",
+                "image_access": "unchecked",
+                "image_consistency": "unchecked",
+                "product_link": "unchecked",
+                "price_scope": "parent_product",
+                "price_applicable_to_displayed_variant": false,
+                "price_observed_at": null,
+                "identity_checked_at": null,
+                "identity_checked_on": null,
+                "image_access_checked_at": null,
+                "method": "no identity corroboration",
+                "source_url": null,
+                "rejected_candidate": null,
+                "reason": "Historical price belongs to parent-keyed metadata; no timestamp or child-specific price binding. Rejected candidate does not prove the whole parent product is a mismatch."
+              }
+            }
+          },
+          {
+            "item_id": "B0B6SQMZ4P",
+            "category": "headphones",
+            "title": "KKstorm School Headset for School: Student Headphones Bulk for Classroom Headphones Class Set Bulk Order of Headphones Class Sets of Headphones for Students (Green)",
+            "product_text": "KKstorm School Headset for School: Student Headphones Bulk for Classroom Headphones Class Set Bulk Order of Headphones Class Sets of Headphones for Students (Green) QUALITY: Premium Quality Wired Headphones With 3.5mm Plug, Long Life, Clear Sound, Soft And Comfortable, Durable, Flexible, Strong Communication, Easy To Carry, Strong Compatibility, Multi Choice Color. This headphones are suitable for kids over 6 years old SOUND: Use 40mm 32 Ohm Stereo Surround Sound Speaker Design, Speaker Sensitivity: 100Db +/-3 Db, Ensure a Pleasant Listening Experience And Never Compromise On Sound Quality EAR CUSHIONS: High-Quality Leather, Full-Package Earmuffs To Fit The Ear Contour, Light And Breathable, Sound-Proof And Soft, Comfortable Wear, Say Goodbye To Oppression, Say Goodbye To Dull, Long-Term Wear Pain, Long-Term Use Without Deformation, Soft Material Skin-Friendly, Not Easy To Produce Fatigue, The Earmuffs Are Designed To Strengthen The Design Will Not Fall Off HEADBAND: Telescopic Design, According To The Need To Adjust The Angle Freely, Folding Flexible And Effortless, To Meet The Needs Of Different Types Of Head, To Ensure That Wearing a Light And Comfortable Pressure-Free. Headband Abs Plastic Durable Elasticity And Durability, Suitable For Adults And Children KKstorm HEADPHONES: Widely Used In Kids Headphones For Kids, Classroom Headphones For Classroom, Children Headphones For Children,School Headphones For School,Class Headphones For Class, Educational Headphones For Educational,Media Headphones For Media, Players Headphones For Players, Laptops Headphones For Laptops, Tablets Headphones For Tablets,Listening Headphones For Listening, Airlines Headphones For Airlines,Travels Headphones For Travels,Girls Headphones For Girls,Student Headphones For Student,Offices Headphones For Offices,Libraries Headphones For Libraries , Computers Headphones For Computers ,Labs Headphones For Labs COLOR: The Use Of New Fashion Multi-Color Color Selection, Fresh And Elegant, Suitable For All Ages Of The Crowd Favorite KKstorm FACTORY: Have 18 Years Production Experience , Specializing In The Production Earbud, Airline Headset, Kids Headphones, Wireless Headset，And Other Series Of Electronic Products. We Already Have Our Own Research And Invention Team, Will Each Year New Model Products 20-30pcs, We Always In Line With \"The Quality First Customer First\" Principle Of Service. Have The Strict Quality Management System And Good After-Sales Service. Our Products Sold At Home And Abroad. High Quality Products Is Our Commitment To You, Your Satisfaction Is Our Affirmation, Believe That With Your Support, We Will Do Better PRECAUTIONS：Lower Volume Before Plugging Earphones Into Device. Do Not Use While Cycling Or Drving a Vehicle.Avoid Listening For Prolonged Periods Of Time At High Volume, This May Damage Hearing Warning: To Avoid Danger Of Suffocation, Keep This Plastic Bag Away From Babies And Children. Do Not Use This Bag In Cribs, Beds, Carriages, Or Playpens. This Bag Is Not a Toy BRAND: KKstorm Is An American Brand, 12 Month Free Warranty Period, Worry-Free Return And Exchange Service, Full Refund If You Are Not Satisfied. There Are Any Problems With The Product, Please Contact Us Directly By Email, And Give You a Satisfactory Reply Within 12 Hours Brand: KKstorm Color: Green Form Factor: Over Ear Item model number: KK-513 Manufacturer: KKstorm Model Name: KK-513",
+            "price_usd": 19.64,
+            "detail_asin": null,
+            "image_url": "https://m.media-amazon.com/images/I/71NlNUwtABL._AC_SL1500_.jpg",
+            "product_url": null,
+            "attributes": {},
+            "verification": {
+              "model": "unverified",
+              "image_access": "unchecked",
+              "image_consistency": "unchecked",
+              "product_link": "unchecked",
+              "price_scope": "parent_product"
+            },
+            "quote": "",
+            "evidence_id": null,
+            "evidence": [],
+            "evidence_status": "insufficient",
+            "sources": [
+              "text",
+              "semantic",
+              "review",
+              "reranker"
+            ],
+            "component_scores": {
+              "query_relevance": 0.9577368951612903,
+              "itemknn": 0.0
+            },
+            "scene_relevance": {
+              "scene": "commuting",
+              "catalog_hint": null,
+              "suitability_verified": false,
+              "status": "unknown"
+            },
+            "display_metadata": {
+              "price_scope": "parent_product",
+              "price_observed_at": null,
+              "price_applicable_to_displayed_variant": false,
+              "price_label": "Historical parent-product price; date unknown",
+              "live_price_verified": false,
+              "live_stock_verified": false,
+              "image_visually_verified": null,
+              "verification": {
+                "item_id": "B0B6SQMZ4P",
+                "model": "unverified",
+                "image_access": "unchecked",
+                "image_consistency": "unchecked",
+                "product_link": "unchecked",
+                "price_scope": "parent_product",
+                "price_applicable_to_displayed_variant": false,
+                "price_observed_at": null,
+                "identity_checked_at": null,
+                "identity_checked_on": null,
+                "image_access_checked_at": null,
+                "method": "no identity corroboration",
+                "source_url": null,
+                "rejected_candidate": null,
+                "reason": "Historical price belongs to parent-keyed metadata; no timestamp or child-specific price binding. Rejected candidate does not prove the whole parent product is a mismatch."
+              }
+            },
+            "retrieved_excerpt": {
+              "evidence_id": "e_3c0d4554b44ec7e4c339516def721a60fccb0a65e89ce08c44cb3f28afc13910",
+              "review_id": "r_00ea3fd2e7e0bcfc1ce6bfa743f058868b91b9e1ec775dc2031e218c32e1b771",
+              "item_id": "B0B6SQMZ4P",
+              "variant_asin": "B0B5P214KB",
+              "timestamp_ms": 1661714703125,
+              "raw_text": "I think these headphones are more like 3.5 stars but I rounded up.  I have kind of a small head for an adult female, and still these headphones were too tight.  Usually I can wear headphones made for kids but not these.  These are definitely for smaller heads and small ears since the ear cups get painful after a while since they aren't big enough to fully cover my ears.  The sound is o.k., nothing to write home about, but for the price (as of this review these head phones cost $19.44) I think they are worth it.  Great for kids, not so good for adults, even if you are a pinhead.",
+              "start": 0,
+              "end": 41,
+              "quote": "I think these headphones are more like 3."
+            }
+          },
+          {
+            "item_id": "B08VNLSM15",
+            "category": "headphones",
+            "title": "PRTUKYT 6S Wireless Bluetooth Headphones Over Ear",
+            "product_text": "PRTUKYT 6S Wireless Bluetooth Headphones Over Ear 【 HI-FI WIRELESS HEADPHONES】: High Definition Stereo Headphones, and advanced bluetooth 5.0 chip that aim to deliver you superior sound quality with high fidelity deep bass and crystal clear treble, Deep, accurate bass response, extended frequency range, rechargeable. Lose yourself in immersive music even in the lowest volume levels! 【 BLUETOOTH 5.0 HEADPHONES】: Our upgrade Bluetooth 5.0 technology ensures fast and stable connections to your Bluetooth devices and low latency during audio/video streaming. Headphones wireless provide high-quality built in mic for hands free calling.No more worries about audio dropouts during phone calls and music listening. 【BUILT FOR YOUR COMFORTABILITY 】: The Earmuff imitate human skin texture, ensuring lasting comfort. They are foldable and stretchable, which allows you to find the perfect fit without constraint and excellent durability. Wireless Headphones is the best Choice for Travel, Sport and Every day use by Unisex Kids, Teens and Adults. 【ADJUSTABLE AND PORTABLE DESIGN】: Adjustable headband are ergonomic design and ultra-soft ear cups, Bluetooth headphones provide a comfortable around-ear fit. Foldable design makes it easy for you to take the headphones whenever they go. Perfect for on-line courses, classes, movies, etc. 【LONG BATTERY LIFE & DUAL MODE】: Wireless Headphones Over Ear are Rechargeable. 500mAh battery, 20hours of music time, 2.5 hours Fast Charing. After 30 hours of playtime, you can switch to wired mode and enjoy your music NON-STOP. You do not need to worry about power shortage problem for the long travel. By choosing PRTUKYT, You are covered with 12 Months warranty and 100% Customer satisfaction. Brand: PRTUKYT Color: Black & Blue Form Factor: Over Ear Item model number: 6S Manufacturer: PRTUKYT Model Name: 6S",
+            "price_usd": 19.99,
+            "detail_asin": null,
+            "image_url": "https://m.media-amazon.com/images/I/61iYDlTdNzL._AC_SL1000_.jpg",
+            "product_url": null,
+            "attributes": {},
+            "verification": {
+              "model": "unverified",
+              "image_access": "unchecked",
+              "image_consistency": "unchecked",
+              "product_link": "unchecked",
+              "price_scope": "parent_product"
+            },
+            "quote": "",
+            "evidence_id": null,
+            "evidence": [],
+            "evidence_status": "insufficient",
+            "sources": [
+              "text",
+              "semantic",
+              "reranker"
+            ],
+            "component_scores": {
+              "query_relevance": 0.9492532855436081,
+              "itemknn": 0.0
+            },
+            "scene_relevance": {
+              "scene": "commuting",
+              "catalog_hint": null,
+              "suitability_verified": false,
+              "status": "unknown"
+            },
+            "display_metadata": {
+              "price_scope": "parent_product",
+              "price_observed_at": null,
+              "price_applicable_to_displayed_variant": false,
+              "price_label": "Historical parent-product price; date unknown",
+              "live_price_verified": false,
+              "live_stock_verified": false,
+              "image_visually_verified": null,
+              "verification": {
+                "item_id": "B08VNLSM15",
+                "model": "unverified",
+                "image_access": "unchecked",
+                "image_consistency": "unchecked",
+                "product_link": "unchecked",
+                "price_scope": "parent_product",
+                "price_applicable_to_displayed_variant": false,
+                "price_observed_at": null,
+                "identity_checked_at": null,
+                "identity_checked_on": null,
+                "image_access_checked_at": null,
+                "method": "no identity corroboration",
+                "source_url": null,
+                "rejected_candidate": null,
+                "reason": "Historical price belongs to parent-keyed metadata; no timestamp or child-specific price binding. Rejected candidate does not prove the whole parent product is a mismatch."
+              }
+            }
+          }
+        ],
+        "recommendations": [
+          {
+            "item_id": "B09414PJ6Q",
+            "reference": 1,
+            "reason": "Meets the verified filters. Supporting review evidence for your preferences is not available yet."
+          },
+          {
+            "item_id": "B0B6SQMZ4P",
+            "reference": 2,
+            "reason": "Meets the verified filters. Supporting review evidence for your preferences is not available yet."
+          },
+          {
+            "item_id": "B08VNLSM15",
+            "reference": 3,
+            "reason": "Meets the verified filters. Supporting review evidence for your preferences is not available yet."
+          }
+        ],
+        "eligible_count": 50,
+        "evidence_diagnostics": {
+          "candidate_count": 1,
+          "selected_count": 0,
+          "rejected_count": 0,
+          "selection_status": "offline"
+        },
+        "release_id": "a-electronics-20261209-v2",
+        "backend": "external",
+        "config": "full",
+        "personalization_status": "anonymous",
+        "fallback_reason": null,
+        "valid_feedback_count": 0,
+        "serving_release_id": "b-hybrid-20261210-v1",
+        "effective_config": "hybrid",
+        "algorithm": "bm25+minilm+cross_encoder+itemknn",
+        "degraded_components": [],
+        "personalization_active": false,
+        "model_status": {
+          "semantic": "active",
+          "reranker": "active"
+        }
+      }
+    },
+    {
+      "name": "lower_budget",
+      "query": {
+        "category": "headphones",
+        "budget_usd": 60,
+        "budget_op": "lt",
+        "must": [],
+        "preferences": [],
+        "scenario": "commuting",
+        "unsupported_requirements": [],
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      "status": "ok",
+      "cards": 3,
+      "titles": [
+        "Bluetooth Headphones, PowerLocus Bluetooth Headphones Over-Ear, Passive Noise Cancelling Headphone with Microphone, 70Hrs Playtime, Foldable Wireless Headphones,Hi-Fi Deep Bass for Work,Home Office,PC",
+        "KKstorm School Headset for School: Student Headphones Bulk for Classroom Headphones Class Set Bulk Order of Headphones Class Sets of Headphones for Students (Green)",
+        "PRTUKYT 6S Wireless Bluetooth Headphones Over Ear"
+      ],
+      "result": {
+        "explanation": "I found 46 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+        "status": "ok",
+        "cards": [
+          {
+            "item_id": "B09414PJ6Q",
+            "category": "headphones",
+            "title": "Bluetooth Headphones, PowerLocus Bluetooth Headphones Over-Ear, Passive Noise Cancelling Headphone with Microphone, 70Hrs Playtime, Foldable Wireless Headphones,Hi-Fi Deep Bass for Work,Home Office,PC",
+            "product_text": "Bluetooth Headphones, PowerLocus Bluetooth Headphones Over-Ear, Passive Noise Cancelling Headphone with Microphone, 70Hrs Playtime, Foldable Wireless Headphones,Hi-Fi Deep Bass for Work,Home Office,PC 【Concert Hall Experience】– Put the headphones on and feel each instrument behind the song you are listening to. Rediscover your playlists with our upgraded neodymium audio speakers. Superior Hi-Fi Stereo Sound comprises of clear heights and vocals in combination with deep bass technology whenever is needed. Smart technology that adapts to every genre for ultimate feeling. Bluetooth over-ear headphones terrific for any genre music. 【Wireless Headphones with Microphone】– Built-in microphone would ease you during the online classes or home office hours, join online conferences freely with our over ear headphones with microphone. Moonfly wireless headphone has on ear positioned control buttons for volume, songs and play/pause control as well as voice assistant activation. Accepting phone calls is great while your phone is in your pocket. 【COMFORTABLE DESIGN】– Foldable headphones with completely over the ear super soft earmuffs will let you wear this headset freely for long hours. Padded with protein foam and made of premium looking eco-leather, the earmuffs and headband will be ideal fit for any sport activity. bluetooth headphones over ear that match perfectly any bag pack with package included premium hard carry pouch. Extendable sides make those over-ear headphones a perfect gift for any occasion for men, women and kids. 【USB-C Charging & ENDLESS BATTERY LIFE】– Wireless headphones over ear which pairs easily with a single click and ultimate Bluetooth 5.0 connectivity to all Bluetooth enabled devices – iOS, Android, Windows, Mac, Mp3/Mp4, TV etc. Use your bluetooth over ear headphones for weeks without charging with more than 70H battery playtime. Don’t worry if your battery is empty, 3.5mm cable is available anytime for endless audio - noise cancelling wireless and wired headphones. 【2-YEAR WARRANTY RIGHT HERE FOR YOU】– 45 Money back period and worriless warranty plan that will protect you for the next 2 years! Excellent and friendly customer support which will assist you anytime you need help. USA Phone Support – 12h a day, 7 days a week. Our bluetooth headphones with Type-C Fast charging are here to stay! Brand: PowerLocus Color: Black Form Factor: Over Ear Manufacturer: PowerLocus",
+            "price_usd": 29.99,
+            "detail_asin": null,
+            "image_url": "https://m.media-amazon.com/images/I/613BFOCkD-L._AC_SL1500_.jpg",
+            "product_url": null,
+            "attributes": {},
+            "verification": {
+              "model": "unverified",
+              "image_access": "unchecked",
+              "image_consistency": "unchecked",
+              "product_link": "unchecked",
+              "price_scope": "parent_product"
+            },
+            "quote": "",
+            "evidence_id": null,
+            "evidence": [],
+            "evidence_status": "insufficient",
+            "sources": [
+              "text",
+              "semantic",
+              "reranker"
+            ],
+            "component_scores": {
+              "query_relevance": 0.9673076923076923,
+              "itemknn": 0.0
+            },
+            "scene_relevance": {
+              "scene": "commuting",
+              "catalog_hint": "Foldable",
+              "suitability_verified": false,
+              "status": "catalog_hint_only"
+            },
+            "display_metadata": {
+              "price_scope": "parent_product",
+              "price_observed_at": null,
+              "price_applicable_to_displayed_variant": false,
+              "price_label": "Historical parent-product price; date unknown",
+              "live_price_verified": false,
+              "live_stock_verified": false,
+              "image_visually_verified": null,
+              "verification": {
+                "item_id": "B09414PJ6Q",
+                "model": "unverified",
+                "image_access": "unchecked",
+                "image_consistency": "unchecked",
+                "product_link": "unchecked",
+                "price_scope": "parent_product",
+                "price_applicable_to_displayed_variant": false,
+                "price_observed_at": null,
+                "identity_checked_at": null,
+                "identity_checked_on": null,
+                "image_access_checked_at": null,
+                "method": "no identity corroboration",
+                "source_url": null,
+                "rejected_candidate": null,
+                "reason": "Historical price belongs to parent-keyed metadata; no timestamp or child-specific price binding. Rejected candidate does not prove the whole parent product is a mismatch."
+              }
+            }
+          },
+          {
+            "item_id": "B0B6SQMZ4P",
+            "category": "headphones",
+            "title": "KKstorm School Headset for School: Student Headphones Bulk for Classroom Headphones Class Set Bulk Order of Headphones Class Sets of Headphones for Students (Green)",
+            "product_text": "KKstorm School Headset for School: Student Headphones Bulk for Classroom Headphones Class Set Bulk Order of Headphones Class Sets of Headphones for Students (Green) QUALITY: Premium Quality Wired Headphones With 3.5mm Plug, Long Life, Clear Sound, Soft And Comfortable, Durable, Flexible, Strong Communication, Easy To Carry, Strong Compatibility, Multi Choice Color. This headphones are suitable for kids over 6 years old SOUND: Use 40mm 32 Ohm Stereo Surround Sound Speaker Design, Speaker Sensitivity: 100Db +/-3 Db, Ensure a Pleasant Listening Experience And Never Compromise On Sound Quality EAR CUSHIONS: High-Quality Leather, Full-Package Earmuffs To Fit The Ear Contour, Light And Breathable, Sound-Proof And Soft, Comfortable Wear, Say Goodbye To Oppression, Say Goodbye To Dull, Long-Term Wear Pain, Long-Term Use Without Deformation, Soft Material Skin-Friendly, Not Easy To Produce Fatigue, The Earmuffs Are Designed To Strengthen The Design Will Not Fall Off HEADBAND: Telescopic Design, According To The Need To Adjust The Angle Freely, Folding Flexible And Effortless, To Meet The Needs Of Different Types Of Head, To Ensure That Wearing a Light And Comfortable Pressure-Free. Headband Abs Plastic Durable Elasticity And Durability, Suitable For Adults And Children KKstorm HEADPHONES: Widely Used In Kids Headphones For Kids, Classroom Headphones For Classroom, Children Headphones For Children,School Headphones For School,Class Headphones For Class, Educational Headphones For Educational,Media Headphones For Media, Players Headphones For Players, Laptops Headphones For Laptops, Tablets Headphones For Tablets,Listening Headphones For Listening, Airlines Headphones For Airlines,Travels Headphones For Travels,Girls Headphones For Girls,Student Headphones For Student,Offices Headphones For Offices,Libraries Headphones For Libraries , Computers Headphones For Computers ,Labs Headphones For Labs COLOR: The Use Of New Fashion Multi-Color Color Selection, Fresh And Elegant, Suitable For All Ages Of The Crowd Favorite KKstorm FACTORY: Have 18 Years Production Experience , Specializing In The Production Earbud, Airline Headset, Kids Headphones, Wireless Headset，And Other Series Of Electronic Products. We Already Have Our Own Research And Invention Team, Will Each Year New Model Products 20-30pcs, We Always In Line With \"The Quality First Customer First\" Principle Of Service. Have The Strict Quality Management System And Good After-Sales Service. Our Products Sold At Home And Abroad. High Quality Products Is Our Commitment To You, Your Satisfaction Is Our Affirmation, Believe That With Your Support, We Will Do Better PRECAUTIONS：Lower Volume Before Plugging Earphones Into Device. Do Not Use While Cycling Or Drving a Vehicle.Avoid Listening For Prolonged Periods Of Time At High Volume, This May Damage Hearing Warning: To Avoid Danger Of Suffocation, Keep This Plastic Bag Away From Babies And Children. Do Not Use This Bag In Cribs, Beds, Carriages, Or Playpens. This Bag Is Not a Toy BRAND: KKstorm Is An American Brand, 12 Month Free Warranty Period, Worry-Free Return And Exchange Service, Full Refund If You Are Not Satisfied. There Are Any Problems With The Product, Please Contact Us Directly By Email, And Give You a Satisfactory Reply Within 12 Hours Brand: KKstorm Color: Green Form Factor: Over Ear Item model number: KK-513 Manufacturer: KKstorm Model Name: KK-513",
+            "price_usd": 19.64,
+            "detail_asin": null,
+            "image_url": "https://m.media-amazon.com/images/I/71NlNUwtABL._AC_SL1500_.jpg",
+            "product_url": null,
+            "attributes": {},
+            "verification": {
+              "model": "unverified",
+              "image_access": "unchecked",
+              "image_consistency": "unchecked",
+              "product_link": "unchecked",
+              "price_scope": "parent_product"
+            },
+            "quote": "",
+            "evidence_id": null,
+            "evidence": [],
+            "evidence_status": "insufficient",
+            "sources": [
+              "text",
+              "semantic",
+              "review",
+              "reranker"
+            ],
+            "component_scores": {
+              "query_relevance": 0.9577368951612903,
+              "itemknn": 0.0
+            },
+            "scene_relevance": {
+              "scene": "commuting",
+              "catalog_hint": null,
+              "suitability_verified": false,
+              "status": "unknown"
+            },
+            "display_metadata": {
+              "price_scope": "parent_product",
+              "price_observed_at": null,
+              "price_applicable_to_displayed_variant": false,
+              "price_label": "Historical parent-product price; date unknown",
+              "live_price_verified": false,
+              "live_stock_verified": false,
+              "image_visually_verified": null,
+              "verification": {
+                "item_id": "B0B6SQMZ4P",
+                "model": "unverified",
+                "image_access": "unchecked",
+                "image_consistency": "unchecked",
+                "product_link": "unchecked",
+                "price_scope": "parent_product",
+                "price_applicable_to_displayed_variant": false,
+                "price_observed_at": null,
+                "identity_checked_at": null,
+                "identity_checked_on": null,
+                "image_access_checked_at": null,
+                "method": "no identity corroboration",
+                "source_url": null,
+                "rejected_candidate": null,
+                "reason": "Historical price belongs to parent-keyed metadata; no timestamp or child-specific price binding. Rejected candidate does not prove the whole parent product is a mismatch."
+              }
+            },
+            "retrieved_excerpt": {
+              "evidence_id": "e_3c0d4554b44ec7e4c339516def721a60fccb0a65e89ce08c44cb3f28afc13910",
+              "review_id": "r_00ea3fd2e7e0bcfc1ce6bfa743f058868b91b9e1ec775dc2031e218c32e1b771",
+              "item_id": "B0B6SQMZ4P",
+              "variant_asin": "B0B5P214KB",
+              "timestamp_ms": 1661714703125,
+              "raw_text": "I think these headphones are more like 3.5 stars but I rounded up.  I have kind of a small head for an adult female, and still these headphones were too tight.  Usually I can wear headphones made for kids but not these.  These are definitely for smaller heads and small ears since the ear cups get painful after a while since they aren't big enough to fully cover my ears.  The sound is o.k., nothing to write home about, but for the price (as of this review these head phones cost $19.44) I think they are worth it.  Great for kids, not so good for adults, even if you are a pinhead.",
+              "start": 0,
+              "end": 41,
+              "quote": "I think these headphones are more like 3."
+            }
+          },
+          {
+            "item_id": "B08VNLSM15",
+            "category": "headphones",
+            "title": "PRTUKYT 6S Wireless Bluetooth Headphones Over Ear",
+            "product_text": "PRTUKYT 6S Wireless Bluetooth Headphones Over Ear 【 HI-FI WIRELESS HEADPHONES】: High Definition Stereo Headphones, and advanced bluetooth 5.0 chip that aim to deliver you superior sound quality with high fidelity deep bass and crystal clear treble, Deep, accurate bass response, extended frequency range, rechargeable. Lose yourself in immersive music even in the lowest volume levels! 【 BLUETOOTH 5.0 HEADPHONES】: Our upgrade Bluetooth 5.0 technology ensures fast and stable connections to your Bluetooth devices and low latency during audio/video streaming. Headphones wireless provide high-quality built in mic for hands free calling.No more worries about audio dropouts during phone calls and music listening. 【BUILT FOR YOUR COMFORTABILITY 】: The Earmuff imitate human skin texture, ensuring lasting comfort. They are foldable and stretchable, which allows you to find the perfect fit without constraint and excellent durability. Wireless Headphones is the best Choice for Travel, Sport and Every day use by Unisex Kids, Teens and Adults. 【ADJUSTABLE AND PORTABLE DESIGN】: Adjustable headband are ergonomic design and ultra-soft ear cups, Bluetooth headphones provide a comfortable around-ear fit. Foldable design makes it easy for you to take the headphones whenever they go. Perfect for on-line courses, classes, movies, etc. 【LONG BATTERY LIFE & DUAL MODE】: Wireless Headphones Over Ear are Rechargeable. 500mAh battery, 20hours of music time, 2.5 hours Fast Charing. After 30 hours of playtime, you can switch to wired mode and enjoy your music NON-STOP. You do not need to worry about power shortage problem for the long travel. By choosing PRTUKYT, You are covered with 12 Months warranty and 100% Customer satisfaction. Brand: PRTUKYT Color: Black & Blue Form Factor: Over Ear Item model number: 6S Manufacturer: PRTUKYT Model Name: 6S",
+            "price_usd": 19.99,
+            "detail_asin": null,
+            "image_url": "https://m.media-amazon.com/images/I/61iYDlTdNzL._AC_SL1000_.jpg",
+            "product_url": null,
+            "attributes": {},
+            "verification": {
+              "model": "unverified",
+              "image_access": "unchecked",
+              "image_consistency": "unchecked",
+              "product_link": "unchecked",
+              "price_scope": "parent_product"
+            },
+            "quote": "",
+            "evidence_id": null,
+            "evidence": [],
+            "evidence_status": "insufficient",
+            "sources": [
+              "text",
+              "semantic",
+              "reranker"
+            ],
+            "component_scores": {
+              "query_relevance": 0.9506653225806452,
+              "itemknn": 0.0
+            },
+            "scene_relevance": {
+              "scene": "commuting",
+              "catalog_hint": null,
+              "suitability_verified": false,
+              "status": "unknown"
+            },
+            "display_metadata": {
+              "price_scope": "parent_product",
+              "price_observed_at": null,
+              "price_applicable_to_displayed_variant": false,
+              "price_label": "Historical parent-product price; date unknown",
+              "live_price_verified": false,
+              "live_stock_verified": false,
+              "image_visually_verified": null,
+              "verification": {
+                "item_id": "B08VNLSM15",
+                "model": "unverified",
+                "image_access": "unchecked",
+                "image_consistency": "unchecked",
+                "product_link": "unchecked",
+                "price_scope": "parent_product",
+                "price_applicable_to_displayed_variant": false,
+                "price_observed_at": null,
+                "identity_checked_at": null,
+                "identity_checked_on": null,
+                "image_access_checked_at": null,
+                "method": "no identity corroboration",
+                "source_url": null,
+                "rejected_candidate": null,
+                "reason": "Historical price belongs to parent-keyed metadata; no timestamp or child-specific price binding. Rejected candidate does not prove the whole parent product is a mismatch."
+              }
+            }
+          }
+        ],
+        "recommendations": [
+          {
+            "item_id": "B09414PJ6Q",
+            "reference": 1,
+            "reason": "Meets the verified filters. Supporting review evidence for your preferences is not available yet."
+          },
+          {
+            "item_id": "B0B6SQMZ4P",
+            "reference": 2,
+            "reason": "Meets the verified filters. Supporting review evidence for your preferences is not available yet."
+          },
+          {
+            "item_id": "B08VNLSM15",
+            "reference": 3,
+            "reason": "Meets the verified filters. Supporting review evidence for your preferences is not available yet."
+          }
+        ],
+        "eligible_count": 46,
+        "evidence_diagnostics": {
+          "candidate_count": 1,
+          "selected_count": 0,
+          "rejected_count": 0,
+          "selection_status": "offline"
+        },
+        "release_id": "a-electronics-20261209-v2",
+        "backend": "external",
+        "config": "full",
+        "personalization_status": "anonymous",
+        "fallback_reason": null,
+        "valid_feedback_count": 0,
+        "serving_release_id": "b-hybrid-20261210-v1",
+        "effective_config": "hybrid",
+        "algorithm": "bm25+minilm+cross_encoder+itemknn",
+        "degraded_components": [],
+        "personalization_active": false,
+        "model_status": {
+          "semantic": "active",
+          "reranker": "active"
+        }
+      }
+    },
+    {
+      "name": "no_matches",
+      "query": {
+        "category": "headphones",
+        "budget_usd": 0,
+        "budget_op": "lt",
+        "must": [],
+        "preferences": [],
+        "scenario": "commuting",
+        "unsupported_requirements": [],
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      "status": "no_matches",
+      "cards": 0,
+      "titles": [],
+      "result": {
+        "explanation": "No products meet your current filters and price limits.",
+        "status": "no_matches",
+        "cards": [],
+        "release_id": "a-electronics-20261209-v2",
+        "backend": "external",
+        "config": "full",
+        "personalization_status": "anonymous",
+        "fallback_reason": "no_eligible_item",
+        "valid_feedback_count": 0,
+        "serving_release_id": "b-hybrid-20261210-v1",
+        "effective_config": "hybrid",
+        "algorithm": "bm25+minilm+cross_encoder+itemknn",
+        "degraded_components": [],
+        "personalization_active": false,
+        "model_status": {
+          "semantic": "disabled",
+          "reranker": "disabled"
+        }
+      }
+    },
+    {
+      "name": "wireless",
+      "query": {
+        "category": "headphones",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "must": [
+          {
+            "field": "wireless",
+            "value": true,
+            "op": "eq"
+          }
+        ],
+        "preferences": [],
+        "scenario": "commuting",
+        "unsupported_requirements": [],
+        "min_price_usd": null,
+        "min_price_op": null
+      },
+      "status": "ok",
+      "cards": 3,
+      "titles": [
+        "PRTUKYT 6S Wireless Bluetooth Headphones Over Ear",
+        "SIMOLIO Wireless Headphones for TV Watching with Transmitter/Charging Dock 2 in 1, 2.4G Wireless Earbuds for TV Listening, Dialog Mode & Boosted Vol & Spare Battery for Seniors, by-Pass, 100ft Range",
+        "Mindkoo Kids Wireless Headphones Bluetooth, Cat Ear Over Ear Headphones, LED Light Up 7 Color Blinking, Safe Foldable Headset Stero, with Microphone, for Kids & Adults"
+      ],
+      "result": {
+        "explanation": "I found 23 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified.",
+        "status": "ok",
+        "cards": [
+          {
+            "item_id": "B08VNLSM15",
+            "category": "headphones",
+            "title": "PRTUKYT 6S Wireless Bluetooth Headphones Over Ear",
+            "product_text": "PRTUKYT 6S Wireless Bluetooth Headphones Over Ear 【 HI-FI WIRELESS HEADPHONES】: High Definition Stereo Headphones, and advanced bluetooth 5.0 chip that aim to deliver you superior sound quality with high fidelity deep bass and crystal clear treble, Deep, accurate bass response, extended frequency range, rechargeable. Lose yourself in immersive music even in the lowest volume levels! 【 BLUETOOTH 5.0 HEADPHONES】: Our upgrade Bluetooth 5.0 technology ensures fast and stable connections to your Bluetooth devices and low latency during audio/video streaming. Headphones wireless provide high-quality built in mic for hands free calling.No more worries about audio dropouts during phone calls and music listening. 【BUILT FOR YOUR COMFORTABILITY 】: The Earmuff imitate human skin texture, ensuring lasting comfort. They are foldable and stretchable, which allows you to find the perfect fit without constraint and excellent durability. Wireless Headphones is the best Choice for Travel, Sport and Every day use by Unisex Kids, Teens and Adults. 【ADJUSTABLE AND PORTABLE DESIGN】: Adjustable headband are ergonomic design and ultra-soft ear cups, Bluetooth headphones provide a comfortable around-ear fit. Foldable design makes it easy for you to take the headphones whenever they go. Perfect for on-line courses, classes, movies, etc. 【LONG BATTERY LIFE & DUAL MODE】: Wireless Headphones Over Ear are Rechargeable. 500mAh battery, 20hours of music time, 2.5 hours Fast Charing. After 30 hours of playtime, you can switch to wired mode and enjoy your music NON-STOP. You do not need to worry about power shortage problem for the long travel. By choosing PRTUKYT, You are covered with 12 Months warranty and 100% Customer satisfaction. Brand: PRTUKYT Color: Black & Blue Form Factor: Over Ear Item model number: 6S Manufacturer: PRTUKYT Model Name: 6S",
+            "price_usd": 19.99,
+            "detail_asin": null,
+            "image_url": "https://m.media-amazon.com/images/I/61iYDlTdNzL._AC_SL1000_.jpg",
+            "product_url": null,
+            "attributes": {},
+            "verification": {
+              "model": "unverified",
+              "image_access": "unchecked",
+              "image_consistency": "unchecked",
+              "product_link": "unchecked",
+              "price_scope": "parent_product"
+            },
+            "quote": "",
+            "evidence_id": null,
+            "evidence": [],
+            "evidence_status": "insufficient",
+            "sources": [
+              "text",
+              "semantic",
+              "reranker"
+            ],
+            "component_scores": {
+              "query_relevance": 0.9826086956521739,
+              "itemknn": 0.0
+            },
+            "scene_relevance": {
+              "scene": "commuting",
+              "catalog_hint": null,
+              "suitability_verified": false,
+              "status": "unknown"
+            },
+            "display_metadata": {
+              "price_scope": "parent_product",
+              "price_observed_at": null,
+              "price_applicable_to_displayed_variant": false,
+              "price_label": "Historical parent-product price; date unknown",
+              "live_price_verified": false,
+              "live_stock_verified": false,
+              "image_visually_verified": null,
+              "verification": {
+                "item_id": "B08VNLSM15",
+                "model": "unverified",
+                "image_access": "unchecked",
+                "image_consistency": "unchecked",
+                "product_link": "unchecked",
+                "price_scope": "parent_product",
+                "price_applicable_to_displayed_variant": false,
+                "price_observed_at": null,
+                "identity_checked_at": null,
+                "identity_checked_on": null,
+                "image_access_checked_at": null,
+                "method": "no identity corroboration",
+                "source_url": null,
+                "rejected_candidate": null,
+                "reason": "Historical price belongs to parent-keyed metadata; no timestamp or child-specific price binding. Rejected candidate does not prove the whole parent product is a mismatch."
+              }
+            },
+            "wireless_source": "PRTUKYT 6S Wireless Bluetooth Headphones Over Ear"
+          },
+          {
+            "item_id": "B0B8CY1MJ4",
+            "category": "headphones",
+            "title": "SIMOLIO Wireless Headphones for TV Watching with Transmitter/Charging Dock 2 in 1, 2.4G Wireless Earbuds for TV Listening, Dialog Mode & Boosted Vol & Spare Battery for Seniors, by-Pass, 100ft Range",
+            "product_text": "SIMOLIO Wireless Headphones for TV Watching with Transmitter/Charging Dock 2 in 1, 2.4G Wireless Earbuds for TV Listening, Dialog Mode & Boosted Vol & Spare Battery for Seniors, by-Pass, 100ft Range WIRELESS EARPHONES FOR TV FOR HARD OF HEARING W/ TV AUDIO LISTENING ASSISTANCE - Voice clarity and noise reduction tech reduces distracting background noises and makes you hear each word spoken on your favorite show with full intelligibility. Automatic signal control tech stabilizes sudden increases in TV volume to prevent damage to your hearing. Supports optical, RCA and 3.5 mm audio outputs on most TVs. Not recommended for pacemaker carriers. ADVANCED 2.4GHZ AUTO FHSS TECH, NO PAIRING OR DELAY, 100FT LONG TRANSMISSION - Operating on the 2.4GHz radio frequency, this tv wireless earphone has superior sound reproduction and a powerful signal that can pass through ceilings or walls. No pairing required, no lip-sync delay, no need to be facing a certain angle or position, and no interference when someone passes by. PROFESSIONAL WIRELESS TV HEADPHONE, CUSTOMIZE THE TV SOUND TO BEST FIT YOU - people with different sound frequency sensitivities can select TONE (treble/normal/bass) to find the best parameters and hear the target source clearly. The BALANCE control is specifically designed for people with different hearing levels in the left and right ears. You can select STEREO on the transmitter to enjoy Hi-fi music or MONO to enjoy clearer TV conversations. UNIQUE 3 IN 1 DESIGN TV HEADPHONES FOR FULL CONVENIENCE, ERGONOMIC NECKBAND & SOFT EARBUDS & SPARE BATTERY FOR LASTING TV ENJOYMENT - Transmitter, charging base and headset stand 3-in-1 design for your full convenience. The built-in rechargeable and replaceable Li-battery supports 7 hours playtime. A spare battery is always in the base charged & ready for lasting TV enjoyment. The ergonomic neckband design and ultra-soft ear tips bring you an easy and comfortable TV viewing experience. WIRELESS EARBUDS FOR TV WITH INNOVATIVE “BY-PASS” FEATURE SUPPORTS SIMULTANEOUS AUDIO TRANSMISSION TO WIRELESS HEADPHONE AND WIRED TV SOUBNDBAR - If you only have one TV audio output and it is currently occupied by your soundbar or AV receiver, the by-pass feature can help you, and it’s the best solution for families watching TV together. Brand: SIMOLIO Color: Black Form Factor: In Ear Item model number: SM-828D1 Manufacturer: Simolio Model Name: SM-828D1",
+            "price_usd": 79.99,
+            "detail_asin": null,
+            "image_url": "https://m.media-amazon.com/images/I/61G9VYvhI0L._AC_SL1500_.jpg",
+            "product_url": null,
+            "attributes": {},
+            "verification": {
+              "model": "unverified",
+              "image_access": "reachable",
+              "image_consistency": "unchecked",
+              "product_link": "unchecked",
+              "price_scope": "parent_product"
+            },
+            "quote": "",
+            "evidence_id": null,
+            "evidence": [],
+            "evidence_status": "insufficient",
+            "sources": [
+              "text",
+              "semantic",
+              "review",
+              "reranker"
+            ],
+            "component_scores": {
+              "query_relevance": 0.9728574867597497,
+              "itemknn": 0.0
+            },
+            "scene_relevance": {
+              "scene": "commuting",
+              "catalog_hint": null,
+              "suitability_verified": false,
+              "status": "unknown"
+            },
+            "display_metadata": {
+              "price_scope": "parent_product",
+              "price_observed_at": null,
+              "price_applicable_to_displayed_variant": false,
+              "price_label": "Historical parent-product price; date unknown",
+              "live_price_verified": false,
+              "live_stock_verified": false,
+              "image_visually_verified": null,
+              "verification": {
+                "item_id": "B0B8CY1MJ4",
+                "model": "unverified",
+                "image_access": "reachable",
+                "image_consistency": "unchecked",
+                "product_link": "unchecked",
+                "price_scope": "parent_product",
+                "price_applicable_to_displayed_variant": false,
+                "price_observed_at": null,
+                "identity_checked_at": null,
+                "identity_checked_on": null,
+                "image_access_checked_at": "2026-12-09T03:16:14Z",
+                "method": "no identity corroboration",
+                "source_url": null,
+                "rejected_candidate": null,
+                "reason": "Historical price belongs to parent-keyed metadata; no timestamp or child-specific price binding. Rejected candidate does not prove the whole parent product is a mismatch."
+              }
+            },
+            "retrieved_excerpt": {
+              "evidence_id": "e_3da892c56a55deabf3ac8da91b6f78b2eb45d7e2bcdf8b6b1ebd7e66a77a8fce",
+              "review_id": "r_748d82e3d5ef29c38e5944056b7fcba3978707605d0285c75ba1b37e5fca4119",
+              "item_id": "B0B8CY1MJ4",
+              "variant_asin": "B0B8CY1MJ4",
+              "timestamp_ms": 1665078352883,
+              "raw_text": "This is an excellent headphone set. I am hard of hearing and watch tv late at night, often the volume is too high and I disturb my family’s sleep, this set solves the problem, now I can hear the tv and they get a sound night’s sleep!. The ear pieces fit comfortably and great sound quality. I like that they are wireless and comfortable to wear.",
+              "start": 290,
+              "end": 345,
+              "quote": " I like that they are wireless and comfortable to wear."
+            },
+            "wireless_source": "SIMOLIO Wireless Headphones for TV Watching with Transmitter/Charging Dock 2 in 1, 2.4G Wireless Earbuds for TV Listening, Dialog Mode & Boosted Vol & Spare Battery for Seniors, by-Pass, 100ft Range"
+          },
+          {
+            "item_id": "B09339W2T2",
+            "category": "headphones",
+            "title": "Mindkoo Kids Wireless Headphones Bluetooth, Cat Ear Over Ear Headphones, LED Light Up 7 Color Blinking, Safe Foldable Headset Stero, with Microphone, for Kids & Adults",
+            "product_text": "Mindkoo Kids Wireless Headphones Bluetooth, Cat Ear Over Ear Headphones, LED Light Up 7 Color Blinking, Safe Foldable Headset Stero, with Microphone, for Kids & Adults 🎁Cute Cat Ear Headphones Bluetooth, Colorful Flashing Light: Featuring adorable cat ears, this Bluetooth headphones is cute. The glowing LED lights bring out 7 colors, blink and change colors with the music rhythm. 4 lighting modes are switchable. All these features add more fun when you are enjoying music, videos or movies on your cellphone. With the headphones on, you are the focus of everyone's attention at the party. 🎁Professional Wireless Headphones with Stereo HD Sound: The over-ear headphones are equipped with 40 mm Neodymium speakers, give you crisp, immersive and high fidelity sound. You can enjoy your music better with our earphones. Control buttons on earmuffs make it easy to use. The built-in microphone of the Bluetooth earphones allows you to make clear hands-free calls. 🎁Foldable Headband & Soft Cushioned Earpads: The headband is adjustable and easily fits the heads of individuals over ten years old. Foldable design and swiveling earcups make it easy to store and take to school, bus, airplane or travel. The pillowy earpads and head band are wrapped by super soft PU leather and memory foam, comfortable to wear for a long time. 🎁Up to 70 Hours Wireless Playtime: With a 900 mAh rechargeable lithium battery, this headset continuously works up to 70 hours under the wireless mode. When the headphones run out of battery, you can change it into a wired one with the provided 3.5 mm audio cable, and enjoy endless listening. 🎁Bluetooth 5 Enables Universal Compatibility: The latest Bluetooth 5 technology enables the earphones to match with other Bluetooth enabled devices quickly and stably. Once you have done the matching, it will connect to your device automatically next time. We also provide 12-month warranty and efficient customer service. Brand: Mindkoo Color: Black Form Factor: Over Ear Manufacturer: MindKoo Model Name: language _ tag",
+            "price_usd": 19.99,
+            "detail_asin": null,
+            "image_url": "https://m.media-amazon.com/images/I/713xVK2sAsL._AC_SL1500_.jpg",
+            "product_url": null,
+            "attributes": {},
+            "verification": {
+              "model": "unverified",
+              "image_access": "unchecked",
+              "image_consistency": "unchecked",
+              "product_link": "unchecked",
+              "price_scope": "parent_product"
+            },
+            "quote": "",
+            "evidence_id": null,
+            "evidence": [],
+            "evidence_status": "insufficient",
+            "sources": [
+              "text",
+              "semantic",
+              "review",
+              "reranker"
+            ],
+            "component_scores": {
+              "query_relevance": 0.96015625,
+              "itemknn": 0.0
+            },
+            "scene_relevance": {
+              "scene": "commuting",
+              "catalog_hint": null,
+              "suitability_verified": false,
+              "status": "unknown"
+            },
+            "display_metadata": {
+              "price_scope": "parent_product",
+              "price_observed_at": null,
+              "price_applicable_to_displayed_variant": false,
+              "price_label": "Historical parent-product price; date unknown",
+              "live_price_verified": false,
+              "live_stock_verified": false,
+              "image_visually_verified": null,
+              "verification": {
+                "item_id": "B09339W2T2",
+                "model": "unverified",
+                "image_access": "unchecked",
+                "image_consistency": "unchecked",
+                "product_link": "unchecked",
+                "price_scope": "parent_product",
+                "price_applicable_to_displayed_variant": false,
+                "price_observed_at": null,
+                "identity_checked_at": null,
+                "identity_checked_on": null,
+                "image_access_checked_at": null,
+                "method": "no identity corroboration",
+                "source_url": null,
+                "rejected_candidate": null,
+                "reason": "Historical price belongs to parent-keyed metadata; no timestamp or child-specific price binding. Rejected candidate does not prove the whole parent product is a mismatch."
+              }
+            },
+            "retrieved_excerpt": {
+              "evidence_id": "e_e2b4011a312956dcb0c3958173c1c7b01c892a93a6640d7585da369d7340beb8",
+              "review_id": "r_ce3c7bf9c59fde37730730728e2ade70d2657043bddffa7c2b0fa739d9d6802c",
+              "item_id": "B09339W2T2",
+              "variant_asin": "B07YPNX1DV",
+              "timestamp_ms": 1606860295578,
+              "raw_text": "The only gripe that I have about these headphones are the lights.  When the music isn't playing, the lights work great.  But the instant the music starts, they fade in and out, and depending on the style of lights you have chosen, they may not work at all.  But the sound is great, so aside from the light problem, I give it 4/5.",
+              "start": 0,
+              "end": 65,
+              "quote": "The only gripe that I have about these headphones are the lights."
+            },
+            "wireless_source": "Mindkoo Kids Wireless Headphones Bluetooth, Cat Ear Over Ear Headphones, LED Light Up 7 Color Blinking, Safe Foldable Headset Stero, with Microphone, for Kids & Adults"
+          }
+        ],
+        "recommendations": [
+          {
+            "item_id": "B08VNLSM15",
+            "reference": 1,
+            "reason": "Meets the verified filters. Supporting review evidence for your preferences is not available yet."
+          },
+          {
+            "item_id": "B0B8CY1MJ4",
+            "reference": 2,
+            "reason": "Meets the verified filters. Supporting review evidence for your preferences is not available yet."
+          },
+          {
+            "item_id": "B09339W2T2",
+            "reference": 3,
+            "reason": "Meets the verified filters. Supporting review evidence for your preferences is not available yet."
+          }
+        ],
+        "eligible_count": 23,
+        "evidence_diagnostics": {
+          "candidate_count": 2,
+          "selected_count": 0,
+          "rejected_count": 0,
+          "selection_status": "offline"
+        },
+        "release_id": "a-electronics-20261209-v2",
+        "backend": "external",
+        "config": "full",
+        "personalization_status": "anonymous",
+        "fallback_reason": null,
+        "valid_feedback_count": 0,
+        "serving_release_id": "b-hybrid-20261210-v1",
+        "effective_config": "hybrid",
+        "algorithm": "bm25+minilm+cross_encoder+itemknn",
+        "degraded_components": [],
+        "personalization_active": false,
+        "model_status": {
+          "semantic": "active",
+          "reranker": "active"
+        }
+      }
+    }
+  ],
+  "ui": {
+    "initial_status": "ok",
+    "initial_cards": 3,
+    "followup_status": "ok",
+    "followup_cards": 3,
+    "neural_degraded": false,
+    "anonymous_ratings_empty": true,
+    "exceptions": 0,
+    "framework": "Streamlit AppTest, not a manual browser session"
+  },
+  "outbound_http_attempts": 0,
+  "real_llm_calls": 0,
+  "limitation": "B-machine offline acceptance only; C must rerun on its machine and verify real model/API separately."
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "comparison": "correct_vs_anonymous",
+    "episodes": 953,
+    "users": 926,
+    "aggregation": "user_macro_over_category_episodes",
+    "wins": 40,
+    "ties": 711,
+    "losses": 175,
+    "mean_recall_delta": -0.1402387808975282,
+    "mean_ndcg_delta": -0.08679341688136012
+  },
+  {
+    "comparison": "correct_vs_mismatched",
+    "episodes": 953,
+    "users": 926,
+    "aggregation": "user_macro_over_category_episodes",
+    "wins": 65,
+    "ties": 798,
+    "losses": 63,
+    "mean_recall_delta": 0.0003599712023038157,
+    "mean_ndcg_delta": 0.003605236575083117
+  },
+  {
+    "comparison": "warm_als_vs_popularity",
+    "episodes": 1398,
+    "users": 1363,
+    "aggregation": "user_macro_over_category_episodes",
+    "wins": 41,
+    "ties": 1143,
+    "losses": 179,
+    "mean_recall_delta": -0.09784380859215783,
+    "mean_ndcg_delta": -0.059987116124242124
+  },
+  {
+    "comparison": "warm_als_vs_smoothed",
+    "episodes": 1398,
+    "users": 1363,
+    "aggregation": "user_macro_over_category_episodes",
+    "wins": 118,
+    "ties": 1120,
+    "losses": 125,
+    "mean_recall_delta": -0.005258009293225728,
+    "mean_ndcg_delta": 0.0014699692601766743
+  }
+]

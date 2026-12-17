@@ -1,0 +1,14 @@
+{
+  "checked_on": "2026-12-09",
+  "method": "Web tool search and cached Amazon detail-page inspection; pinned metadata model comparison. No live availability or historical child-price claim.",
+  "checks": [
+    {"item_id":"B077QGS9C6","url":"https://www.amazon.com/dp/B077QGS9C6","result":"tool_access_failed","reason":"Page not accessible through web tool; no identity conclusion."},
+    {"item_id":"B079ZNCN64","url":"https://www.amazon.com/dp/B079ZNCN64","result":"tool_access_failed","reason":"Page not accessible through web tool; no identity conclusion."},
+    {"item_id":"B01AS57B0I","urls":["https://www.amazon.com/dp/B01AS57B0I","https://www.amazon.com/dp/B00N32IC0W"],"result":"tool_access_failed","reason":"Parent and observed child lookup failed; not evidence of a dead link."},
+    {"item_id":"B07TJLM1YM","urls":["https://www.amazon.com/dp/B07TJLM1YM","https://www.amazon.com/dp/B071WYXY6B"],"result":"tool_access_failed","reason":"Parent and observed child lookup failed; not evidence of a dead link."},
+    {"item_id":"B07S764D9V","url":"https://www.amazon.com/dp/B00E4LGTYC","result":"partial_identity_corroboration","observed":"Cached page identifies Panasonic RP-TCM125-A blue in-ear headset. Pinned metadata model and color agree, and child occurs in source evidence.","limitations":["No visual image validation this round","No proof that historical parent price applies to this child","No catalog update; detail_asin stays null"]},
+    {"item_id":"B0BNY1L4JP","urls":["https://www.amazon.com/dp/B0BNY1L4JP","https://www.amazon.com/dp/B088GVPJBB"],"result":"partial_title_corroboration","observed":"Parent lookup failed. Child cached page describes a black EDUPLINK 20W speaker; pinned metadata model is M6Pro. Title alone does not finish model identity verification.","limitations":["Model number and image not fully corroborated","Historical child price not established","No catalog update"]}
+  ],
+  "next_required_source": "Child-specific historical price linkage and model/color/bundle/image corroboration for the selected three-category candidates. Current pages cannot establish the unknown observation date of the historical price.",
+  "large_collection_performed": false
+}

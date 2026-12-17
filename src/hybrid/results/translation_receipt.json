@@ -1,0 +1,17 @@
+{
+  "language": "English",
+  "models_code_and_upstream_artifacts_unchanged": true,
+  "protected_files_checked": 119,
+  "original_results_unchanged": true,
+  "translated_files": [
+    "README.md",
+    "docs/C_HANDOFF.md",
+    "docs/IMPLEMENTATION_PLAN.md",
+    "docs/B_HANDOFF_FULL.md",
+    "docs/B_Hybrid_Rerun_and_C_Handoff.docx"
+  ],
+  "upstream_english_companion": "docs/UPSTREAM_REVIEW_NOTE_EN.md",
+  "original_upstream_files_retained_verbatim": true,
+  "original_document_sha256": "70fc4f94dc507e07730cfb6b3db80314dae227525bce5ef861f6dc03ed48470c",
+  "english_document_sha256": "acc5953ad082adeb7a1f46df5736c33290d2b1617087ddada44c137c7d569898"
+}

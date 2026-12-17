@@ -1,0 +1,12 @@
+{
+  "release_id": "a-small-20261208-v1",
+  "metadata": "../../local_work/a_raw_v1/metadata.jsonl",
+  "reviews": "../../local_work/a_raw_v1/reviews.jsonl",
+  "seed": 42,
+  "cold_fraction": 0.2,
+  "spark_master": "local[2]",
+  "evidence_max_chars": 600,
+  "verified_variants": {},
+  "metadata_limit": 2274,
+  "reviews_limit": 22088
+}

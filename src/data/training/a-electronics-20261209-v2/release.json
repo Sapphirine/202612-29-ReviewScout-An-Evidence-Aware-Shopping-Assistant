@@ -1,0 +1,18 @@
+{
+  "release_id": "a-electronics-20261209-v2",
+  "schema_version": "1.0",
+  "version_kind": "archive",
+  "commit": "f7f5e2550ea2ce185308e189f465a746ddf74f55fe4961e4c9af28e86c2d04d6",
+  "packages": {
+    "catalog": {
+      "package_id": "a-electronics-20261209-v2-catalog",
+      "manifest": "catalog/manifest.json",
+      "sha256": "3115cb0efd50e9cbb1bd054e9cfa54c1bf27075823441054e5cf9e2669945087"
+    },
+    "training": {
+      "package_id": "a-electronics-20261209-v2-training",
+      "manifest": "training/manifest.json",
+      "sha256": "7bd33b5a512caabf94332ec1f354f4f1617f683e2f89b93bb70dafdc74636c0b"
+    }
+  }
+}

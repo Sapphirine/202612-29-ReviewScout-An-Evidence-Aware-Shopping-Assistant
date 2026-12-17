@@ -1,0 +1,10 @@
+{
+  "command": "python -m data_pipeline.supplement --release <local-release-path> --out NEW_SUPPLEMENT --attempts configs/supplement_external_checks_v2.json",
+  "seconds": 2.8344708000004175,
+  "python": "3.11.5",
+  "pyarrow": "26.0.1",
+  "local_validation": "pending independent validator",
+  "B_receipt": "pending",
+  "C_receipt": "pending",
+  "base_catalog_only": true
+}

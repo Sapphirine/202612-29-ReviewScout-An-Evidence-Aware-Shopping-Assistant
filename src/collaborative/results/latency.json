@@ -1,0 +1,6 @@
+{
+  "requests": 104,
+  "median_ms": 7.846562497434206,
+  "max_ms": 66.85662499512546,
+  "scope": "Warm in-process rank only; excludes LLM, process startup, human time and C UI."
+}

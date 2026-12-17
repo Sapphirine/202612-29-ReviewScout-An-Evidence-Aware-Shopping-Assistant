@@ -1,0 +1,6 @@
+* text=auto eol=lf
+# Offline evidence and source hashes require byte-for-byte checkouts.
+experiments/** -text
+src/** -text
+app/** -text
+tests/** -text

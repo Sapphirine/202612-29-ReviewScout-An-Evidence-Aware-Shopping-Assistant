@@ -1,0 +1,416 @@
+{
+  "schema_version": "1.0",
+  "package_id": "a-electronics-20261209-v2-catalog",
+  "parent_package_ids": [],
+  "version_kind": "archive",
+  "commit": "f7f5e2550ea2ce185308e189f465a746ddf74f55fe4961e4c9af28e86c2d04d6",
+  "build_config": {
+    "release_id": "a-electronics-20261209-v2",
+    "seed": 42,
+    "cold_fraction": 0.2,
+    "spark_master": "local[2]",
+    "evidence_max_chars": 600,
+    "verified_variants": {
+      "B0BBDQRTWY": {
+        "detail_asin": "B017M4IX8W",
+        "expected_model": "99201",
+        "expected_color": "BLACK",
+        "expected_image_url": "https://m.media-amazon.com/images/I/719LFu+MawL._AC_SL1500_.jpg",
+        "basis": "Amazon child page identifies the 99201 black wired keyboard alone, matching the metadata model and title. Browser image shows a black Verbatim wired full-size keyboard with numeric pad, without mouse.",
+        "source_url": "https://www.amazon.com/dp/B017M4IX8W",
+        "link_status": "identity_confirmed_from_cached_product_page; live_stock_unverified",
+        "image_status": "visually_consistent_with_model_color_and_bundle",
+        "excluded_variant": "B017M4J1BU",
+        "excluded_reason": "The other child page is a keyboard-and-mouse bundle; do not reuse bundle-specific claims for the keyboard-only card."
+      },
+      "B003EGY6Y8": {
+        "detail_asin": "B003EGY6Y8",
+        "expected_model": "CD-1038",
+        "expected_color": "Yellow",
+        "expected_image_url": "https://m.media-amazon.com/images/I/51sDiQIdMHL._AC_.jpg",
+        "basis": "Amazon page identifies ERGOGUYS CD-1038 yellow-key keyboard, matching source model and color. The same ASIN occurs in source reviews. Browser image shows yellow keys with black legends and a numeric pad.",
+        "source_url": "https://www.amazon.com/dp/B003EGY6Y8",
+        "link_status": "identity_confirmed_from_cached_product_page; live_stock_unverified",
+        "image_status": "visually_consistent_with_model_color_and_bundle"
+      },
+      "B09KT4P3M1": {
+        "detail_asin": "B09JB8KPNW",
+        "expected_model": "JBLT130NCTWSBAM",
+        "expected_color": "Black",
+        "expected_image_url": "https://m.media-amazon.com/images/I/51RI5KppdXL._AC_SL1500_.jpg",
+        "basis": "Amazon page lists the same JBLT130NCTWSBAM model, black color and child ASIN. Browser metadata image shows black JBL in-ear buds and charging case; source reviews contain this child ASIN.",
+        "source_url": "https://www.amazon.com/dp/B09JB8KPNW",
+        "link_status": "identity_confirmed_from_cached_product_page; live_stock_unverified",
+        "image_status": "visually_consistent_with_model_color_and_bundle"
+      },
+      "B00IF0JAIU": {
+        "detail_asin": "B00IF0JAIU",
+        "expected_model": "C3000-100NAS",
+        "expected_color": "Black",
+        "expected_image_url": "https://m.media-amazon.com/images/I/810Vx07VzYL._AC_SL1454_.jpg",
+        "display_image_url": "https://m.media-amazon.com/images/I/6188uV34mnL._AC_SL1500_.jpg",
+        "source_url": "https://www.amazon.com/dp/B00IF0JAIU",
+        "basis": "Pinned metadata model/title and observed review child agree with cached product detail page: NETGEAR C3000-100NAS black modem router. Image is the selected child page MAIN/landingImage asset.",
+        "image_status": "confirmed_child_page_MAIN_asset",
+        "image_method": "Exact page-to-ASIN-to-MAIN asset attribution; not human visual inspection. Browser runtime unavailable.",
+        "link_status": "identity_confirmed_from_cached_product_page; live_stock_unverified",
+        "checked_at": "2026-12-10T02:34:47.153219+00:00",
+        "checked_on": "2026-12-09",
+        "price_scope": "parent_product",
+        "price_observed_at": null,
+        "price_reason": "Unmodified historical price field in pinned parent-keyed metadata; no child-specific or live-price claim."
+      },
+      "B00634PLTW": {
+        "detail_asin": "B00634PLTW",
+        "expected_model": "TL-MR3020",
+        "expected_color": "White",
+        "expected_image_url": "https://m.media-amazon.com/images/I/41xC4SpYJ1L._AC_SL1000_.jpg",
+        "display_image_url": "https://m.media-amazon.com/images/I/41xC4SpYJ1L._AC_SL1000_.jpg",
+        "source_url": "https://www.amazon.com/dp/B00634PLTW",
+        "basis": "Pinned metadata model/title and observed review child agree with cached product detail page: TP-Link TL-MR3020 portable router. Image is the selected child page MAIN/landingImage asset.",
+        "image_status": "confirmed_child_page_MAIN_asset",
+        "image_method": "Exact page-to-ASIN-to-MAIN asset attribution; not human visual inspection. Browser runtime unavailable.",
+        "link_status": "identity_confirmed_from_cached_product_page; live_stock_unverified",
+        "checked_at": "2026-12-10T02:34:47.153219+00:00",
+        "checked_on": "2026-12-09",
+        "price_scope": "parent_product",
+        "price_observed_at": null,
+        "price_reason": "Unmodified historical price field in pinned parent-keyed metadata; no child-specific or live-price claim."
+      },
+      "B07PZ7ZHG5": {
+        "detail_asin": "B07PZ7ZHG5",
+        "expected_model": "BN-600107",
+        "expected_color": "Black",
+        "expected_image_url": "https://m.media-amazon.com/images/I/518WBfTjipL._AC_SL1500_.jpg",
+        "display_image_url": "https://m.media-amazon.com/images/I/518WBfTjipL._AC_SL1500_.jpg",
+        "source_url": "https://www.amazon.com/dp/B07PZ7ZHG5",
+        "basis": "Pinned metadata model/title and observed review child agree with cached product detail page: ConBee II BN-600107 USB gateway. Image is the selected child page MAIN/landingImage asset.",
+        "image_status": "confirmed_child_page_MAIN_asset",
+        "image_method": "Exact page-to-ASIN-to-MAIN asset attribution; not human visual inspection. Browser runtime unavailable.",
+        "link_status": "identity_confirmed_from_cached_product_page; live_stock_unverified",
+        "checked_at": "2026-12-10T02:34:47.153219+00:00",
+        "checked_on": "2026-12-09",
+        "price_scope": "parent_product",
+        "price_observed_at": null,
+        "price_reason": "Unmodified historical price field in pinned parent-keyed metadata; no child-specific or live-price claim."
+      },
+      "B008QQ9SB2": {
+        "detail_asin": "B008QQ9SB2",
+        "expected_model": "R-8C",
+        "expected_color": null,
+        "expected_image_url": "https://m.media-amazon.com/images/I/71k14+azJ1L._AC_SL1500_.jpg",
+        "display_image_url": "https://m.media-amazon.com/images/I/71k14+azJ1L._AC_SL1500_.jpg",
+        "source_url": "https://www.amazon.com/dp/B008QQ9SB2",
+        "basis": "Pinned metadata model/title and observed review child agree with cached product detail page: Micca R-8C white single speaker, not pair. Image is the selected child page MAIN/landingImage asset.",
+        "image_status": "confirmed_child_page_MAIN_asset",
+        "image_method": "Exact page-to-ASIN-to-MAIN asset attribution; not human visual inspection. Browser runtime unavailable.",
+        "link_status": "identity_confirmed_from_cached_product_page; live_stock_unverified",
+        "checked_at": "2026-12-10T02:34:47.153219+00:00",
+        "checked_on": "2026-12-09",
+        "price_scope": "parent_product",
+        "price_observed_at": null,
+        "price_reason": "Unmodified historical price field in pinned parent-keyed metadata; no child-specific or live-price claim."
+      },
+      "B075WKS4D8": {
+        "detail_asin": "B075WKS4D8",
+        "expected_model": "984-000911",
+        "expected_color": null,
+        "expected_image_url": "https://m.media-amazon.com/images/I/81g-bmtf3cL._AC_SL1500_.jpg",
+        "display_image_url": "https://m.media-amazon.com/images/I/61S6Xq0k+UL._AC_SL1000_.jpg",
+        "source_url": "https://www.amazon.com/dp/B075WKS4D8",
+        "basis": "Pinned metadata model/title and observed review child agree with cached product detail page: Ultimate Ears MEGABLAST graphite model 984-000911. Image is the selected child page MAIN/landingImage asset.",
+        "image_status": "confirmed_child_page_MAIN_asset",
+        "image_method": "Exact page-to-ASIN-to-MAIN asset attribution; not human visual inspection. Browser runtime unavailable.",
+        "link_status": "identity_confirmed_from_cached_product_page; live_stock_unverified",
+        "checked_at": "2026-12-10T02:34:47.153219+00:00",
+        "checked_on": "2026-12-09",
+        "price_scope": "parent_product",
+        "price_observed_at": null,
+        "price_reason": "Unmodified historical price field in pinned parent-keyed metadata; no child-specific or live-price claim."
+      },
+      "B00IN2WJUG": {
+        "detail_asin": "B00IN2WJUG",
+        "expected_model": "HW-H450",
+        "expected_color": null,
+        "expected_image_url": "https://m.media-amazon.com/images/I/71ciktlQxzL._AC_SL1500_.jpg",
+        "display_image_url": "https://m.media-amazon.com/images/I/61vR2QaoBpL._AC_SL1500_.jpg",
+        "source_url": "https://www.amazon.com/dp/B00IN2WJUG",
+        "basis": "Pinned metadata model/title and observed review child agree with cached product detail page: Samsung HW-H450 2.1 soundbar system. Image is the selected child page MAIN/landingImage asset.",
+        "image_status": "confirmed_child_page_MAIN_asset",
+        "image_method": "Exact page-to-ASIN-to-MAIN asset attribution; not human visual inspection. Browser runtime unavailable.",
+        "link_status": "identity_confirmed_from_cached_product_page; live_stock_unverified",
+        "checked_at": "2026-12-10T02:34:47.153219+00:00",
+        "checked_on": "2026-12-09",
+        "price_scope": "parent_product",
+        "price_observed_at": null,
+        "price_reason": "Unmodified historical price field in pinned parent-keyed metadata; no child-specific or live-price claim."
+      },
+      "B08Y5LDGQB": {
+        "detail_asin": "B08Y5LDGQB",
+        "expected_model": "iMangoo-0488",
+        "expected_color": "White",
+        "expected_image_url": "https://m.media-amazon.com/images/I/61i2KAzvneL._AC_SL1500_.jpg",
+        "display_image_url": "https://m.media-amazon.com/images/I/61i2KAzvneL._AC_SL1500_.jpg",
+        "source_url": "https://www.amazon.com/dp/B08Y5LDGQB",
+        "basis": "Pinned metadata model/title and observed review child agree with cached product detail page: iMangoo-0488 white USB-C wired earbuds, page selected white variation. Image is the selected child page MAIN/landingImage asset.",
+        "image_status": "confirmed_child_page_MAIN_asset",
+        "image_method": "Exact page-to-ASIN-to-MAIN asset attribution; not human visual inspection. Browser runtime unavailable.",
+        "link_status": "identity_confirmed_from_cached_product_page; live_stock_unverified",
+        "checked_at": "2026-12-10T02:34:47.153219+00:00",
+        "checked_on": "2026-12-09",
+        "price_scope": "parent_product",
+        "price_observed_at": null,
+        "price_reason": "Unmodified historical price field in pinned parent-keyed metadata; no child-specific or live-price claim."
+      },
+      "B07S764D9V": {
+        "detail_asin": "B00E4LGTYC",
+        "expected_model": "RP-TCM125-A",
+        "expected_color": "Blue",
+        "expected_image_url": "https://m.media-amazon.com/images/I/51IjAqbVBrL._AC_SL1500_.jpg",
+        "display_image_url": "https://m.media-amazon.com/images/I/51YN9hll+OL._AC_SL1500_.jpg",
+        "source_url": "https://www.amazon.com/dp/B00E4LGTYC",
+        "basis": "Pinned metadata model/title and observed review child agree with cached product detail page: Panasonic RP-TCM125-A blue wired headset. Image is the selected child page MAIN/landingImage asset.",
+        "image_status": "confirmed_child_page_MAIN_asset",
+        "image_method": "Exact page-to-ASIN-to-MAIN asset attribution; not human visual inspection. Browser runtime unavailable.",
+        "link_status": "identity_confirmed_from_cached_product_page; live_stock_unverified",
+        "checked_at": "2026-12-10T02:34:47.153219+00:00",
+        "checked_on": "2026-12-09",
+        "price_scope": "parent_product",
+        "price_observed_at": null,
+        "price_reason": "Unmodified historical price field in pinned parent-keyed metadata; no child-specific or live-price claim."
+      }
+    },
+    "train_end_ms_exclusive": 1600042806133,
+    "valid_end_ms_exclusive": 1637537490252,
+    "scope": "electronics",
+    "parent_release_id": "a-electronics-20261209-v1"
+  },
+  "sources": {
+    "metadata": {
+      "source": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/meta_categories/meta_Electronics.jsonl",
+      "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+      "requested_bytes": 67108864,
+      "bytes": 67104395,
+      "rows": 18329,
+      "sha256": "100d39f2c334e558839ea9587551d9b2e46fa0bd965dc70f5262e465f5ea873d",
+      "content_range": "bytes 0-67108863/5246144134",
+      "seconds": 8.369329800014384,
+      "sampling": "bounded complete-record prefix, not representative",
+      "downloaded_utc": "2026-12-09T02:47:51Z"
+    },
+    "reviews": {
+      "source": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Electronics.jsonl",
+      "revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+      "requested_bytes": 536870912,
+      "bytes": 536870482,
+      "rows": 934934,
+      "sha256": "273b76a728fefd82db69f6b6b3b05cd19f31bf44e6716fe6eb1883497bdca0d2",
+      "content_range": "bytes 0-536870481 (assembled contiguous ranges)",
+      "seconds": 52.219357799971476,
+      "sampling": "bounded complete-record prefix extended at pinned revision; not representative",
+      "downloaded_utc": "2026-12-09T03:08:51Z"
+    }
+  },
+  "time_split": {
+    "train_end_ms_exclusive": 1600042806133,
+    "valid_end_ms_exclusive": 1637537490252,
+    "time_unit": "UTC milliseconds",
+    "intervals": {
+      "train": "timestamp_ms < train_end_ms_exclusive",
+      "valid": "train_end_ms_exclusive <= timestamp_ms < valid_end_ms_exclusive",
+      "test": "timestamp_ms >= valid_end_ms_exclusive"
+    },
+    "cold_selection_seed": 42,
+    "cold_fraction": 0.2,
+    "cold_selection": "hash threshold among training-window users only; exclude ALL listed users from ALS fitting",
+    "mapping_scope": "only non-cold training-window users/items; unknown held-out IDs intentionally absent",
+    "deduplication": "latest user-item within each time window; tie resolved by maximum stable raw-record hash",
+    "rows": {
+      "train": 690596,
+      "valid": 121351,
+      "test": 119104
+    },
+    "fit_rows": 552218,
+    "user_id_policy": "SHA256 of namespaced original ID; pseudonymous, not reversible mapping",
+    "boundary_origin": "explicit config"
+  },
+  "files": [
+    {
+      "path": "category_mapping.json",
+      "bytes": 2944,
+      "sha256": "9c4d6f3f15068335fc24522828aeeeed7b2b6bd3fe25a29f1dccd9e9c0118b9d"
+    },
+    {
+      "path": "evidence.parquet",
+      "bytes": 73514172,
+      "sha256": "fec87b211824600e3b9061adde728efb2c57f2f61995e5a8c695d48187d6ae33",
+      "records": 112990
+    },
+    {
+      "path": "products.parquet",
+      "bytes": 14857532,
+      "sha256": "34bf649e35fcf7aa014c1dcfe8bb70e7f59faac75d8c297cc37dab4f42caa47f",
+      "records": 18329
+    },
+    {
+      "path": "source.json",
+      "bytes": 1299,
+      "sha256": "17ffd77b0629a46cb5207c906d1aff6f3a78b11e90ce2c5aaf12ef2e506b217f"
+    }
+  ],
+  "tables": {
+    "products": {
+      "path": "products.parquet",
+      "records": 18329,
+      "schema": {
+        "fields": [
+          {
+            "metadata": {},
+            "name": "item_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "category",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "title",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "product_text",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "price_usd",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "detail_asin",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "image_url",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "product_url",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "attributes",
+            "nullable": true,
+            "type": {
+              "keyType": "string",
+              "type": "map",
+              "valueContainsNull": true,
+              "valueType": {
+                "fields": [
+                  {
+                    "metadata": {},
+                    "name": "value",
+                    "nullable": true,
+                    "type": "boolean"
+                  },
+                  {
+                    "metadata": {},
+                    "name": "source_field",
+                    "nullable": true,
+                    "type": "string"
+                  },
+                  {
+                    "metadata": {},
+                    "name": "source_text",
+                    "nullable": true,
+                    "type": "string"
+                  }
+                ],
+                "type": "struct"
+              }
+            }
+          }
+        ],
+        "type": "struct"
+      }
+    },
+    "evidence": {
+      "path": "evidence.parquet",
+      "records": 112990,
+      "schema": {
+        "fields": [
+          {
+            "metadata": {},
+            "name": "evidence_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "review_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "item_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "variant_asin",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "timestamp_ms",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "raw_text",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "start",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "end",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "quote",
+            "nullable": true,
+            "type": "string"
+          }
+        ],
+        "type": "struct"
+      }
+    }
+  }
+}

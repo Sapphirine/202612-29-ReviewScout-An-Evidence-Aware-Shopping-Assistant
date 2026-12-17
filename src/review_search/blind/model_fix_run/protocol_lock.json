@@ -1,0 +1,60 @@
+{
+  "seal_sha256": "623159fc58304087733bb77797bbe0e100a2715ca96ea6ef2eb7892564710860",
+  "before_sha256": "33fa3be9df9f747f094725af3ac83a330187a7c49c80676d88d499174caf4d3c",
+  "model_requirements": {
+    "Q04": "JBL E30",
+    "Q05": "HASR185A",
+    "Q06": "Xtrainerz",
+    "Q10": "KZ ZS10 Pro",
+    "Q11": "Galaxy Buds Pro",
+    "Q12": "W240TN",
+    "Q16": "Keluowan",
+    "Q17": "KBIN87KB",
+    "Q18": "99201",
+    "Q22": "38BN95C-W",
+    "Q23": "PD3205U",
+    "Q24": "EX3210U",
+    "Q28": "SAT-BK",
+    "Q29": "PDWR35WT",
+    "Q30": "Jamo 8.5CS",
+    "Q34": "WDBP6A0040BBK-WESE",
+    "Q35": "Gamerking",
+    "Q36": "WDBVBZ0120JCH-NESN",
+    "Q40": "C3000-100NAS",
+    "Q41": "Meshforce M3s",
+    "Q42": "GS724TS",
+    "Q46": "PowerShot D10",
+    "Q47": "Nikon D3200",
+    "Q48": "Nikon D800E"
+  },
+  "thresholds": {
+    "version": 1,
+    "cases": {
+      "scenario": 24,
+      "exact": 16,
+      "no_solution_or_uncertain": 8
+    },
+    "max_per_category": 12,
+    "min_categories": 4,
+    "arms": [
+      "lexical",
+      "review_semantic"
+    ],
+    "primary_min_absolute_gain": 0.05,
+    "paired_bootstrap_draws": 10000,
+    "paired_bootstrap_seed": 7,
+    "min_ci_lower_bound_exclusive": 0,
+    "max_treatment_hard_violations": 0,
+    "max_treatment_false_recommendations_on_verified_no_solution": 0,
+    "min_exact_case_gain": 0,
+    "max_citation_support_drop": 0.05,
+    "max_treatment_wrong_attribution": 0,
+    "max_extra_deep_candidates_per_arm": 2
+  },
+  "code_hashes": {
+    "model_fix_replay.py": "1d2c7b310bc1720cd39e8d8e6dac2f9569d355b1a8e4ec167696fcb1474c4e22",
+    "exact_rank.py": "3753cfd1a5e3def8e622ddc8fd6c731dc94c4b2fd2dced3f20317d664c0458fd",
+    "electronics.py": "1202d6231622f80851bc8263467a66af5f146bfeba1e9b770daeec9a274577eb",
+    "model_filter.py": "289478d4cfc616931f814240e5aec062c9e0d8e7af9224b37e12958410875b20"
+  }
+}

@@ -1,0 +1,2706 @@
+[
+  {
+    "case_id": "S01",
+    "aspect": "quiet_typing",
+    "arms": {
+      "lexical": [
+        {
+          "card": "542d9135c6d44ed1",
+          "citation": "1d5d13d901144d81",
+          "item": "B0BBDQRTWY",
+          "scores": {
+            "text": 1.0,
+            "review": 0.9682539682539683
+          }
+        },
+        {
+          "card": "f4b96f27753643f0",
+          "citation": "1f6447cd127b437d",
+          "item": "B0B913XQX7",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 0.9838709677419355
+          }
+        },
+        {
+          "card": "f8043e45f45e415b",
+          "citation": "9578df7cea384575",
+          "item": "B095C8FYJ8",
+          "scores": {
+            "text": 0.9682539682539683,
+            "review": 0.953125
+          }
+        }
+      ],
+      "gated_b3": [
+        {
+          "card": "806611c75116427e",
+          "citation": "f2072062532b4bc2",
+          "item": "B0BF98QY7S",
+          "scores": {
+            "text": 0.8591549295774648,
+            "review": 1.0,
+            "review_semantic": 1.0
+          }
+        },
+        {
+          "card": "542d9135c6d44ed1",
+          "citation": null,
+          "item": "B0BBDQRTWY",
+          "scores": {
+            "text": 1.0
+          }
+        },
+        {
+          "card": "854466afbb5549e3",
+          "citation": null,
+          "item": "B0BVC2KQJC",
+          "scores": {
+            "text": 0.9838709677419355
+          }
+        }
+      ],
+      "current_b3": [
+        {
+          "card": "542d9135c6d44ed1",
+          "citation": "5bac5ca56d9348c4",
+          "item": "B0BBDQRTWY",
+          "scores": {
+            "text": 1.0,
+            "review": 0.9682539682539683,
+            "review_semantic": 0.9838709677419355
+          }
+        },
+        {
+          "card": "f4b96f27753643f0",
+          "citation": "1f6447cd127b437d",
+          "item": "B0B913XQX7",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 0.9838709677419355,
+            "review_semantic": 1.0
+          }
+        },
+        {
+          "card": "f8043e45f45e415b",
+          "citation": "9578df7cea384575",
+          "item": "B095C8FYJ8",
+          "scores": {
+            "text": 0.9682539682539683,
+            "review": 0.953125,
+            "review_semantic": 0.9384615384615385
+          }
+        }
+      ]
+    },
+    "diagnostics": {
+      "lexical": {
+        "status": "ok",
+        "ranking_ms": 32.48570000141626,
+        "explanation": "I found 23 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "gated_b3": {
+        "status": "ok",
+        "ranking_ms": 83.90040000085719,
+        "explanation": "I found 23 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "current_b3": {
+        "status": "ok",
+        "ranking_ms": 48.39370000263443,
+        "explanation": "I found 23 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      }
+    }
+  },
+  {
+    "case_id": "S02",
+    "aspect": "quiet_typing",
+    "arms": {
+      "lexical": [
+        {
+          "card": "1f7704f6ab3f471d",
+          "citation": "5d4b3e25d4994f24",
+          "item": "B0BBDQRTWY",
+          "scores": {
+            "text": 1.0,
+            "review": 0.9384615384615385
+          }
+        },
+        {
+          "card": "6a8ba210fc4848ee",
+          "citation": "5c532b9a5c424435",
+          "item": "B09X983942",
+          "scores": {
+            "text": 0.9242424242424242,
+            "review": 1.0
+          }
+        },
+        {
+          "card": "72495379615646c0",
+          "citation": "1c102123c03a401f",
+          "item": "B0B913XQX7",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 0.953125
+          }
+        }
+      ],
+      "gated_b3": [
+        {
+          "card": "8fb1ee96f1094f6d",
+          "citation": "70c262b8ed524c53",
+          "item": "B0BF98QY7S",
+          "scores": {
+            "text": 0.8133333333333334,
+            "review": 1.0,
+            "review_semantic": 1.0
+          }
+        },
+        {
+          "card": "1f7704f6ab3f471d",
+          "citation": null,
+          "item": "B0BBDQRTWY",
+          "scores": {
+            "text": 1.0
+          }
+        },
+        {
+          "card": "53b1bd25f08f42e7",
+          "citation": null,
+          "item": "B0BVC2KQJC",
+          "scores": {
+            "text": 0.9838709677419355
+          }
+        }
+      ],
+      "current_b3": [
+        {
+          "card": "6a8ba210fc4848ee",
+          "citation": "5c532b9a5c424435",
+          "item": "B09X983942",
+          "scores": {
+            "text": 0.9242424242424242,
+            "review": 1.0,
+            "review_semantic": 0.9838709677419355
+          }
+        },
+        {
+          "card": "1f7704f6ab3f471d",
+          "citation": "1985e7c459bb4868",
+          "item": "B0BBDQRTWY",
+          "scores": {
+            "text": 1.0,
+            "review": 0.9384615384615385,
+            "review_semantic": 0.953125
+          }
+        },
+        {
+          "card": "72495379615646c0",
+          "citation": "1c102123c03a401f",
+          "item": "B0B913XQX7",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 0.953125,
+            "review_semantic": 1.0
+          }
+        }
+      ]
+    },
+    "diagnostics": {
+      "lexical": {
+        "status": "ok",
+        "ranking_ms": 31.287400001019705,
+        "explanation": "I found 30 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "gated_b3": {
+        "status": "ok",
+        "ranking_ms": 76.51700000133133,
+        "explanation": "I found 30 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "current_b3": {
+        "status": "ok",
+        "ranking_ms": 60.0408000027528,
+        "explanation": "I found 30 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      }
+    }
+  },
+  {
+    "case_id": "S03",
+    "aspect": "quiet_typing",
+    "arms": {
+      "lexical": [
+        {
+          "card": "5222723a79704d96",
+          "citation": "27beeb478e7f44f9",
+          "item": "B0BBDQRTWY",
+          "scores": {
+            "text": 1.0,
+            "review": 0.9242424242424242
+          }
+        },
+        {
+          "card": "d750ed392d244f7b",
+          "citation": "11eaf7eb80b34366",
+          "item": "B09X983942",
+          "scores": {
+            "text": 0.8840579710144928,
+            "review": 1.0
+          }
+        },
+        {
+          "card": "1ebaae804bb2451c",
+          "citation": "bbb2f49b1398485f",
+          "item": "B0BJ2VD62T",
+          "scores": {
+            "text": 0.9682539682539683,
+            "review": 0.9104477611940298
+          }
+        }
+      ],
+      "gated_b3": [
+        {
+          "card": "0ac81c033f864e42",
+          "citation": "27e0487afcf94967",
+          "item": "B0BF98QY7S",
+          "scores": {
+            "text": 0.7721518987341772,
+            "review": 1.0,
+            "review_semantic": 1.0
+          }
+        },
+        {
+          "card": "5222723a79704d96",
+          "citation": null,
+          "item": "B0BBDQRTWY",
+          "scores": {
+            "text": 1.0
+          }
+        },
+        {
+          "card": "15a59823e28a4a2b",
+          "citation": null,
+          "item": "B00SK0FOHG",
+          "scores": {
+            "text": 0.9838709677419355
+          }
+        }
+      ],
+      "current_b3": [
+        {
+          "card": "d750ed392d244f7b",
+          "citation": "11eaf7eb80b34366",
+          "item": "B09X983942",
+          "scores": {
+            "text": 0.8840579710144928,
+            "review": 1.0,
+            "review_semantic": 0.9838709677419355
+          }
+        },
+        {
+          "card": "5222723a79704d96",
+          "citation": "617c63bc4cfa4d25",
+          "item": "B0BBDQRTWY",
+          "scores": {
+            "text": 1.0,
+            "review": 0.9242424242424242,
+            "review_semantic": 0.9384615384615385
+          }
+        },
+        {
+          "card": "e9ce128e9ae4458f",
+          "citation": "76c525697c14448a",
+          "item": "B0B913XQX7",
+          "scores": {
+            "text": 0.8970588235294118,
+            "review": 0.9384615384615385,
+            "review_semantic": 1.0
+          }
+        }
+      ]
+    },
+    "diagnostics": {
+      "lexical": {
+        "status": "ok",
+        "ranking_ms": 32.175300002563745,
+        "explanation": "I found 42 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "gated_b3": {
+        "status": "ok",
+        "ranking_ms": 74.24869999522343,
+        "explanation": "I found 42 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "current_b3": {
+        "status": "ok",
+        "ranking_ms": 44.45989999658195,
+        "explanation": "I found 42 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      }
+    }
+  },
+  {
+    "case_id": "S04",
+    "aspect": "quiet_typing",
+    "arms": {
+      "current_b3": [
+        {
+          "card": "065d5405952b4e12",
+          "citation": "11e82ba3f63341a6",
+          "item": "B09X983942",
+          "scores": {
+            "text": 0.8591549295774648,
+            "review": 1.0,
+            "review_semantic": 0.9838709677419355
+          }
+        },
+        {
+          "card": "1af537032ecc483f",
+          "citation": "e98447208ee04ca5",
+          "item": "B0BBDQRTWY",
+          "scores": {
+            "text": 1.0,
+            "review": 0.9104477611940298,
+            "review_semantic": 0.9104477611940298
+          }
+        },
+        {
+          "card": "2325cd8a65fc4aa1",
+          "citation": "18e916cb5244415f",
+          "item": "B0BQYPFMBN",
+          "scores": {
+            "text": 0.9838709677419355,
+            "review": 0.8970588235294118,
+            "review_semantic": 0.9384615384615385
+          }
+        }
+      ],
+      "gated_b3": [
+        {
+          "card": "ed13bd0743a34135",
+          "citation": "37ce2840d25e43e2",
+          "item": "B0BF98QY7S",
+          "scores": {
+            "text": 0.7530864197530864,
+            "review": 1.0,
+            "review_semantic": 1.0
+          }
+        },
+        {
+          "card": "1af537032ecc483f",
+          "citation": null,
+          "item": "B0BBDQRTWY",
+          "scores": {
+            "text": 1.0
+          }
+        },
+        {
+          "card": "2325cd8a65fc4aa1",
+          "citation": null,
+          "item": "B0BQYPFMBN",
+          "scores": {
+            "text": 0.9838709677419355
+          }
+        }
+      ],
+      "lexical": [
+        {
+          "card": "1af537032ecc483f",
+          "citation": "0b4da444b4f2493f",
+          "item": "B0BBDQRTWY",
+          "scores": {
+            "text": 1.0,
+            "review": 0.9104477611940298
+          }
+        },
+        {
+          "card": "2325cd8a65fc4aa1",
+          "citation": "ef14a6ccdefe4e79",
+          "item": "B0BQYPFMBN",
+          "scores": {
+            "text": 0.9838709677419355,
+            "review": 0.8970588235294118
+          }
+        },
+        {
+          "card": "065d5405952b4e12",
+          "citation": "11e82ba3f63341a6",
+          "item": "B09X983942",
+          "scores": {
+            "text": 0.8591549295774648,
+            "review": 1.0
+          }
+        }
+      ]
+    },
+    "diagnostics": {
+      "current_b3": {
+        "status": "ok",
+        "ranking_ms": 46.32290000154171,
+        "explanation": "I found 45 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "gated_b3": {
+        "status": "ok",
+        "ranking_ms": 74.70540000213077,
+        "explanation": "I found 45 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "lexical": {
+        "status": "ok",
+        "ranking_ms": 31.565299999783747,
+        "explanation": "I found 45 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      }
+    }
+  },
+  {
+    "case_id": "S05",
+    "aspect": "quiet_typing",
+    "arms": {
+      "current_b3": [
+        {
+          "card": "2102d0edce4044d4",
+          "citation": "82cc359529ba4c15",
+          "item": "B075M92NQV",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 1.0,
+            "review_semantic": 0.9838709677419355
+          }
+        },
+        {
+          "card": "16ebffdaa9ad4a11",
+          "citation": "0979b023fe5440b0",
+          "item": "B0BBDQRTWY",
+          "scores": {
+            "text": 1.0,
+            "review": 0.8970588235294118,
+            "review_semantic": 0.8970588235294118
+          }
+        },
+        {
+          "card": "9928107998354474",
+          "citation": "29bebf265d1f4af8",
+          "item": "B0BQYPFMBN",
+          "scores": {
+            "text": 0.9838709677419355,
+            "review": 0.8840579710144928,
+            "review_semantic": 0.9242424242424242
+          }
+        }
+      ],
+      "gated_b3": [
+        {
+          "card": "2102d0edce4044d4",
+          "citation": "82cc359529ba4c15",
+          "item": "B075M92NQV",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 1.0,
+            "review_semantic": 1.0
+          }
+        },
+        {
+          "card": "f87b98cafbab4809",
+          "citation": "37377cd7b3ec4c98",
+          "item": "B0BF98QY7S",
+          "scores": {
+            "text": 0.7176470588235294,
+            "review": 0.9838709677419355,
+            "review_semantic": 0.9838709677419355
+          }
+        },
+        {
+          "card": "16ebffdaa9ad4a11",
+          "citation": null,
+          "item": "B0BBDQRTWY",
+          "scores": {
+            "text": 1.0
+          }
+        }
+      ],
+      "lexical": [
+        {
+          "card": "2102d0edce4044d4",
+          "citation": "42d2e08885be49b1",
+          "item": "B075M92NQV",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 1.0
+          }
+        },
+        {
+          "card": "16ebffdaa9ad4a11",
+          "citation": "42c7198d1c1945b0",
+          "item": "B0BBDQRTWY",
+          "scores": {
+            "text": 1.0,
+            "review": 0.8970588235294118
+          }
+        },
+        {
+          "card": "9928107998354474",
+          "citation": "f51cb741df624707",
+          "item": "B0BQYPFMBN",
+          "scores": {
+            "text": 0.9838709677419355,
+            "review": 0.8840579710144928
+          }
+        }
+      ]
+    },
+    "diagnostics": {
+      "current_b3": {
+        "status": "ok",
+        "ranking_ms": 45.62900000018999,
+        "explanation": "I found 51 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "gated_b3": {
+        "status": "ok",
+        "ranking_ms": 69.78360000357497,
+        "explanation": "I found 51 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "lexical": {
+        "status": "ok",
+        "ranking_ms": 28.923899997607805,
+        "explanation": "I found 51 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      }
+    }
+  },
+  {
+    "case_id": "S06",
+    "aspect": "quiet_typing",
+    "arms": {
+      "lexical": [
+        {
+          "card": "15ae053b10404d44",
+          "citation": "ccd1f940ed8a4748",
+          "item": "B075M92NQV",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 1.0
+          }
+        },
+        {
+          "card": "3e1c663badd94bf6",
+          "citation": "19779c397a4c40a1",
+          "item": "B0BBDQRTWY",
+          "scores": {
+            "text": 1.0,
+            "review": 0.8970588235294118
+          }
+        },
+        {
+          "card": "90ae1a19e2e24280",
+          "citation": "89e00bde7f1c4529",
+          "item": "B0BQYPFMBN",
+          "scores": {
+            "text": 0.9838709677419355,
+            "review": 0.8840579710144928
+          }
+        }
+      ],
+      "gated_b3": [
+        {
+          "card": "15ae053b10404d44",
+          "citation": "6d08e2e3332e49d0",
+          "item": "B075M92NQV",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 1.0,
+            "review_semantic": 1.0
+          }
+        },
+        {
+          "card": "4e228356b68a4a9d",
+          "citation": "668600013baa421a",
+          "item": "B0BF98QY7S",
+          "scores": {
+            "text": 0.7093023255813954,
+            "review": 0.9838709677419355,
+            "review_semantic": 0.9838709677419355
+          }
+        },
+        {
+          "card": "3e1c663badd94bf6",
+          "citation": null,
+          "item": "B0BBDQRTWY",
+          "scores": {
+            "text": 1.0
+          }
+        }
+      ],
+      "current_b3": [
+        {
+          "card": "15ae053b10404d44",
+          "citation": "6d08e2e3332e49d0",
+          "item": "B075M92NQV",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 1.0,
+            "review_semantic": 0.9838709677419355
+          }
+        },
+        {
+          "card": "3e1c663badd94bf6",
+          "citation": "881da1e8ffeb49ab",
+          "item": "B0BBDQRTWY",
+          "scores": {
+            "text": 1.0,
+            "review": 0.8970588235294118,
+            "review_semantic": 0.8970588235294118
+          }
+        },
+        {
+          "card": "90ae1a19e2e24280",
+          "citation": "dbd95d6bf28f4766",
+          "item": "B0BQYPFMBN",
+          "scores": {
+            "text": 0.9838709677419355,
+            "review": 0.8840579710144928,
+            "review_semantic": 0.9242424242424242
+          }
+        }
+      ]
+    },
+    "diagnostics": {
+      "lexical": {
+        "status": "ok",
+        "ranking_ms": 30.70070000103442,
+        "explanation": "I found 53 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "gated_b3": {
+        "status": "ok",
+        "ranking_ms": 73.83860000118148,
+        "explanation": "I found 53 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "current_b3": {
+        "status": "ok",
+        "ranking_ms": 47.011999995447695,
+        "explanation": "I found 53 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      }
+    }
+  },
+  {
+    "case_id": "S07",
+    "aspect": "quiet_typing",
+    "arms": {
+      "lexical": [
+        {
+          "card": "c6c25333aec3467e",
+          "citation": "cb8db2ce4a2c49b2",
+          "item": "B075M92NQV",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 1.0
+          }
+        },
+        {
+          "card": "1d668bd75af04861",
+          "citation": "ec18590f1e1242ef",
+          "item": "B0BBDQRTWY",
+          "scores": {
+            "text": 1.0,
+            "review": 0.8591549295774648
+          }
+        },
+        {
+          "card": "ef1b6db103cb41d7",
+          "citation": "cd60c972e4864edb",
+          "item": "B0BQYPFMBN",
+          "scores": {
+            "text": 0.9838709677419355,
+            "review": 0.8243243243243243
+          }
+        }
+      ],
+      "current_b3": [
+        {
+          "card": "c6c25333aec3467e",
+          "citation": "f9c8123601f845f2",
+          "item": "B075M92NQV",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 1.0,
+            "review_semantic": 0.953125
+          }
+        },
+        {
+          "card": "5ae00686ca6346c2",
+          "citation": "76e6f3de0ba34465",
+          "item": "B09X983942",
+          "scores": {
+            "text": 0.8133333333333334,
+            "review": 0.9682539682539683,
+            "review_semantic": 0.9384615384615385
+          }
+        },
+        {
+          "card": "1d668bd75af04861",
+          "citation": "075b523d2c9146a7",
+          "item": "B0BBDQRTWY",
+          "scores": {
+            "text": 1.0,
+            "review": 0.8591549295774648,
+            "review_semantic": 0.8472222222222222
+          }
+        }
+      ],
+      "gated_b3": [
+        {
+          "card": "c6c25333aec3467e",
+          "citation": "f9c8123601f845f2",
+          "item": "B075M92NQV",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 1.0,
+            "review_semantic": 0.9838709677419355
+          }
+        },
+        {
+          "card": "65d080654d1b4d36",
+          "citation": "dea528f0cbf74070",
+          "item": "B0BK7WCRHN",
+          "scores": {
+            "text": 0.8472222222222222,
+            "review": 0.9838709677419355,
+            "review_semantic": 0.9682539682539683
+          }
+        },
+        {
+          "card": "eed5b57412884359",
+          "citation": "368c194f37aa4874",
+          "item": "B0BWYJJLSF",
+          "scores": {
+            "text": 0.7261904761904762,
+            "review": 0.9682539682539683,
+            "review_semantic": 0.953125
+          }
+        }
+      ]
+    },
+    "diagnostics": {
+      "lexical": {
+        "status": "ok",
+        "ranking_ms": 30.89680000266526,
+        "explanation": "I found 68 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "current_b3": {
+        "status": "ok",
+        "ranking_ms": 49.83300000458257,
+        "explanation": "I found 68 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "gated_b3": {
+        "status": "ok",
+        "ranking_ms": 81.6008999972837,
+        "explanation": "I found 68 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      }
+    }
+  },
+  {
+    "case_id": "S08",
+    "aspect": "quiet_typing",
+    "arms": {
+      "current_b3": [
+        {
+          "card": "d2ea1145edf0465d",
+          "citation": "cfe85abe84054d28",
+          "item": "B075M92NQV",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 1.0,
+            "review_semantic": 0.953125
+          }
+        },
+        {
+          "card": "71b6976d13bf4384",
+          "citation": "a62ba35ab7894cbb",
+          "item": "B09X983942",
+          "scores": {
+            "text": 0.8133333333333334,
+            "review": 0.9682539682539683,
+            "review_semantic": 0.9384615384615385
+          }
+        },
+        {
+          "card": "264d3c9097ef416b",
+          "citation": "729c67ee7c2f47ca",
+          "item": "B0BK7WCRHN",
+          "scores": {
+            "text": 0.8472222222222222,
+            "review": 0.8714285714285714,
+            "review_semantic": 0.9838709677419355
+          }
+        }
+      ],
+      "gated_b3": [
+        {
+          "card": "d2ea1145edf0465d",
+          "citation": "cfe85abe84054d28",
+          "item": "B075M92NQV",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 1.0,
+            "review_semantic": 0.9838709677419355
+          }
+        },
+        {
+          "card": "264d3c9097ef416b",
+          "citation": "f2af3153f9e9454e",
+          "item": "B0BK7WCRHN",
+          "scores": {
+            "text": 0.8472222222222222,
+            "review": 0.9838709677419355,
+            "review_semantic": 0.9682539682539683
+          }
+        },
+        {
+          "card": "9548337a59aa45b3",
+          "citation": "668265f453034506",
+          "item": "B0BWYJJLSF",
+          "scores": {
+            "text": 0.7261904761904762,
+            "review": 0.9682539682539683,
+            "review_semantic": 0.953125
+          }
+        }
+      ],
+      "lexical": [
+        {
+          "card": "d2ea1145edf0465d",
+          "citation": "d0850c19e24840bb",
+          "item": "B075M92NQV",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 1.0
+          }
+        },
+        {
+          "card": "f90b67a8737547e4",
+          "citation": "202c99af175841ef",
+          "item": "B0BBDQRTWY",
+          "scores": {
+            "text": 1.0,
+            "review": 0.8591549295774648
+          }
+        },
+        {
+          "card": "32d67a3768a743a0",
+          "citation": "8ac07304e9e74b7d",
+          "item": "B0BQYPFMBN",
+          "scores": {
+            "text": 0.9838709677419355,
+            "review": 0.8133333333333334
+          }
+        }
+      ]
+    },
+    "diagnostics": {
+      "current_b3": {
+        "status": "ok",
+        "ranking_ms": 48.224099999060854,
+        "explanation": "I found 72 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "gated_b3": {
+        "status": "ok",
+        "ranking_ms": 72.09159999911208,
+        "explanation": "I found 72 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "lexical": {
+        "status": "ok",
+        "ranking_ms": 30.196899999282323,
+        "explanation": "I found 72 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      }
+    }
+  },
+  {
+    "case_id": "S09",
+    "aspect": "quiet_typing",
+    "arms": {
+      "current_b3": [
+        {
+          "card": "40dc3106025e483b",
+          "citation": "32e7377edfc64688",
+          "item": "B075M92NQV",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 1.0,
+            "review_semantic": 0.953125
+          }
+        },
+        {
+          "card": "b653f3ba69834bf0",
+          "citation": "3b5333e0102944bd",
+          "item": "B09X983942",
+          "scores": {
+            "text": 0.8133333333333334,
+            "review": 0.9682539682539683,
+            "review_semantic": 0.9384615384615385
+          }
+        },
+        {
+          "card": "ca8bc44d5f304a4b",
+          "citation": "b323b39b96e54028",
+          "item": "B0BK7WCRHN",
+          "scores": {
+            "text": 0.8472222222222222,
+            "review": 0.8714285714285714,
+            "review_semantic": 0.9838709677419355
+          }
+        }
+      ],
+      "lexical": [
+        {
+          "card": "40dc3106025e483b",
+          "citation": "09881db894c346e7",
+          "item": "B075M92NQV",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 1.0
+          }
+        },
+        {
+          "card": "8e2c46f8e8ae493e",
+          "citation": "2091e2fc22bb4754",
+          "item": "B0BBDQRTWY",
+          "scores": {
+            "text": 1.0,
+            "review": 0.8591549295774648
+          }
+        },
+        {
+          "card": "127af614db0d4e09",
+          "citation": "6a34d1691def403f",
+          "item": "B0BQYPFMBN",
+          "scores": {
+            "text": 0.9838709677419355,
+            "review": 0.8133333333333334
+          }
+        }
+      ],
+      "gated_b3": [
+        {
+          "card": "40dc3106025e483b",
+          "citation": "32e7377edfc64688",
+          "item": "B075M92NQV",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 1.0,
+            "review_semantic": 0.9838709677419355
+          }
+        },
+        {
+          "card": "ca8bc44d5f304a4b",
+          "citation": "0e31a1d413324009",
+          "item": "B0BK7WCRHN",
+          "scores": {
+            "text": 0.8472222222222222,
+            "review": 0.9838709677419355,
+            "review_semantic": 0.9682539682539683
+          }
+        },
+        {
+          "card": "505e9db406264cf1",
+          "citation": "ce1fa356dbf84df4",
+          "item": "B0BWYJJLSF",
+          "scores": {
+            "text": 0.7261904761904762,
+            "review": 0.9682539682539683,
+            "review_semantic": 0.953125
+          }
+        }
+      ]
+    },
+    "diagnostics": {
+      "current_b3": {
+        "status": "ok",
+        "ranking_ms": 56.019499999820255,
+        "explanation": "I found 72 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "lexical": {
+        "status": "ok",
+        "ranking_ms": 27.881100002559833,
+        "explanation": "I found 72 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "gated_b3": {
+        "status": "ok",
+        "ranking_ms": 75.69469999725698,
+        "explanation": "I found 72 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      }
+    }
+  },
+  {
+    "case_id": "S10",
+    "aspect": "quiet_typing",
+    "arms": {
+      "current_b3": [
+        {
+          "card": "49f36be8bb794d21",
+          "citation": "df5920808e564baf",
+          "item": "B075M92NQV",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 1.0,
+            "review_semantic": 0.953125
+          }
+        },
+        {
+          "card": "6e011f42b7374b21",
+          "citation": "7217bd2e6e284aa2",
+          "item": "B0BK7WCRHN",
+          "scores": {
+            "text": 0.8472222222222222,
+            "review": 0.8714285714285714,
+            "review_semantic": 0.9838709677419355
+          }
+        },
+        {
+          "card": "a4cd15c0e7f14d2a",
+          "citation": "661204fa292e4f4e",
+          "item": "B09X983942",
+          "scores": {
+            "text": 0.7922077922077922,
+            "review": 0.9682539682539683,
+            "review_semantic": 0.9384615384615385
+          }
+        }
+      ],
+      "lexical": [
+        {
+          "card": "49f36be8bb794d21",
+          "citation": "676929d62c8649bf",
+          "item": "B075M92NQV",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 1.0
+          }
+        },
+        {
+          "card": "f0be41fecfa041ef",
+          "citation": "fb7dce1839d44b43",
+          "item": "B0BBDQRTWY",
+          "scores": {
+            "text": 1.0,
+            "review": 0.8591549295774648
+          }
+        },
+        {
+          "card": "2cfb7cabc8db4a8f",
+          "citation": "a6a979af782042ac",
+          "item": "B0BQYPFMBN",
+          "scores": {
+            "text": 0.9838709677419355,
+            "review": 0.8026315789473685
+          }
+        }
+      ],
+      "gated_b3": [
+        {
+          "card": "49f36be8bb794d21",
+          "citation": "df5920808e564baf",
+          "item": "B075M92NQV",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 1.0,
+            "review_semantic": 0.9838709677419355
+          }
+        },
+        {
+          "card": "6e011f42b7374b21",
+          "citation": "4128f29e765a40bc",
+          "item": "B0BK7WCRHN",
+          "scores": {
+            "text": 0.8472222222222222,
+            "review": 0.9838709677419355,
+            "review_semantic": 0.9682539682539683
+          }
+        },
+        {
+          "card": "5cf79c25a48a40b9",
+          "citation": "d8c990bcd5e247c8",
+          "item": "B0BWYJJLSF",
+          "scores": {
+            "text": 0.7011494252873564,
+            "review": 0.9682539682539683,
+            "review_semantic": 0.953125
+          }
+        }
+      ]
+    },
+    "diagnostics": {
+      "current_b3": {
+        "status": "ok",
+        "ranking_ms": 48.9674999989802,
+        "explanation": "I found 75 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "lexical": {
+        "status": "ok",
+        "ranking_ms": 32.79189999739174,
+        "explanation": "I found 75 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "gated_b3": {
+        "status": "ok",
+        "ranking_ms": 79.39970000006724,
+        "explanation": "I found 75 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      }
+    }
+  },
+  {
+    "case_id": "S11",
+    "aspect": "quiet_typing",
+    "arms": {
+      "gated_b3": [
+        {
+          "card": "f25383318db6473a",
+          "citation": "e9160ecafc6840b9",
+          "item": "B075M92NQV",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 1.0,
+            "review_semantic": 0.9838709677419355
+          }
+        },
+        {
+          "card": "fb4705cdbc5744ba",
+          "citation": "d756a7aaaf3f43f7",
+          "item": "B0BK7WCRHN",
+          "scores": {
+            "text": 0.8472222222222222,
+            "review": 0.9838709677419355,
+            "review_semantic": 0.9682539682539683
+          }
+        },
+        {
+          "card": "0245064c0d1a4cbd",
+          "citation": "0193c3033e63499c",
+          "item": "B0BWYJJLSF",
+          "scores": {
+            "text": 0.6931818181818182,
+            "review": 0.9682539682539683,
+            "review_semantic": 0.953125
+          }
+        }
+      ],
+      "current_b3": [
+        {
+          "card": "f25383318db6473a",
+          "citation": "e9160ecafc6840b9",
+          "item": "B075M92NQV",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 1.0,
+            "review_semantic": 0.953125
+          }
+        },
+        {
+          "card": "fb4705cdbc5744ba",
+          "citation": "831c8c1c544a4d74",
+          "item": "B0BK7WCRHN",
+          "scores": {
+            "text": 0.8472222222222222,
+            "review": 0.8714285714285714,
+            "review_semantic": 0.9838709677419355
+          }
+        },
+        {
+          "card": "2e21e9185fcc4b4f",
+          "citation": "c7c1a712bff54ed6",
+          "item": "B09X983942",
+          "scores": {
+            "text": 0.7922077922077922,
+            "review": 0.9682539682539683,
+            "review_semantic": 0.9242424242424242
+          }
+        }
+      ],
+      "lexical": [
+        {
+          "card": "f25383318db6473a",
+          "citation": "b617afb4b9954344",
+          "item": "B075M92NQV",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 1.0
+          }
+        },
+        {
+          "card": "35044930674548ae",
+          "citation": "6a3205479ccb461a",
+          "item": "B0BBDQRTWY",
+          "scores": {
+            "text": 1.0,
+            "review": 0.8591549295774648
+          }
+        },
+        {
+          "card": "986d958f9d7a492a",
+          "citation": "228768d0f7144a08",
+          "item": "B0BQYPFMBN",
+          "scores": {
+            "text": 0.9838709677419355,
+            "review": 0.7922077922077922
+          }
+        }
+      ]
+    },
+    "diagnostics": {
+      "gated_b3": {
+        "status": "ok",
+        "ranking_ms": 73.23850000102539,
+        "explanation": "I found 76 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "current_b3": {
+        "status": "ok",
+        "ranking_ms": 46.985100001620594,
+        "explanation": "I found 76 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "lexical": {
+        "status": "ok",
+        "ranking_ms": 30.58500000042841,
+        "explanation": "I found 76 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      }
+    }
+  },
+  {
+    "case_id": "S12",
+    "aspect": "quiet_typing",
+    "arms": {
+      "current_b3": [
+        {
+          "card": "ba261a909099431f",
+          "citation": "6ef1f3719efd4def",
+          "item": "B075M92NQV",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 1.0,
+            "review_semantic": 0.953125
+          }
+        },
+        {
+          "card": "7d4d1fc9696f49bc",
+          "citation": "466f566adb5c4bb8",
+          "item": "B0BK7WCRHN",
+          "scores": {
+            "text": 0.8472222222222222,
+            "review": 0.8714285714285714,
+            "review_semantic": 0.9838709677419355
+          }
+        },
+        {
+          "card": "9f010437122945dc",
+          "citation": "148dec81d2624e75",
+          "item": "B09X983942",
+          "scores": {
+            "text": 0.7922077922077922,
+            "review": 0.9682539682539683,
+            "review_semantic": 0.9242424242424242
+          }
+        }
+      ],
+      "gated_b3": [
+        {
+          "card": "ba261a909099431f",
+          "citation": "6ef1f3719efd4def",
+          "item": "B075M92NQV",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 1.0,
+            "review_semantic": 0.9838709677419355
+          }
+        },
+        {
+          "card": "7d4d1fc9696f49bc",
+          "citation": "f5536a18594c431c",
+          "item": "B0BK7WCRHN",
+          "scores": {
+            "text": 0.8472222222222222,
+            "review": 0.9838709677419355,
+            "review_semantic": 0.9682539682539683
+          }
+        },
+        {
+          "card": "473c8dc004c94af1",
+          "citation": "c0cf3543dacc47c3",
+          "item": "B0BWYJJLSF",
+          "scores": {
+            "text": 0.6931818181818182,
+            "review": 0.9682539682539683,
+            "review_semantic": 0.953125
+          }
+        }
+      ],
+      "lexical": [
+        {
+          "card": "ba261a909099431f",
+          "citation": "ede4788979b2425d",
+          "item": "B075M92NQV",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 1.0
+          }
+        },
+        {
+          "card": "3655c2bd1701416c",
+          "citation": "ef9e16991b0d4b6c",
+          "item": "B0BBDQRTWY",
+          "scores": {
+            "text": 1.0,
+            "review": 0.8591549295774648
+          }
+        },
+        {
+          "card": "db32ea34a586481b",
+          "citation": "8479dda008c74ad4",
+          "item": "B0BQYPFMBN",
+          "scores": {
+            "text": 0.9838709677419355,
+            "review": 0.7922077922077922
+          }
+        }
+      ]
+    },
+    "diagnostics": {
+      "current_b3": {
+        "status": "ok",
+        "ranking_ms": 50.30889999761712,
+        "explanation": "I found 78 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "gated_b3": {
+        "status": "ok",
+        "ranking_ms": 70.44789999781642,
+        "explanation": "I found 78 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "lexical": {
+        "status": "ok",
+        "ranking_ms": 30.080100004852284,
+        "explanation": "I found 78 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      }
+    }
+  },
+  {
+    "case_id": "S13",
+    "aspect": "call_microphone",
+    "arms": {
+      "gated_b3": [
+        {
+          "card": "d6e90b3a6e894bf6",
+          "citation": null,
+          "item": "B09H41CDM8",
+          "scores": {
+            "text": 1.0
+          }
+        },
+        {
+          "card": "45067cb293a4492e",
+          "citation": null,
+          "item": "B0BL78QGLK",
+          "scores": {
+            "text": 0.9838709677419355
+          }
+        },
+        {
+          "card": "5763c92742bc42a5",
+          "citation": null,
+          "item": "B00M95KNJW",
+          "scores": {
+            "text": 0.9682539682539683
+          }
+        }
+      ],
+      "lexical": [
+        {
+          "card": "45067cb293a4492e",
+          "citation": "3b42525cae5a4774",
+          "item": "B0BL78QGLK",
+          "scores": {
+            "text": 0.9838709677419355,
+            "review": 0.9838709677419355
+          }
+        },
+        {
+          "card": "fd0abf53d8994878",
+          "citation": "e4b98d9b54bc4332",
+          "item": "B09WTY86N6",
+          "scores": {
+            "text": 0.9242424242424242,
+            "review": 1.0
+          }
+        },
+        {
+          "card": "554e88a7aef745a1",
+          "citation": "19707961a89540a7",
+          "item": "B082T33642",
+          "scores": {
+            "text": 0.8970588235294118,
+            "review": 0.953125
+          }
+        }
+      ],
+      "current_b3": [
+        {
+          "card": "45067cb293a4492e",
+          "citation": "59c45e9afcb643f9",
+          "item": "B0BL78QGLK",
+          "scores": {
+            "text": 0.9838709677419355,
+            "review": 0.9838709677419355,
+            "review_semantic": 1.0
+          }
+        },
+        {
+          "card": "fd0abf53d8994878",
+          "citation": "b44fceb473304c62",
+          "item": "B09WTY86N6",
+          "scores": {
+            "text": 0.9242424242424242,
+            "review": 1.0,
+            "review_semantic": 0.953125
+          }
+        },
+        {
+          "card": "554e88a7aef745a1",
+          "citation": "19707961a89540a7",
+          "item": "B082T33642",
+          "scores": {
+            "text": 0.8970588235294118,
+            "review": 0.953125,
+            "review_semantic": 0.9682539682539683
+          }
+        }
+      ]
+    },
+    "diagnostics": {
+      "gated_b3": {
+        "status": "ok",
+        "ranking_ms": 84.77579999453155,
+        "explanation": "I found 18 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified. I did not find review evidence confirming clear microphone pickup on calls for these products."
+      },
+      "lexical": {
+        "status": "ok",
+        "ranking_ms": 31.672699995397124,
+        "explanation": "I found 18 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "current_b3": {
+        "status": "ok",
+        "ranking_ms": 48.56909999944037,
+        "explanation": "I found 18 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      }
+    }
+  },
+  {
+    "case_id": "S14",
+    "aspect": "call_microphone",
+    "arms": {
+      "lexical": [
+        {
+          "card": "d9d17f122fee4136",
+          "citation": "4c7b6dea06cf4be5",
+          "item": "B094ZNRZMD",
+          "scores": {
+            "text": 0.9682539682539683,
+            "review": 1.0
+          }
+        },
+        {
+          "card": "ec9abeae07a74d50",
+          "citation": "3edf01eb9a57421f",
+          "item": "B0BL78QGLK",
+          "scores": {
+            "text": 0.953125,
+            "review": 0.9682539682539683
+          }
+        },
+        {
+          "card": "27489deac8504950",
+          "citation": "5b278fb5c2e445b5",
+          "item": "B09339W2T2",
+          "scores": {
+            "text": 0.9838709677419355,
+            "review": 0.8970588235294118
+          }
+        }
+      ],
+      "current_b3": [
+        {
+          "card": "d9d17f122fee4136",
+          "citation": "2a80c513855f4693",
+          "item": "B094ZNRZMD",
+          "scores": {
+            "text": 0.9682539682539683,
+            "review": 1.0,
+            "review_semantic": 0.9838709677419355
+          }
+        },
+        {
+          "card": "ec9abeae07a74d50",
+          "citation": "dcd8912712b447ac",
+          "item": "B0BL78QGLK",
+          "scores": {
+            "text": 0.953125,
+            "review": 0.9682539682539683,
+            "review_semantic": 1.0
+          }
+        },
+        {
+          "card": "19b08b5a478e47ca",
+          "citation": "755821c2ae094014",
+          "item": "B09WTY86N6",
+          "scores": {
+            "text": 0.8840579710144928,
+            "review": 0.9838709677419355,
+            "review_semantic": 0.9242424242424242
+          }
+        }
+      ],
+      "gated_b3": [
+        {
+          "card": "9032ce7bee914e3d",
+          "citation": null,
+          "item": "B09H41CDM8",
+          "scores": {
+            "text": 1.0
+          }
+        },
+        {
+          "card": "27489deac8504950",
+          "citation": null,
+          "item": "B09339W2T2",
+          "scores": {
+            "text": 0.9838709677419355
+          }
+        },
+        {
+          "card": "d9d17f122fee4136",
+          "citation": null,
+          "item": "B094ZNRZMD",
+          "scores": {
+            "text": 0.9682539682539683
+          }
+        }
+      ]
+    },
+    "diagnostics": {
+      "lexical": {
+        "status": "ok",
+        "ranking_ms": 30.870999995386228,
+        "explanation": "I found 22 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "current_b3": {
+        "status": "ok",
+        "ranking_ms": 55.799499998101965,
+        "explanation": "I found 22 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "gated_b3": {
+        "status": "ok",
+        "ranking_ms": 76.76930000161519,
+        "explanation": "I found 22 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified. I did not find review evidence confirming clear microphone pickup on calls for these products."
+      }
+    }
+  },
+  {
+    "case_id": "S15",
+    "aspect": "call_microphone",
+    "arms": {
+      "gated_b3": [
+        {
+          "card": "31357e7b5d7e4e42",
+          "citation": null,
+          "item": "B09H41CDM8",
+          "scores": {
+            "text": 1.0
+          }
+        },
+        {
+          "card": "b2baa03c553c45d7",
+          "citation": null,
+          "item": "B09339W2T2",
+          "scores": {
+            "text": 0.9838709677419355
+          }
+        },
+        {
+          "card": "ac9c0090b29d4fb1",
+          "citation": null,
+          "item": "B0BB5B1H73",
+          "scores": {
+            "text": 0.9682539682539683
+          }
+        }
+      ],
+      "lexical": [
+        {
+          "card": "e33bca189f3f4ac1",
+          "citation": "627096eb9bfd4b23",
+          "item": "B094ZNRZMD",
+          "scores": {
+            "text": 0.953125,
+            "review": 1.0
+          }
+        },
+        {
+          "card": "ac9c0090b29d4fb1",
+          "citation": "d6d2c49b2c05450e",
+          "item": "B0BB5B1H73",
+          "scores": {
+            "text": 0.9682539682539683,
+            "review": 0.9838709677419355
+          }
+        },
+        {
+          "card": "3ca81d1e4fdb4464",
+          "citation": "036611ea8b524ab0",
+          "item": "B0BL78QGLK",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 0.953125
+          }
+        }
+      ],
+      "current_b3": [
+        {
+          "card": "e33bca189f3f4ac1",
+          "citation": "6a0dc16381624b0c",
+          "item": "B094ZNRZMD",
+          "scores": {
+            "text": 0.953125,
+            "review": 1.0,
+            "review_semantic": 0.9838709677419355
+          }
+        },
+        {
+          "card": "ac9c0090b29d4fb1",
+          "citation": "d6d2c49b2c05450e",
+          "item": "B0BB5B1H73",
+          "scores": {
+            "text": 0.9682539682539683,
+            "review": 0.9838709677419355,
+            "review_semantic": 0.9682539682539683
+          }
+        },
+        {
+          "card": "3ca81d1e4fdb4464",
+          "citation": "1348fab23122424a",
+          "item": "B0BL78QGLK",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 0.953125,
+            "review_semantic": 1.0
+          }
+        }
+      ]
+    },
+    "diagnostics": {
+      "gated_b3": {
+        "status": "ok",
+        "ranking_ms": 76.75300000119023,
+        "explanation": "I found 28 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified. I did not find review evidence confirming clear microphone pickup on calls for these products."
+      },
+      "lexical": {
+        "status": "ok",
+        "ranking_ms": 31.270300001779106,
+        "explanation": "I found 28 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "current_b3": {
+        "status": "ok",
+        "ranking_ms": 45.32560000370722,
+        "explanation": "I found 28 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      }
+    }
+  },
+  {
+    "case_id": "S16",
+    "aspect": "call_microphone",
+    "arms": {
+      "current_b3": [
+        {
+          "card": "03001d6884334dda",
+          "citation": "566dda0169b84722",
+          "item": "B094ZNRZMD",
+          "scores": {
+            "text": 0.953125,
+            "review": 1.0,
+            "review_semantic": 0.9838709677419355
+          }
+        },
+        {
+          "card": "52d73b40b9ac474a",
+          "citation": "5cc78bf1abff45c7",
+          "item": "B0BB5B1H73",
+          "scores": {
+            "text": 0.9682539682539683,
+            "review": 0.9838709677419355,
+            "review_semantic": 0.9682539682539683
+          }
+        },
+        {
+          "card": "8abf0634b2784d2b",
+          "citation": "1b92057ca4694787",
+          "item": "B0BL78QGLK",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 0.953125,
+            "review_semantic": 1.0
+          }
+        }
+      ],
+      "lexical": [
+        {
+          "card": "03001d6884334dda",
+          "citation": "5bb8b050419e4ba1",
+          "item": "B094ZNRZMD",
+          "scores": {
+            "text": 0.953125,
+            "review": 1.0
+          }
+        },
+        {
+          "card": "52d73b40b9ac474a",
+          "citation": "5cc78bf1abff45c7",
+          "item": "B0BB5B1H73",
+          "scores": {
+            "text": 0.9682539682539683,
+            "review": 0.9838709677419355
+          }
+        },
+        {
+          "card": "8abf0634b2784d2b",
+          "citation": "0fb76892c2164b82",
+          "item": "B0BL78QGLK",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 0.953125
+          }
+        }
+      ],
+      "gated_b3": [
+        {
+          "card": "ad17877f424a44d9",
+          "citation": null,
+          "item": "B09H41CDM8",
+          "scores": {
+            "text": 1.0
+          }
+        },
+        {
+          "card": "30bcb48a3cad4fa6",
+          "citation": null,
+          "item": "B09339W2T2",
+          "scores": {
+            "text": 0.9838709677419355
+          }
+        },
+        {
+          "card": "52d73b40b9ac474a",
+          "citation": null,
+          "item": "B0BB5B1H73",
+          "scores": {
+            "text": 0.9682539682539683
+          }
+        }
+      ]
+    },
+    "diagnostics": {
+      "current_b3": {
+        "status": "ok",
+        "ranking_ms": 44.80590000457596,
+        "explanation": "I found 30 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "lexical": {
+        "status": "ok",
+        "ranking_ms": 35.95099999802187,
+        "explanation": "I found 30 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "gated_b3": {
+        "status": "ok",
+        "ranking_ms": 74.88379999995232,
+        "explanation": "I found 30 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified. I did not find review evidence confirming clear microphone pickup on calls for these products."
+      }
+    }
+  },
+  {
+    "case_id": "S17",
+    "aspect": "call_microphone",
+    "arms": {
+      "lexical": [
+        {
+          "card": "ece72d53c3a54be4",
+          "citation": "55e6f5645a0a463e",
+          "item": "B094ZNRZMD",
+          "scores": {
+            "text": 0.9104477611940298,
+            "review": 1.0
+          }
+        },
+        {
+          "card": "a08d4cfd8aaa4a16",
+          "citation": "c8f67296b56e4fbf",
+          "item": "B0BB5B1H73",
+          "scores": {
+            "text": 0.9242424242424242,
+            "review": 0.9682539682539683
+          }
+        },
+        {
+          "card": "0448a36392fb44f8",
+          "citation": "d07e7d24ac3a49a6",
+          "item": "B099WJ982B",
+          "scores": {
+            "text": 0.9838709677419355,
+            "review": 0.8840579710144928
+          }
+        }
+      ],
+      "current_b3": [
+        {
+          "card": "ece72d53c3a54be4",
+          "citation": "a5546205cae44dcc",
+          "item": "B094ZNRZMD",
+          "scores": {
+            "text": 0.9104477611940298,
+            "review": 1.0,
+            "review_semantic": 0.9838709677419355
+          }
+        },
+        {
+          "card": "a08d4cfd8aaa4a16",
+          "citation": "c8f67296b56e4fbf",
+          "item": "B0BB5B1H73",
+          "scores": {
+            "text": 0.9242424242424242,
+            "review": 0.9682539682539683,
+            "review_semantic": 0.953125
+          }
+        },
+        {
+          "card": "a420fb3d9a4d42a5",
+          "citation": "6f9d98472fba4e8b",
+          "item": "B0BL78QGLK",
+          "scores": {
+            "text": 0.8970588235294118,
+            "review": 0.9384615384615385,
+            "review_semantic": 1.0
+          }
+        }
+      ],
+      "gated_b3": [
+        {
+          "card": "7612c1aa88ef47d0",
+          "citation": null,
+          "item": "B07XFDNQ98",
+          "scores": {
+            "text": 1.0
+          }
+        },
+        {
+          "card": "0448a36392fb44f8",
+          "citation": null,
+          "item": "B099WJ982B",
+          "scores": {
+            "text": 0.9838709677419355
+          }
+        },
+        {
+          "card": "0365af32c88f49d3",
+          "citation": null,
+          "item": "B09H41CDM8",
+          "scores": {
+            "text": 0.9682539682539683
+          }
+        }
+      ]
+    },
+    "diagnostics": {
+      "lexical": {
+        "status": "ok",
+        "ranking_ms": 29.45680000266293,
+        "explanation": "I found 43 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "current_b3": {
+        "status": "ok",
+        "ranking_ms": 48.588999998173676,
+        "explanation": "I found 43 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "gated_b3": {
+        "status": "ok",
+        "ranking_ms": 84.16480000596493,
+        "explanation": "I found 43 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified. I did not find review evidence confirming clear microphone pickup on calls for these products."
+      }
+    }
+  },
+  {
+    "case_id": "S18",
+    "aspect": "call_microphone",
+    "arms": {
+      "current_b3": [
+        {
+          "card": "bd600d370abd47c3",
+          "citation": "b02e340d80a24cdb",
+          "item": "B094ZNRZMD",
+          "scores": {
+            "text": 0.8970588235294118,
+            "review": 1.0,
+            "review_semantic": 0.9838709677419355
+          }
+        },
+        {
+          "card": "509f81cdd9004ac0",
+          "citation": "b7d021454259458a",
+          "item": "B0BL78QGLK",
+          "scores": {
+            "text": 0.8840579710144928,
+            "review": 0.9384615384615385,
+            "review_semantic": 1.0
+          }
+        },
+        {
+          "card": "6b536138068043cc",
+          "citation": "99258989d70a4d37",
+          "item": "B0BB5B1H73",
+          "scores": {
+            "text": 0.9104477611940298,
+            "review": 0.9682539682539683,
+            "review_semantic": 0.9384615384615385
+          }
+        }
+      ],
+      "gated_b3": [
+        {
+          "card": "967f8b2ee3014977",
+          "citation": null,
+          "item": "B07XFDNQ98",
+          "scores": {
+            "text": 1.0
+          }
+        },
+        {
+          "card": "b2cafbae3a8a4805",
+          "citation": null,
+          "item": "B099WJ982B",
+          "scores": {
+            "text": 0.9838709677419355
+          }
+        },
+        {
+          "card": "a7754db8ef26446f",
+          "citation": null,
+          "item": "B09H41CDM8",
+          "scores": {
+            "text": 0.9682539682539683
+          }
+        }
+      ],
+      "lexical": [
+        {
+          "card": "bd600d370abd47c3",
+          "citation": "8e6904e1b9134385",
+          "item": "B094ZNRZMD",
+          "scores": {
+            "text": 0.8970588235294118,
+            "review": 1.0
+          }
+        },
+        {
+          "card": "6b536138068043cc",
+          "citation": "99258989d70a4d37",
+          "item": "B0BB5B1H73",
+          "scores": {
+            "text": 0.9104477611940298,
+            "review": 0.9682539682539683
+          }
+        },
+        {
+          "card": "eafeb766a71a47a9",
+          "citation": "b5a4031656f942a9",
+          "item": "B09GV2PSSP",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 0.9104477611940298
+          }
+        }
+      ]
+    },
+    "diagnostics": {
+      "current_b3": {
+        "status": "ok",
+        "ranking_ms": 45.95990000234451,
+        "explanation": "I found 47 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "gated_b3": {
+        "status": "ok",
+        "ranking_ms": 87.67939999961527,
+        "explanation": "I found 47 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified. I did not find review evidence confirming clear microphone pickup on calls for these products."
+      },
+      "lexical": {
+        "status": "ok",
+        "ranking_ms": 33.813699999882374,
+        "explanation": "I found 47 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      }
+    }
+  },
+  {
+    "case_id": "S19",
+    "aspect": "call_microphone",
+    "arms": {
+      "current_b3": [
+        {
+          "card": "ed55fe471b9c4749",
+          "citation": "b2c2ffef2fea49f7",
+          "item": "B07S764D9V",
+          "scores": {
+            "text": 0.953125,
+            "review": 1.0,
+            "review_semantic": 0.9838709677419355
+          }
+        },
+        {
+          "card": "a5131c0e11fd4da5",
+          "citation": "19e16519622c4013",
+          "item": "B0BLCGPBDM",
+          "scores": {
+            "text": 1.0,
+            "review": 0.9682539682539683,
+            "review_semantic": 0.9384615384615385
+          }
+        },
+        {
+          "card": "cebd830904f84ae1",
+          "citation": "8a4c1c00156c41d9",
+          "item": "B079ZNCN64",
+          "scores": {
+            "text": 0.8133333333333334,
+            "review": 0.9838709677419355,
+            "review_semantic": 1.0
+          }
+        }
+      ],
+      "lexical": [
+        {
+          "card": "a5131c0e11fd4da5",
+          "citation": "19e16519622c4013",
+          "item": "B0BLCGPBDM",
+          "scores": {
+            "text": 1.0,
+            "review": 0.9682539682539683
+          }
+        },
+        {
+          "card": "ed55fe471b9c4749",
+          "citation": "08210aed47234b52",
+          "item": "B07S764D9V",
+          "scores": {
+            "text": 0.953125,
+            "review": 1.0
+          }
+        },
+        {
+          "card": "349fc9fd071b475b",
+          "citation": "84af4a46bdf8454d",
+          "item": "B06X3ZKHWY",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 0.8840579710144928
+          }
+        }
+      ],
+      "gated_b3": [
+        {
+          "card": "ed55fe471b9c4749",
+          "citation": "08210aed47234b52",
+          "item": "B07S764D9V",
+          "scores": {
+            "text": 0.953125,
+            "review": 1.0,
+            "review_semantic": 1.0
+          }
+        },
+        {
+          "card": "a5131c0e11fd4da5",
+          "citation": null,
+          "item": "B0BLCGPBDM",
+          "scores": {
+            "text": 1.0
+          }
+        },
+        {
+          "card": "dac1911ca5b74043",
+          "citation": null,
+          "item": "B0BL79KPTX",
+          "scores": {
+            "text": 0.9838709677419355
+          }
+        }
+      ]
+    },
+    "diagnostics": {
+      "current_b3": {
+        "status": "ok",
+        "ranking_ms": 53.28909999661846,
+        "explanation": "I found 42 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "lexical": {
+        "status": "ok",
+        "ranking_ms": 28.957800001080614,
+        "explanation": "I found 42 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "gated_b3": {
+        "status": "ok",
+        "ranking_ms": 81.69380000617821,
+        "explanation": "I found 42 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      }
+    }
+  },
+  {
+    "case_id": "S20",
+    "aspect": "call_microphone",
+    "arms": {
+      "lexical": [
+        {
+          "card": "8cde3b72985946f1",
+          "citation": "2e225cc9e08a4c59",
+          "item": "B07S764D9V",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 1.0
+          }
+        },
+        {
+          "card": "446084554d064588",
+          "citation": "e290fcd4c71646ea",
+          "item": "B0BLCGPBDM",
+          "scores": {
+            "text": 1.0,
+            "review": 0.9384615384615385
+          }
+        },
+        {
+          "card": "f113b1a0ef534fda",
+          "citation": "f9701b92bc094680",
+          "item": "B0BZ6XH3LC",
+          "scores": {
+            "text": 0.9242424242424242,
+            "review": 0.9682539682539683
+          }
+        }
+      ],
+      "current_b3": [
+        {
+          "card": "8cde3b72985946f1",
+          "citation": "bc192766d1014c88",
+          "item": "B07S764D9V",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 1.0,
+            "review_semantic": 0.9838709677419355
+          }
+        },
+        {
+          "card": "446084554d064588",
+          "citation": "e290fcd4c71646ea",
+          "item": "B0BLCGPBDM",
+          "scores": {
+            "text": 1.0,
+            "review": 0.9384615384615385,
+            "review_semantic": 0.9242424242424242
+          }
+        },
+        {
+          "card": "f113b1a0ef534fda",
+          "citation": "16734513169e496e",
+          "item": "B0BZ6XH3LC",
+          "scores": {
+            "text": 0.9242424242424242,
+            "review": 0.9682539682539683,
+            "review_semantic": 0.9682539682539683
+          }
+        }
+      ],
+      "gated_b3": [
+        {
+          "card": "8cde3b72985946f1",
+          "citation": "2e225cc9e08a4c59",
+          "item": "B07S764D9V",
+          "scores": {
+            "text": 0.9384615384615385,
+            "review": 1.0,
+            "review_semantic": 1.0
+          }
+        },
+        {
+          "card": "446084554d064588",
+          "citation": null,
+          "item": "B0BLCGPBDM",
+          "scores": {
+            "text": 1.0
+          }
+        },
+        {
+          "card": "c1b044024b3b4580",
+          "citation": null,
+          "item": "B07RBC3KNG",
+          "scores": {
+            "text": 0.9838709677419355
+          }
+        }
+      ]
+    },
+    "diagnostics": {
+      "lexical": {
+        "status": "ok",
+        "ranking_ms": 29.314199993677903,
+        "explanation": "I found 49 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "current_b3": {
+        "status": "ok",
+        "ranking_ms": 52.683000001707114,
+        "explanation": "I found 49 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "gated_b3": {
+        "status": "ok",
+        "ranking_ms": 111.43209999863757,
+        "explanation": "I found 49 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      }
+    }
+  },
+  {
+    "case_id": "S21",
+    "aspect": "call_microphone",
+    "arms": {
+      "gated_b3": [
+        {
+          "card": "8c6c3e90f0ea44b1",
+          "citation": "b371ec82d72c4872",
+          "item": "B07S764D9V",
+          "scores": {
+            "text": 0.9104477611940298,
+            "review": 1.0,
+            "review_semantic": 1.0
+          }
+        },
+        {
+          "card": "cf74cdbbd6de4ee2",
+          "citation": null,
+          "item": "B0BLCGPBDM",
+          "scores": {
+            "text": 1.0
+          }
+        },
+        {
+          "card": "1dccb07f1d504f8e",
+          "citation": null,
+          "item": "B07RBC3KNG",
+          "scores": {
+            "text": 0.9838709677419355
+          }
+        }
+      ],
+      "current_b3": [
+        {
+          "card": "8c6c3e90f0ea44b1",
+          "citation": "45ae3779a30b4b43",
+          "item": "B07S764D9V",
+          "scores": {
+            "text": 0.9104477611940298,
+            "review": 1.0,
+            "review_semantic": 0.9838709677419355
+          }
+        },
+        {
+          "card": "960231abe91242d4",
+          "citation": "2ce96bc8aadc4b4b",
+          "item": "B0BZ6XH3LC",
+          "scores": {
+            "text": 0.8970588235294118,
+            "review": 0.9682539682539683,
+            "review_semantic": 0.9682539682539683
+          }
+        },
+        {
+          "card": "cf74cdbbd6de4ee2",
+          "citation": "affb072e9d584f76",
+          "item": "B0BLCGPBDM",
+          "scores": {
+            "text": 1.0,
+            "review": 0.9384615384615385,
+            "review_semantic": 0.8840579710144928
+          }
+        }
+      ],
+      "lexical": [
+        {
+          "card": "cf74cdbbd6de4ee2",
+          "citation": "affb072e9d584f76",
+          "item": "B0BLCGPBDM",
+          "scores": {
+            "text": 1.0,
+            "review": 0.9384615384615385
+          }
+        },
+        {
+          "card": "8c6c3e90f0ea44b1",
+          "citation": "b371ec82d72c4872",
+          "item": "B07S764D9V",
+          "scores": {
+            "text": 0.9104477611940298,
+            "review": 1.0
+          }
+        },
+        {
+          "card": "960231abe91242d4",
+          "citation": "3acf36a1b271494b",
+          "item": "B0BZ6XH3LC",
+          "scores": {
+            "text": 0.8970588235294118,
+            "review": 0.9682539682539683
+          }
+        }
+      ]
+    },
+    "diagnostics": {
+      "gated_b3": {
+        "status": "ok",
+        "ranking_ms": 85.2318000033847,
+        "explanation": "I found 67 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "current_b3": {
+        "status": "ok",
+        "ranking_ms": 47.60470000474015,
+        "explanation": "I found 67 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "lexical": {
+        "status": "ok",
+        "ranking_ms": 30.086500002653338,
+        "explanation": "I found 67 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      }
+    }
+  },
+  {
+    "case_id": "S22",
+    "aspect": "call_microphone",
+    "arms": {
+      "current_b3": [
+        {
+          "card": "e856c664ab4e4c73",
+          "citation": "fa048d4faf3e4e0b",
+          "item": "B07S764D9V",
+          "scores": {
+            "text": 0.9104477611940298,
+            "review": 1.0,
+            "review_semantic": 0.9838709677419355
+          }
+        },
+        {
+          "card": "33a47d79cffd4e41",
+          "citation": "7dbc566def2944a3",
+          "item": "B0BZ6XH3LC",
+          "scores": {
+            "text": 0.8970588235294118,
+            "review": 0.9682539682539683,
+            "review_semantic": 0.9682539682539683
+          }
+        },
+        {
+          "card": "a60a76cb5d784ae9",
+          "citation": "a2a3ce5e0bc042b9",
+          "item": "B0BLCGPBDM",
+          "scores": {
+            "text": 1.0,
+            "review": 0.9384615384615385,
+            "review_semantic": 0.8591549295774648
+          }
+        }
+      ],
+      "gated_b3": [
+        {
+          "card": "e856c664ab4e4c73",
+          "citation": "a03c41b4ff41475d",
+          "item": "B07S764D9V",
+          "scores": {
+            "text": 0.9104477611940298,
+            "review": 1.0,
+            "review_semantic": 1.0
+          }
+        },
+        {
+          "card": "a60a76cb5d784ae9",
+          "citation": null,
+          "item": "B0BLCGPBDM",
+          "scores": {
+            "text": 1.0
+          }
+        },
+        {
+          "card": "f8653c45670a4857",
+          "citation": null,
+          "item": "B07RBC3KNG",
+          "scores": {
+            "text": 0.9838709677419355
+          }
+        }
+      ],
+      "lexical": [
+        {
+          "card": "a60a76cb5d784ae9",
+          "citation": "a2a3ce5e0bc042b9",
+          "item": "B0BLCGPBDM",
+          "scores": {
+            "text": 1.0,
+            "review": 0.9384615384615385
+          }
+        },
+        {
+          "card": "e856c664ab4e4c73",
+          "citation": "a03c41b4ff41475d",
+          "item": "B07S764D9V",
+          "scores": {
+            "text": 0.9104477611940298,
+            "review": 1.0
+          }
+        },
+        {
+          "card": "33a47d79cffd4e41",
+          "citation": "d0f4ec9505c9480b",
+          "item": "B0BZ6XH3LC",
+          "scores": {
+            "text": 0.8970588235294118,
+            "review": 0.9682539682539683
+          }
+        }
+      ]
+    },
+    "diagnostics": {
+      "current_b3": {
+        "status": "ok",
+        "ranking_ms": 49.60759999812581,
+        "explanation": "I found 73 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "gated_b3": {
+        "status": "ok",
+        "ranking_ms": 78.34939999884227,
+        "explanation": "I found 73 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "lexical": {
+        "status": "ok",
+        "ranking_ms": 29.84689999721013,
+        "explanation": "I found 73 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      }
+    }
+  },
+  {
+    "case_id": "S23",
+    "aspect": "call_microphone",
+    "arms": {
+      "current_b3": [
+        {
+          "card": "6ab5f826a1ec42c1",
+          "citation": "2609211218f04763",
+          "item": "B07S764D9V",
+          "scores": {
+            "text": 0.9104477611940298,
+            "review": 1.0,
+            "review_semantic": 0.9838709677419355
+          }
+        },
+        {
+          "card": "4020997f4dfd4fca",
+          "citation": "4fa1aa5bdf4c4c8a",
+          "item": "B0BZ6XH3LC",
+          "scores": {
+            "text": 0.8970588235294118,
+            "review": 0.9682539682539683,
+            "review_semantic": 0.9682539682539683
+          }
+        },
+        {
+          "card": "c86198e5d1e5451a",
+          "citation": "646b241714c5469c",
+          "item": "B0BLCGPBDM",
+          "scores": {
+            "text": 1.0,
+            "review": 0.9384615384615385,
+            "review_semantic": 0.8591549295774648
+          }
+        }
+      ],
+      "lexical": [
+        {
+          "card": "c86198e5d1e5451a",
+          "citation": "646b241714c5469c",
+          "item": "B0BLCGPBDM",
+          "scores": {
+            "text": 1.0,
+            "review": 0.9384615384615385
+          }
+        },
+        {
+          "card": "6ab5f826a1ec42c1",
+          "citation": "2621faedbf704470",
+          "item": "B07S764D9V",
+          "scores": {
+            "text": 0.9104477611940298,
+            "review": 1.0
+          }
+        },
+        {
+          "card": "4020997f4dfd4fca",
+          "citation": "97c75cb5fb2b40ce",
+          "item": "B0BZ6XH3LC",
+          "scores": {
+            "text": 0.8970588235294118,
+            "review": 0.9682539682539683
+          }
+        }
+      ],
+      "gated_b3": [
+        {
+          "card": "6ab5f826a1ec42c1",
+          "citation": "2621faedbf704470",
+          "item": "B07S764D9V",
+          "scores": {
+            "text": 0.9104477611940298,
+            "review": 1.0,
+            "review_semantic": 1.0
+          }
+        },
+        {
+          "card": "c86198e5d1e5451a",
+          "citation": null,
+          "item": "B0BLCGPBDM",
+          "scores": {
+            "text": 1.0
+          }
+        },
+        {
+          "card": "f0a1cf3afec6463d",
+          "citation": null,
+          "item": "B07RBC3KNG",
+          "scores": {
+            "text": 0.9838709677419355
+          }
+        }
+      ]
+    },
+    "diagnostics": {
+      "current_b3": {
+        "status": "ok",
+        "ranking_ms": 46.22650000237627,
+        "explanation": "I found 89 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "lexical": {
+        "status": "ok",
+        "ranking_ms": 29.398599996056873,
+        "explanation": "I found 89 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "gated_b3": {
+        "status": "ok",
+        "ranking_ms": 75.66729999962263,
+        "explanation": "I found 89 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      }
+    }
+  },
+  {
+    "case_id": "S24",
+    "aspect": "call_microphone",
+    "arms": {
+      "lexical": [
+        {
+          "card": "684f167cdc2f4453",
+          "citation": "29ab859179e541e5",
+          "item": "B0BLCGPBDM",
+          "scores": {
+            "text": 0.9838709677419355,
+            "review": 0.9242424242424242
+          }
+        },
+        {
+          "card": "dff4c6b8062549d7",
+          "citation": "eaf8eda0a1b546fa",
+          "item": "B07S764D9V",
+          "scores": {
+            "text": 0.8970588235294118,
+            "review": 1.0
+          }
+        },
+        {
+          "card": "dfcf9ff937a64952",
+          "citation": "7fceb5deb6624f46",
+          "item": "B0BZ6XH3LC",
+          "scores": {
+            "text": 0.8840579710144928,
+            "review": 0.9682539682539683
+          }
+        }
+      ],
+      "current_b3": [
+        {
+          "card": "dff4c6b8062549d7",
+          "citation": "5e4e9ca1307241b7",
+          "item": "B07S764D9V",
+          "scores": {
+            "text": 0.8970588235294118,
+            "review": 1.0,
+            "review_semantic": 0.9838709677419355
+          }
+        },
+        {
+          "card": "dfcf9ff937a64952",
+          "citation": "296c1c1111bb4641",
+          "item": "B0BZ6XH3LC",
+          "scores": {
+            "text": 0.8840579710144928,
+            "review": 0.9682539682539683,
+            "review_semantic": 0.9682539682539683
+          }
+        },
+        {
+          "card": "684f167cdc2f4453",
+          "citation": "29ab859179e541e5",
+          "item": "B0BLCGPBDM",
+          "scores": {
+            "text": 0.9838709677419355,
+            "review": 0.9242424242424242,
+            "review_semantic": 0.8133333333333334
+          }
+        }
+      ],
+      "gated_b3": [
+        {
+          "card": "dff4c6b8062549d7",
+          "citation": "eaf8eda0a1b546fa",
+          "item": "B07S764D9V",
+          "scores": {
+            "text": 0.8970588235294118,
+            "review": 1.0,
+            "review_semantic": 1.0
+          }
+        },
+        {
+          "card": "8716b1b39c52418a",
+          "citation": null,
+          "item": "B0BC82D47P",
+          "scores": {
+            "text": 1.0
+          }
+        },
+        {
+          "card": "684f167cdc2f4453",
+          "citation": null,
+          "item": "B0BLCGPBDM",
+          "scores": {
+            "text": 0.9838709677419355
+          }
+        }
+      ]
+    },
+    "diagnostics": {
+      "lexical": {
+        "status": "ok",
+        "ranking_ms": 34.39269999944372,
+        "explanation": "I found 95 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "current_b3": {
+        "status": "ok",
+        "ranking_ms": 54.81330000475282,
+        "explanation": "I found 95 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      },
+      "gated_b3": {
+        "status": "ok",
+        "ranking_ms": 79.41910000226926,
+        "explanation": "I found 95 products meeting the available filters. Showing 3. These are filter matches; suitability for the requested use case has not been verified."
+      }
+    }
+  }
+]

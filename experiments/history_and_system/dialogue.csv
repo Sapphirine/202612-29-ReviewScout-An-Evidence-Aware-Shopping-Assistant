@@ -1,0 +1,8 @@
+﻿group,scripts,passed,turns,turns_passed,failures
+all,30,25,75,70,21|22|23|24|25
+budget,5,5,10,10,
+category,5,5,10,10,
+clarify,5,5,15,15,
+conflict,5,0,15,10,21|22|23|24|25
+empty,5,5,15,15,
+features,5,5,10,10,

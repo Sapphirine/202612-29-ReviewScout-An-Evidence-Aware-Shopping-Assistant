@@ -1,0 +1,15 @@
+{
+  "tasks_sha256": "b30e2c147e433438a5e24609e73f4fa868318849c4207e3cc2ea9daeb4b6243a",
+  "arms": [
+    "lexical",
+    "current_b3",
+    "gated_b3"
+  ],
+  "thresholds": {
+    "min_gain_vs_b3": 0.05,
+    "min_support": 0.9,
+    "max_hard_failures": 0
+  },
+  "policy_sha256": "f8dd149de5ce7abb00849b2ec150a0802ece97326867ebf8b5bdfd04ab9d158d",
+  "scene_rank_sha256": "7ff4166f58c1747268f021d0db37fdf67c348be733b0fbd8deb2aa47f5b80365"
+}

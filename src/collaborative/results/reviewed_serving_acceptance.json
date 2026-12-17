@@ -1,0 +1,477 @@
+{
+  "status": "B_passed_reviewed_acceptance",
+  "base_release_id": "a-electronics-20261209-v2",
+  "supplement_id": "a-supplement-20261209-v3",
+  "supplement_manifest_sha256": "94fe39a1308145610da94d86c12c744a3d279a5d1f5d9f409373ac9459c3b949",
+  "status_rows": 18329,
+  "status_counts": {
+    "model": {
+      "unverified": 18318,
+      "confirmed": 11
+    },
+    "image_access": {
+      "unchecked": 18076,
+      "reachable": 253
+    },
+    "image_consistency": {
+      "unchecked": 18318,
+      "consistent": 11
+    },
+    "product_link": {
+      "unchecked": 18318,
+      "confirmed": 11
+    },
+    "price_scope": {
+      "unknown": 10388,
+      "parent_product": 7941
+    }
+  },
+  "citation_cases": [
+    {
+      "case_id": "confirmed_child",
+      "fixture_kind": "real",
+      "actual": {
+        "owner_match": true,
+        "variant_match": true,
+        "quote_match": true,
+        "allowed_claim_scope": "displayed_variant"
+      },
+      "passed": true
+    },
+    {
+      "case_id": "exact_quote",
+      "fixture_kind": "real",
+      "actual": {
+        "owner_match": true,
+        "variant_match": true,
+        "quote_match": true,
+        "allowed_claim_scope": "displayed_variant"
+      },
+      "passed": true
+    },
+    {
+      "case_id": "wrong_child",
+      "fixture_kind": "constructed_negative",
+      "actual": {
+        "owner_match": true,
+        "variant_match": false,
+        "quote_match": true,
+        "allowed_claim_scope": "none"
+      },
+      "passed": true
+    },
+    {
+      "case_id": "wrong_owner",
+      "fixture_kind": "constructed_negative",
+      "actual": {
+        "owner_match": false,
+        "variant_match": false,
+        "quote_match": true,
+        "allowed_claim_scope": "none"
+      },
+      "passed": true
+    },
+    {
+      "case_id": "altered_quote",
+      "fixture_kind": "constructed_negative",
+      "actual": {
+        "owner_match": true,
+        "variant_match": true,
+        "quote_match": false,
+        "allowed_claim_scope": "none"
+      },
+      "passed": true
+    },
+    {
+      "case_id": "parent_only",
+      "fixture_kind": "real",
+      "actual": {
+        "owner_match": true,
+        "variant_match": null,
+        "quote_match": true,
+        "allowed_claim_scope": "parent_product_only"
+      },
+      "passed": true
+    }
+  ],
+  "joint_coverage": [
+    {
+      "category": "earbuds",
+      "products": 412,
+      "valid_price": 128,
+      "with_parent_evidence": 125,
+      "price_and_evidence": 66,
+      "confirmed_variant": 3,
+      "confirmed_variant_evidence": 3,
+      "demo_ready": 3
+    },
+    {
+      "category": "keyboard",
+      "products": 172,
+      "valid_price": 84,
+      "with_parent_evidence": 55,
+      "price_and_evidence": 33,
+      "confirmed_variant": 2,
+      "confirmed_variant_evidence": 2,
+      "demo_ready": 2
+    },
+    {
+      "category": "headphones",
+      "products": 136,
+      "valid_price": 58,
+      "with_parent_evidence": 55,
+      "price_and_evidence": 33,
+      "confirmed_variant": 0,
+      "confirmed_variant_evidence": 0,
+      "demo_ready": 0
+    },
+    {
+      "category": "speakers",
+      "products": 352,
+      "valid_price": 141,
+      "with_parent_evidence": 111,
+      "price_and_evidence": 65,
+      "confirmed_variant": 3,
+      "confirmed_variant_evidence": 3,
+      "demo_ready": 3
+    },
+    {
+      "category": "computers",
+      "products": 612,
+      "valid_price": 254,
+      "with_parent_evidence": 123,
+      "price_and_evidence": 74,
+      "confirmed_variant": 0,
+      "confirmed_variant_evidence": 0,
+      "demo_ready": 0
+    },
+    {
+      "category": "monitors",
+      "products": 102,
+      "valid_price": 44,
+      "with_parent_evidence": 27,
+      "price_and_evidence": 13,
+      "confirmed_variant": 0,
+      "confirmed_variant_evidence": 0,
+      "demo_ready": 0
+    },
+    {
+      "category": "mobile_phones",
+      "products": 0,
+      "valid_price": 0,
+      "with_parent_evidence": 0,
+      "price_and_evidence": 0,
+      "confirmed_variant": 0,
+      "confirmed_variant_evidence": 0,
+      "demo_ready": 0
+    },
+    {
+      "category": "cameras",
+      "products": 433,
+      "valid_price": 125,
+      "with_parent_evidence": 119,
+      "price_and_evidence": 58,
+      "confirmed_variant": 0,
+      "confirmed_variant_evidence": 0,
+      "demo_ready": 0
+    },
+    {
+      "category": "networking",
+      "products": 278,
+      "valid_price": 125,
+      "with_parent_evidence": 67,
+      "price_and_evidence": 47,
+      "confirmed_variant": 3,
+      "confirmed_variant_evidence": 3,
+      "demo_ready": 3
+    },
+    {
+      "category": "storage",
+      "products": 312,
+      "valid_price": 115,
+      "with_parent_evidence": 100,
+      "price_and_evidence": 61,
+      "confirmed_variant": 0,
+      "confirmed_variant_evidence": 0,
+      "demo_ready": 0
+    },
+    {
+      "category": "accessories",
+      "products": 8517,
+      "valid_price": 4141,
+      "with_parent_evidence": 2386,
+      "price_and_evidence": 1575,
+      "confirmed_variant": 0,
+      "confirmed_variant_evidence": 0,
+      "demo_ready": 0
+    },
+    {
+      "category": "computer_components",
+      "products": 997,
+      "valid_price": 492,
+      "with_parent_evidence": 209,
+      "price_and_evidence": 126,
+      "confirmed_variant": 0,
+      "confirmed_variant_evidence": 0,
+      "demo_ready": 0
+    },
+    {
+      "category": "computer_peripherals",
+      "products": 928,
+      "valid_price": 379,
+      "with_parent_evidence": 251,
+      "price_and_evidence": 146,
+      "confirmed_variant": 0,
+      "confirmed_variant_evidence": 0,
+      "demo_ready": 0
+    },
+    {
+      "category": "television_video",
+      "products": 177,
+      "valid_price": 42,
+      "with_parent_evidence": 55,
+      "price_and_evidence": 13,
+      "confirmed_variant": 0,
+      "confirmed_variant_evidence": 0,
+      "demo_ready": 0
+    },
+    {
+      "category": "audio",
+      "products": 407,
+      "valid_price": 148,
+      "with_parent_evidence": 99,
+      "price_and_evidence": 57,
+      "confirmed_variant": 0,
+      "confirmed_variant_evidence": 0,
+      "demo_ready": 0
+    },
+    {
+      "category": "wearables",
+      "products": 114,
+      "valid_price": 55,
+      "with_parent_evidence": 44,
+      "price_and_evidence": 30,
+      "confirmed_variant": 0,
+      "confirmed_variant_evidence": 0,
+      "demo_ready": 0
+    },
+    {
+      "category": "camera_photo",
+      "products": 1180,
+      "valid_price": 531,
+      "with_parent_evidence": 253,
+      "price_and_evidence": 157,
+      "confirmed_variant": 0,
+      "confirmed_variant_evidence": 0,
+      "demo_ready": 0
+    },
+    {
+      "category": "gps",
+      "products": 0,
+      "valid_price": 0,
+      "with_parent_evidence": 0,
+      "price_and_evidence": 0,
+      "confirmed_variant": 0,
+      "confirmed_variant_evidence": 0,
+      "demo_ready": 0
+    },
+    {
+      "category": "car_electronics",
+      "products": 588,
+      "valid_price": 292,
+      "with_parent_evidence": 102,
+      "price_and_evidence": 68,
+      "confirmed_variant": 0,
+      "confirmed_variant_evidence": 0,
+      "demo_ready": 0
+    },
+    {
+      "category": "ebook_readers",
+      "products": 5,
+      "valid_price": 2,
+      "with_parent_evidence": 1,
+      "price_and_evidence": 1,
+      "confirmed_variant": 0,
+      "confirmed_variant_evidence": 0,
+      "demo_ready": 0
+    },
+    {
+      "category": "other_electronics",
+      "products": 2607,
+      "valid_price": 785,
+      "with_parent_evidence": 574,
+      "price_and_evidence": 275,
+      "confirmed_variant": 0,
+      "confirmed_variant_evidence": 0,
+      "demo_ready": 0
+    }
+  ],
+  "budget_cases": [
+    {
+      "case_id": "strict_boundary",
+      "subset_count": 2,
+      "full_catalog_count": 6694,
+      "subset_ids": [
+        "B003EGY6Y8",
+        "B0BBDQRTWY"
+      ],
+      "passed": true,
+      "serving_replayed": true,
+      "price_filter_basis": "Historical parent-product price; date unknown"
+    },
+    {
+      "case_id": "inclusive_boundary",
+      "subset_count": 3,
+      "full_catalog_count": 6703,
+      "subset_ids": [
+        "B003EGY6Y8",
+        "B09KT4P3M1",
+        "B0BBDQRTWY"
+      ],
+      "passed": true,
+      "serving_replayed": true,
+      "price_filter_basis": "Historical parent-product price; date unknown"
+    },
+    {
+      "case_id": "below_all",
+      "subset_count": 0,
+      "full_catalog_count": 1564,
+      "subset_ids": [],
+      "passed": true,
+      "serving_replayed": true,
+      "price_filter_basis": "Historical parent-product price; date unknown"
+    }
+  ],
+  "demo_items": [
+    {
+      "item_id": "B07S764D9V",
+      "category": "earbuds",
+      "detail_asin": "B00E4LGTYC",
+      "evidence_ids": [
+        "e_0058fe8431c8408b6edb38337a0748eaa3e4d5244113b2e5ed120b084f04be39",
+        "e_018370ea369c09f4d01f547521c6efc2e91982842376533a879c46eb366161d4",
+        "e_05614166d920e3d1e3ccd1c17c6108badcc0ebf23090247710631ad53fadd6ee"
+      ],
+      "has_serving_factor": true,
+      "price_label": "Historical parent-product price; date unknown",
+      "image_visually_verified": false,
+      "passed": true
+    },
+    {
+      "item_id": "B08Y5LDGQB",
+      "category": "earbuds",
+      "detail_asin": "B08Y5LDGQB",
+      "evidence_ids": [
+        "e_067dc08efe61d41e6fbb53787b8b1bb3a723a342398633deb72f269541d6b27f",
+        "e_081b050c18df8fa5c23e242f27ea0f17ae838148d166c4e50c2a4f1eef5043bd",
+        "e_08a8d32073be65d6b6319937dde996e3c4b8ced17213dc44601d25a675fcf3b9"
+      ],
+      "has_serving_factor": false,
+      "price_label": "Historical parent-product price; date unknown",
+      "image_visually_verified": false,
+      "passed": true
+    },
+    {
+      "item_id": "B09KT4P3M1",
+      "category": "earbuds",
+      "detail_asin": "B09JB8KPNW",
+      "evidence_ids": [
+        "e_000111492a873a42eb8d80d2a74d0418978b1d84d9cb6e022c59d4047ce84138",
+        "e_106ba1276e3f1a3b00b57778876cbf856c546c28d88185f34d1e96a368cdb7b3",
+        "e_285178643b0acfb6b823f30f46a13012bea92da5dd7d78502088a1c9fe158dc8"
+      ],
+      "has_serving_factor": false,
+      "price_label": "Historical parent-product price; date unknown",
+      "image_visually_verified": null,
+      "passed": true
+    },
+    {
+      "item_id": "B008QQ9SB2",
+      "category": "speakers",
+      "detail_asin": "B008QQ9SB2",
+      "evidence_ids": [
+        "e_0150eeda0ca80e82e030df92e18bec0e8539bfe45aae8f88ebde73835ae514d2",
+        "e_02192beb874344ede595e914ce20a0e50119bae035dfb112e81f812c4c3a3757",
+        "e_023a685b6a314d26e194ada03b4b0e13000e87d9267afacc13ee6d7de7311c60"
+      ],
+      "has_serving_factor": true,
+      "price_label": "Historical parent-product price; date unknown",
+      "image_visually_verified": false,
+      "passed": true
+    },
+    {
+      "item_id": "B075WKS4D8",
+      "category": "speakers",
+      "detail_asin": "B075WKS4D8",
+      "evidence_ids": [
+        "e_013c3c2217946b51ee15a8daf4f6bcd2885bfe7925ec5f13ba7e98dd04e8ccab",
+        "e_0b124e654753e0d52246355b81e6193e4a953a66ec5f65476610ff06705e308d",
+        "e_0bd2adc500edfc331073a78989a9fa2a3ae10d84d0e56f5b11ce536f4795e43d"
+      ],
+      "has_serving_factor": true,
+      "price_label": "Historical parent-product price; date unknown",
+      "image_visually_verified": false,
+      "passed": true
+    },
+    {
+      "item_id": "B00IN2WJUG",
+      "category": "speakers",
+      "detail_asin": "B00IN2WJUG",
+      "evidence_ids": [
+        "e_008573e4fb090e1475bcbef510cf11ab4007d270986a5532eec75dd0972cc660",
+        "e_08fc0b092f8dfd38fd9a80f4ddf710ca61a63f455438cc6b3c13bf7149b506e5",
+        "e_0dad308d4e2e57eaadb31ca5d89e55861eccfa07fdc51c287e72d3d05c87654b"
+      ],
+      "has_serving_factor": true,
+      "price_label": "Historical parent-product price; date unknown",
+      "image_visually_verified": false,
+      "passed": true
+    },
+    {
+      "item_id": "B00IF0JAIU",
+      "category": "networking",
+      "detail_asin": "B00IF0JAIU",
+      "evidence_ids": [
+        "e_012d48b2a4527e97c5fc5685d4e571f0aa4e8d0bc71285a43537645d8c8d6d47",
+        "e_023bfb8e6b43e5ff5f4aaf80311e9d0247ac9b910909602819656a074e0d9033",
+        "e_02cd7f524a83dc067c01633c77976c49ce7f8a2086c98af6e2e72966b809c9da"
+      ],
+      "has_serving_factor": true,
+      "price_label": "Historical parent-product price; date unknown",
+      "image_visually_verified": false,
+      "passed": true
+    },
+    {
+      "item_id": "B00634PLTW",
+      "category": "networking",
+      "detail_asin": "B00634PLTW",
+      "evidence_ids": [
+        "e_00fdfca787910e0c3c0555439c3c77b8e08e582e5a2813bb8c715db0adac4648",
+        "e_1b708f2275356811ee40dce750c772dd0486a77dfaeb42447ce812854077925d",
+        "e_23fc9223d9073dd5b76b86693518165cebec71126d001026579e0dd1a49ad027"
+      ],
+      "has_serving_factor": true,
+      "price_label": "Historical parent-product price; date unknown",
+      "image_visually_verified": false,
+      "passed": true
+    },
+    {
+      "item_id": "B07PZ7ZHG5",
+      "category": "networking",
+      "detail_asin": "B07PZ7ZHG5",
+      "evidence_ids": [
+        "e_0cca9c04f72f85018fdc812a2d326d1def9c8427108a5f152059fce04b4bc267",
+        "e_33f95e702017c59706a2d8b8daff11cb9a76b370c64dd9b047b4c64fcd2eda9a",
+        "e_45e59d2588e998c696450318707cb0a424593f5a249c1364636c8b56ea475fb5"
+      ],
+      "has_serving_factor": false,
+      "price_label": "Historical parent-product price; date unknown",
+      "image_visually_verified": false,
+      "passed": true
+    }
+  ],
+  "serving_replayed": true,
+  "seconds": 1.6373690420005005,
+  "C_machine_signed": false,
+  "semantic_claim_support_measured": false
+}

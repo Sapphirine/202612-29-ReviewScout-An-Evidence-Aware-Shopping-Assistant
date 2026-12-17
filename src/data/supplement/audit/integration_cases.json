@@ -1,0 +1,192 @@
+{
+  "schema_version": "1.0",
+  "release_id": "a-electronics-20261209-v2",
+  "cases": [
+    {
+      "case_id": "confirmed_child",
+      "fixture_kind": "real",
+      "product_item_id": "B0BBDQRTWY",
+      "evidence_id": "e_06b1c4e249aadc6b0777f7544bf074127084ab9c32d0e7ba426818ae59e8bc6c",
+      "inputs": {
+        "product": {
+          "item_id": "B0BBDQRTWY",
+          "detail_asin": "B017M4IX8W"
+        },
+        "evidence": {
+          "evidence_id": "e_06b1c4e249aadc6b0777f7544bf074127084ab9c32d0e7ba426818ae59e8bc6c",
+          "review_id": "r_4d6259058c374eb1df509279ae2f47d387e277506c01ed1842f6088f95a371c0",
+          "item_id": "B0BBDQRTWY",
+          "variant_asin": "B017M4IX8W",
+          "timestamp_ms": 1529851979495,
+          "raw_text": "I got this for four dollars so yeah pretty amazing. only annoying thing is that the backspace button is so tiny I often hit the slash button instead - gets super annoying. but hey it was WELL worth the price. I'll probably be upgrading later but it serves in a pinch.",
+          "start": 208,
+          "end": 267,
+          "quote": " I'll probably be upgrading later but it serves in a pinch."
+        }
+      },
+      "construction": null,
+      "expected": {
+        "owner_match": true,
+        "variant_match": true,
+        "quote_match": true,
+        "allowed_claim_scope": "displayed_variant"
+      },
+      "reason": "Check ownership, child identity and exact Unicode slice independently."
+    },
+    {
+      "case_id": "exact_quote",
+      "fixture_kind": "real",
+      "product_item_id": "B0BBDQRTWY",
+      "evidence_id": "e_06b1c4e249aadc6b0777f7544bf074127084ab9c32d0e7ba426818ae59e8bc6c",
+      "inputs": {
+        "product": {
+          "item_id": "B0BBDQRTWY",
+          "detail_asin": "B017M4IX8W"
+        },
+        "evidence": {
+          "evidence_id": "e_06b1c4e249aadc6b0777f7544bf074127084ab9c32d0e7ba426818ae59e8bc6c",
+          "review_id": "r_4d6259058c374eb1df509279ae2f47d387e277506c01ed1842f6088f95a371c0",
+          "item_id": "B0BBDQRTWY",
+          "variant_asin": "B017M4IX8W",
+          "timestamp_ms": 1529851979495,
+          "raw_text": "I got this for four dollars so yeah pretty amazing. only annoying thing is that the backspace button is so tiny I often hit the slash button instead - gets super annoying. but hey it was WELL worth the price. I'll probably be upgrading later but it serves in a pinch.",
+          "start": 208,
+          "end": 267,
+          "quote": " I'll probably be upgrading later but it serves in a pinch."
+        }
+      },
+      "construction": null,
+      "expected": {
+        "owner_match": true,
+        "variant_match": true,
+        "quote_match": true,
+        "allowed_claim_scope": "displayed_variant"
+      },
+      "reason": "Check ownership, child identity and exact Unicode slice independently."
+    },
+    {
+      "case_id": "wrong_child",
+      "fixture_kind": "constructed_negative",
+      "product_item_id": "B0BBDQRTWY",
+      "evidence_id": "e_06b1c4e249aadc6b0777f7544bf074127084ab9c32d0e7ba426818ae59e8bc6c",
+      "inputs": {
+        "product": {
+          "item_id": "B0BBDQRTWY",
+          "detail_asin": "B017M4IX8W"
+        },
+        "evidence": {
+          "evidence_id": "e_06b1c4e249aadc6b0777f7544bf074127084ab9c32d0e7ba426818ae59e8bc6c",
+          "review_id": "r_4d6259058c374eb1df509279ae2f47d387e277506c01ed1842f6088f95a371c0",
+          "item_id": "B0BBDQRTWY",
+          "variant_asin": "B017M4J1BU",
+          "timestamp_ms": 1529851979495,
+          "raw_text": "I got this for four dollars so yeah pretty amazing. only annoying thing is that the backspace button is so tiny I often hit the slash button instead - gets super annoying. but hey it was WELL worth the price. I'll probably be upgrading later but it serves in a pinch.",
+          "start": 208,
+          "end": 267,
+          "quote": " I'll probably be upgrading later but it serves in a pinch."
+        }
+      },
+      "construction": "Replace variant_asin with another observed real child; this is NOT a catalog evidence record.",
+      "expected": {
+        "owner_match": true,
+        "variant_match": false,
+        "quote_match": true,
+        "allowed_claim_scope": "none"
+      },
+      "reason": "Check ownership, child identity and exact Unicode slice independently."
+    },
+    {
+      "case_id": "wrong_owner",
+      "fixture_kind": "constructed_negative",
+      "product_item_id": "B0BBDQRTWY",
+      "evidence_id": "e_0000070d6bb090698c74001265c1f43ef265722f4d185e49a7c38d496edc7ee4",
+      "inputs": {
+        "product": {
+          "item_id": "B0BBDQRTWY",
+          "detail_asin": "B017M4IX8W"
+        },
+        "evidence": {
+          "evidence_id": "e_0000070d6bb090698c74001265c1f43ef265722f4d185e49a7c38d496edc7ee4",
+          "review_id": "r_92acc3541987ad97f41bb8f875d6dc03b2cf00264d988013187be25b337ae41d",
+          "item_id": "B07V2RK8ZB",
+          "variant_asin": "B075MVLG99",
+          "timestamp_ms": 1520995651379,
+          "raw_text": "I love this case for my new iPad Pro 12.9 inch (2nd gen).  I love the lightness of the case and the amount of protection it offers.  The case is insanely light and takes away any worry of dropping the iPad.  The magnetic stand and felt lined hard front cover are excellent in ease of use and quality.  Subjectively, this case has given me the best weigh to protection ratio; light but most importantly protective.  Quality, functionality and portability are three keywords that best describe this case.  I was not paid or offered anything for writing my review.",
+          "start": 300,
+          "end": 413,
+          "quote": "  Subjectively, this case has given me the best weigh to protection ratio; light but most importantly protective."
+        }
+      },
+      "construction": "Pair two real records from different parents.",
+      "expected": {
+        "owner_match": false,
+        "variant_match": false,
+        "quote_match": true,
+        "allowed_claim_scope": "none"
+      },
+      "reason": "Check ownership, child identity and exact Unicode slice independently."
+    },
+    {
+      "case_id": "altered_quote",
+      "fixture_kind": "constructed_negative",
+      "product_item_id": "B0BBDQRTWY",
+      "evidence_id": "e_06b1c4e249aadc6b0777f7544bf074127084ab9c32d0e7ba426818ae59e8bc6c",
+      "inputs": {
+        "product": {
+          "item_id": "B0BBDQRTWY",
+          "detail_asin": "B017M4IX8W"
+        },
+        "evidence": {
+          "evidence_id": "e_06b1c4e249aadc6b0777f7544bf074127084ab9c32d0e7ba426818ae59e8bc6c",
+          "review_id": "r_4d6259058c374eb1df509279ae2f47d387e277506c01ed1842f6088f95a371c0",
+          "item_id": "B0BBDQRTWY",
+          "variant_asin": "B017M4IX8W",
+          "timestamp_ms": 1529851979495,
+          "raw_text": "I got this for four dollars so yeah pretty amazing. only annoying thing is that the backspace button is so tiny I often hit the slash button instead - gets super annoying. but hey it was WELL worth the price. I'll probably be upgrading later but it serves in a pinch.",
+          "start": 208,
+          "end": 267,
+          "quote": " I'll probably be upgrading later but it serves in a pinch. altered"
+        }
+      },
+      "construction": "Append text to the quote only.",
+      "expected": {
+        "owner_match": true,
+        "variant_match": true,
+        "quote_match": false,
+        "allowed_claim_scope": "none"
+      },
+      "reason": "Check ownership, child identity and exact Unicode slice independently."
+    },
+    {
+      "case_id": "parent_only",
+      "fixture_kind": "real",
+      "product_item_id": "1618541110",
+      "evidence_id": "e_dae29ece4fe4c7731c14f105001e3a1a18880215475f0d148c299d8a6d01410b",
+      "inputs": {
+        "product": {
+          "item_id": "1618541110",
+          "detail_asin": null
+        },
+        "evidence": {
+          "evidence_id": "e_dae29ece4fe4c7731c14f105001e3a1a18880215475f0d148c299d8a6d01410b",
+          "review_id": "r_1d322799c41248bb670bc0351c30fb4527184169f085200693ad76f78c0bf02a",
+          "item_id": "1618541110",
+          "variant_asin": "1618541110",
+          "timestamp_ms": 1535056860647,
+          "raw_text": "Exactly what I needed for class.",
+          "start": 0,
+          "end": 32,
+          "quote": "Exactly what I needed for class."
+        }
+      },
+      "construction": null,
+      "expected": {
+        "owner_match": true,
+        "variant_match": null,
+        "quote_match": true,
+        "allowed_claim_scope": "parent_product_only"
+      },
+      "reason": "Check ownership, child identity and exact Unicode slice independently."
+    }
+  ]
+}

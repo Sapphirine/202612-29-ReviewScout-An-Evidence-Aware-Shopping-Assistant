@@ -1,0 +1,223 @@
+{
+  "spark_import_blocked": true,
+  "sentinels_passed": 94,
+  "sentinels_total": 94,
+  "sample_request": {
+    "category": "keyboard",
+    "budget_usd": 60,
+    "budget_op": "lt",
+    "must": [
+      {
+        "field": "number_pad",
+        "op": "eq",
+        "value": true
+      }
+    ],
+    "preferences": [
+      "quiet"
+    ],
+    "scenario": "shared office"
+  },
+  "sample_response": {
+    "release_id": "b-reviewed-20261210-v1",
+    "items": [
+      {
+        "item_id": "B075M92NQV",
+        "sources": [
+          "text",
+          "review"
+        ],
+        "component_scores": {
+          "text": 0.016129032258064516,
+          "review": 0.01639344262295082
+        },
+        "als_score": null,
+        "evidence_ids": [
+          "e_1f144c03dfaa21807d7bd56f70e2286e5dd86b023b177271c58325b7d6ccc909",
+          "e_1fba9b0b2d2a54d2de45e050f960e4484342fc798e8ea7c41f3b0da5af197ca6",
+          "e_80b6fb0b18eaffebd0941e68f4c3c447aa6dbdba617be0a48b66acd4851ddb8f"
+        ],
+        "evidence_status": "insufficient",
+        "evidence_direction": {
+          "e_1f144c03dfaa21807d7bd56f70e2286e5dd86b023b177271c58325b7d6ccc909": "neutral",
+          "e_1fba9b0b2d2a54d2de45e050f960e4484342fc798e8ea7c41f3b0da5af197ca6": "neutral",
+          "e_80b6fb0b18eaffebd0941e68f4c3c447aa6dbdba617be0a48b66acd4851ddb8f": "neutral"
+        },
+        "evidence_annotations": {
+          "e_1f144c03dfaa21807d7bd56f70e2286e5dd86b023b177271c58325b7d6ccc909": {
+            "direction": "neutral",
+            "aspects": {
+              "quiet": true
+            },
+            "environment_match": false,
+            "retrieval_direction": "neutral",
+            "variant_verified": false,
+            "owner_match": true,
+            "variant_match": null,
+            "quote_match": true,
+            "allowed_claim_scope": "parent_product_only"
+          },
+          "e_1fba9b0b2d2a54d2de45e050f960e4484342fc798e8ea7c41f3b0da5af197ca6": {
+            "direction": "neutral",
+            "aspects": {
+              "quiet": true
+            },
+            "environment_match": false,
+            "retrieval_direction": "neutral",
+            "variant_verified": false,
+            "owner_match": true,
+            "variant_match": null,
+            "quote_match": true,
+            "allowed_claim_scope": "parent_product_only"
+          },
+          "e_80b6fb0b18eaffebd0941e68f4c3c447aa6dbdba617be0a48b66acd4851ddb8f": {
+            "direction": "neutral",
+            "aspects": {
+              "quiet": false
+            },
+            "environment_match": true,
+            "retrieval_direction": "neutral",
+            "variant_verified": false,
+            "owner_match": true,
+            "variant_match": null,
+            "quote_match": true,
+            "allowed_claim_scope": "parent_product_only"
+          }
+        },
+        "hard_checks": {
+          "category": "satisfied",
+          "budget": "satisfied",
+          "number_pad": "satisfied"
+        },
+        "score": 0.03252247488101534,
+        "display_metadata": {
+          "price_scope": "parent_product",
+          "price_observed_at": null,
+          "price_applicable_to_displayed_variant": false,
+          "price_label": "Historical parent-product price; date unknown",
+          "live_price_verified": false,
+          "live_stock_verified": false,
+          "image_visually_verified": null,
+          "verification": {
+            "item_id": "B075M92NQV",
+            "model": "unverified",
+            "image_access": "reachable",
+            "image_consistency": "unchecked",
+            "product_link": "unchecked",
+            "price_scope": "parent_product",
+            "price_applicable_to_displayed_variant": false,
+            "price_observed_at": null,
+            "identity_checked_at": null,
+            "identity_checked_on": null,
+            "image_access_checked_at": "2026-12-09T03:16:14Z",
+            "method": "no identity corroboration",
+            "source_url": null,
+            "rejected_candidate": null,
+            "reason": "Historical price belongs to parent-keyed metadata; no timestamp or child-specific price binding. Rejected candidate does not prove the whole parent product is a mismatch."
+          }
+        }
+      },
+      {
+        "item_id": "B0B913XQX7",
+        "sources": [
+          "text",
+          "review"
+        ],
+        "component_scores": {
+          "text": 0.015625,
+          "review": 0.016129032258064516
+        },
+        "als_score": null,
+        "evidence_ids": [
+          "e_b5907bb74630c4886b04c9017e9911d3733ad89ee2bcff6dd4f4cd7a222e02f1",
+          "e_2a0fa2c72996aa30a73304bac112eaa88d7ec59907063396eef36140e62982d7",
+          "e_60e9871e0aaf00eeb99536905c73599dc26f74cbad0f6f5673aafebf431b1c9a"
+        ],
+        "evidence_status": "insufficient",
+        "evidence_direction": {
+          "e_b5907bb74630c4886b04c9017e9911d3733ad89ee2bcff6dd4f4cd7a222e02f1": "neutral",
+          "e_2a0fa2c72996aa30a73304bac112eaa88d7ec59907063396eef36140e62982d7": "neutral",
+          "e_60e9871e0aaf00eeb99536905c73599dc26f74cbad0f6f5673aafebf431b1c9a": "neutral"
+        },
+        "evidence_annotations": {
+          "e_b5907bb74630c4886b04c9017e9911d3733ad89ee2bcff6dd4f4cd7a222e02f1": {
+            "direction": "neutral",
+            "aspects": {
+              "quiet": false
+            },
+            "environment_match": false,
+            "retrieval_direction": "neutral",
+            "variant_verified": false,
+            "owner_match": true,
+            "variant_match": null,
+            "quote_match": true,
+            "allowed_claim_scope": "parent_product_only"
+          },
+          "e_2a0fa2c72996aa30a73304bac112eaa88d7ec59907063396eef36140e62982d7": {
+            "direction": "neutral",
+            "aspects": {
+              "quiet": false
+            },
+            "environment_match": false,
+            "retrieval_direction": "neutral",
+            "variant_verified": false,
+            "owner_match": true,
+            "variant_match": null,
+            "quote_match": true,
+            "allowed_claim_scope": "parent_product_only"
+          },
+          "e_60e9871e0aaf00eeb99536905c73599dc26f74cbad0f6f5673aafebf431b1c9a": {
+            "direction": "neutral",
+            "aspects": {
+              "quiet": false
+            },
+            "environment_match": false,
+            "retrieval_direction": "neutral",
+            "variant_verified": false,
+            "owner_match": true,
+            "variant_match": null,
+            "quote_match": true,
+            "allowed_claim_scope": "parent_product_only"
+          }
+        },
+        "hard_checks": {
+          "category": "satisfied",
+          "budget": "satisfied",
+          "number_pad": "satisfied"
+        },
+        "score": 0.031754032258064516,
+        "display_metadata": {
+          "price_scope": "parent_product",
+          "price_observed_at": null,
+          "price_applicable_to_displayed_variant": false,
+          "price_label": "Historical parent-product price; date unknown",
+          "live_price_verified": false,
+          "live_stock_verified": false,
+          "image_visually_verified": null,
+          "verification": {
+            "item_id": "B0B913XQX7",
+            "model": "unverified",
+            "image_access": "reachable",
+            "image_consistency": "unchecked",
+            "product_link": "unchecked",
+            "price_scope": "parent_product",
+            "price_applicable_to_displayed_variant": false,
+            "price_observed_at": null,
+            "identity_checked_at": null,
+            "identity_checked_on": null,
+            "image_access_checked_at": "2026-12-09T03:16:14Z",
+            "method": "no identity corroboration",
+            "source_url": null,
+            "rejected_candidate": null,
+            "reason": "Historical price belongs to parent-keyed metadata; no timestamp or child-specific price binding. Rejected candidate does not prove the whole parent product is a mismatch."
+          }
+        }
+      }
+    ],
+    "personalization_status": "anonymous",
+    "fallback_reason": null,
+    "valid_feedback_count": 0,
+    "eligible_count": 9,
+    "price_filter_basis": "Historical parent-product price; date unknown"
+  }
+}

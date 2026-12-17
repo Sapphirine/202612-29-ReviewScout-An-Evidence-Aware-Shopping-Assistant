@@ -1,0 +1,11 @@
+{
+  "author_type": "AI subagent",
+  "conversation_inherited": false,
+  "author_reports_no_development_rankings_seen": true,
+  "permitted_input_hashes": {
+    "catalog_for_author.json": "17bc742dfa72a4e58f050be207eb8182129518969171c60832e76336e75ab5bc",
+    "author_input_template.json": "01d9cd666ab0f7d72e7e1e86456fbdda4b519bfc7cbecf8770a3187238ca24a5",
+    "protocol.json": "46482f0ffc108dee82d1e39b01e90eb5fea0d9858a41f225e524c6787c51a5e3"
+  },
+  "human_judging": "pending"
+}

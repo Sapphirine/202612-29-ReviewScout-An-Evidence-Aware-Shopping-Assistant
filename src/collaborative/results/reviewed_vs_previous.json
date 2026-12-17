@@ -1,0 +1,289 @@
+{
+  "training": {
+    "ratings.parquet": {
+      "previous_sha256": "826dadfe4938647eb4d745e4585e7a80788b357c587b3448009733031ab579fc",
+      "reviewed_sha256": "826dadfe4938647eb4d745e4585e7a80788b357c587b3448009733031ab579fc",
+      "identical": true
+    },
+    "mapping.parquet": {
+      "previous_sha256": "4e7b94f20faa5f2d59adb9c98de8359e73bc387746aa9152b3404c3cca7f8b00",
+      "reviewed_sha256": "4e7b94f20faa5f2d59adb9c98de8359e73bc387746aa9152b3404c3cca7f8b00",
+      "identical": true
+    },
+    "split.json": {
+      "previous_sha256": "cf08f4396fb125b6e9dad4e05218b5da35310d4d55a612e422003ff57ce16fc0",
+      "reviewed_sha256": "cf08f4396fb125b6e9dad4e05218b5da35310d4d55a612e422003ff57ce16fc0",
+      "identical": true
+    }
+  },
+  "category_changes": [
+    {
+      "item_id": "B00N2M9KQS",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B00O31KX22",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B010CQ4LRE",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B015643O52",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B019IHBIV0",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B01HCGD498",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B01M68KNI4",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B076DVY27X",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B0792VNG1N",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B07BF76P3Q",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B07D9CC1DX",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B07GWCXCY4",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B07GZLNFM7",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B07H8SRGXP",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B07JR39KDV",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B07JYYT5G6",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B07K75LPT3",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B07KGGWMQZ",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B07SL8VKDR",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B07W5WL6NJ",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B07X8XNPYX",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B07XLMCVF2",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B07Y7WDLG8",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B07YWNTVBB",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B07ZJK3B5H",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B082D66J7X",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B087382ZH7",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B089713XVB",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B089CNGZCW",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B08B671FZZ",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B08DMMBZXV",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B08F4B4721",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B08S3FFXS9",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B08SLH5JFJ",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B08W3BY394",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B08XYNRQ18",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B091HW6T34",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B09DK4T2C9",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B09FQ3VK1H",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B09GK26HYM",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B09NRJC3DM",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B09NTPZM65",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B09R4N2QXZ",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B09T6DSTH4",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B0B2QFQQR6",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B0B38CSBHJ",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B0B4NWM26V",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B0B4S627VC",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B0B59YDLCM",
+      "old": "wearables",
+      "new": "accessories"
+    },
+    {
+      "item_id": "B0B9JWRXJ4",
+      "old": "wearables",
+      "new": "accessories"
+    }
+  ],
+  "product_field_change_counts": {
+    "item_id": 0,
+    "category": 50,
+    "title": 0,
+    "product_text": 0,
+    "price_usd": 0,
+    "detail_asin": 8,
+    "image_url": 4,
+    "product_url": 8,
+    "attributes": 0
+  },
+  "removed_evidence": 6074,
+  "added_evidence": 0,
+  "removed_evidence_other_child_only": true,
+  "removed_reviews": 1719,
+  "removed_by_item": {
+    "B07S764D9V": 6074
+  }
+}

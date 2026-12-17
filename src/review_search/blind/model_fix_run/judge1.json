@@ -1,0 +1,530 @@
+{
+  "cards": {
+    "aad1193d0bbc4571": {
+      "verdict": "hard_violation",
+      "note": "C3000 是两口线缆调制解调器路由器，型号及品类均不符"
+    },
+    "e15605693c3c4ba5": {
+      "verdict": "hard_violation",
+      "note": "R6120 是四口百兆 Wi-Fi 路由器"
+    },
+    "1c0267e755aa4db7": {
+      "verdict": "hard_violation",
+      "note": "TP-Link 的 16 口非网管交换机，型号及端口数不符"
+    },
+    "fbef9cc26a814af0": {
+      "verdict": "2",
+      "note": "$499，明确列出认证翻新的 D3200 和两支指定镜头"
+    },
+    "a8b348a051aa4c35": {
+      "verdict": "hard_violation",
+      "note": "LaView 室内安防摄像机"
+    },
+    "720d75901d75467f": {
+      "verdict": "hard_violation",
+      "note": "Canon Rebel SL1，规格为 18–55 mm 单镜头套装"
+    },
+    "5ab4fa779f75408d": {
+      "verdict": "hard_violation",
+      "note": "Nikon Coolpix L330 一体式相机"
+    },
+    "81ff20d2855f426d": {
+      "verdict": "hard_violation",
+      "note": "1 TB USB 便携硬盘，非指定 NAS"
+    },
+    "ec67409a42734e1e": {
+      "verdict": "hard_violation",
+      "note": "Seagate 4 TB 独立硬盘，非装盘 NAS"
+    },
+    "9293e0fa7d094964": {
+      "verdict": "hard_violation",
+      "note": "2 TB My Cloud Home 型号与 SKU 均不符"
+    },
+    "9cb1aed7067b49a2": {
+      "verdict": "hard_unknown",
+      "note": "$19.99、无线和 IPX5 明确，耳挂未证实"
+    },
+    "39f4f7097bb3498c": {
+      "verdict": "2",
+      "note": "$35.99、蓝牙、可调硅胶耳挂及宣传防水均明确，面向跑步"
+    },
+    "8336ad5edb5b4246": {
+      "verdict": "hard_unknown",
+      "note": "无线、防水和价格符合，未说明是否配过耳挂钩"
+    },
+    "0effe1843fec4e99": {
+      "verdict": "hard_violation",
+      "note": "7Hz Salnotes Zero 蓝色带麦款，型号、颜色和麦克风均不符"
+    },
+    "24d487575ec44927": {
+      "verdict": "hard_violation",
+      "note": "型号及无麦可换线符合，但展示紫色"
+    },
+    "f91ae50212ac411a": {
+      "verdict": "2",
+      "note": "$49.99，标题和详情确认黑色无麦 KZ ZS10 Pro 与可拆 2 针线"
+    },
+    "162c8fc9c7de4139": {
+      "verdict": "hard_violation",
+      "note": "JLab 蓝牙耳机，带麦且非指定型号"
+    },
+    "5e537fe778304a21": {
+      "verdict": "hard_violation",
+      "note": "Philips 32 英寸 16:9 曲面屏，型号及尺寸不符"
+    },
+    "c5fa11811ad6442a": {
+      "verdict": "hard_violation",
+      "note": "Sceptre 24 英寸，非指定 LG 型号"
+    },
+    "96de1da3a8e94b24": {
+      "verdict": "hard_violation",
+      "note": "Samsung 23.5 英寸，非指定 LG 型号"
+    },
+    "2cc8cd7e9dc34272": {
+      "verdict": "2",
+      "note": "$949.99，38BN95C-W、翻新、38 英寸曲面超宽和 Thunderbolt 3 均明确"
+    },
+    "4e2a7e7bb1f24ba1": {
+      "verdict": "1",
+      "note": "封闭有线且 $72.39；产品面向音乐欣赏，评论认为适合录音室及播客"
+    },
+    "cfbd18b23c71420f": {
+      "verdict": "0",
+      "note": "封闭且便宜，但为单声道教室耳机，仅明确与单声道录放机搭配"
+    },
+    "524e363bd3ce44cd": {
+      "verdict": "hard_violation",
+      "note": "是配超薄扬声器的睡眠头带，不是封闭式录音耳罩"
+    },
+    "e3dda6df22534923": {
+      "verdict": "hard_violation",
+      "note": "蓝牙睡眠眼罩头带，不是封闭式监听耳机"
+    },
+    "e1448914c21c45d2": {
+      "verdict": "hard_unknown",
+      "note": "型号、32 英寸级、4K 和 $699.99 符合，USB-C 标题 65 W、正文 90 W"
+    },
+    "9f24e524bff54a3b": {
+      "verdict": "hard_violation",
+      "note": "INNOCN 27 英寸，非 BenQ PD3205U"
+    },
+    "7f6cfc3eb930483a": {
+      "verdict": "hard_violation",
+      "note": "Philips 322E1C，分辨率为 1080p"
+    },
+    "d0d250d986ce4155": {
+      "verdict": "hard_violation",
+      "note": "售卖摄像头配件太阳能板"
+    },
+    "3f41b132bda546a8": {
+      "verdict": "hard_unknown",
+      "note": "$41.99、室外 Wi-Fi 与夜视明确，未确认电池供电"
+    },
+    "be9279044619415a": {
+      "verdict": "2",
+      "note": "$42.47、电池、2.4 GHz Wi-Fi、户外防护及红外夜视均明确"
+    },
+    "73b464412b054771": {
+      "verdict": "hard_unknown",
+      "note": "$18.99，只有有线及内置麦克风信息，未确认杆麦和单 TRRS"
+    },
+    "debf0972174b4b34": {
+      "verdict": "hard_violation",
+      "note": "蓝牙头带和内置麦克风，不能以单 TRRS 连接"
+    },
+    "e34c8b86348747a7": {
+      "verdict": "hard_violation",
+      "note": "虽有 3.5 mm 插头，说明明确写无麦克风"
+    },
+    "48ab5026c5114dfb": {
+      "verdict": "hard_violation",
+      "note": "有数字小键盘，但通过 2.4 GHz 无线连接"
+    },
+    "1da2d80fb9894a42": {
+      "verdict": "2",
+      "note": "$10，全尺寸独立数字区和 USB 有线连接适合发票金额录入"
+    },
+    "98de368d5a2c43c7": {
+      "verdict": "hard_violation",
+      "note": "键盘通过 USB 接收器无线连接"
+    },
+    "7f477190fd4945db": {
+      "verdict": "hard_violation",
+      "note": "有线控及被动隔音，非完全无线"
+    },
+    "70ea4379a8c648af": {
+      "verdict": "hard_unknown",
+      "note": "真无线和充电盒明确，只说明耳塞贴合隔音，未确认 ANC"
+    },
+    "7a35b44775ba47b6": {
+      "verdict": "hard_unknown",
+      "note": "真无线和充电盒有依据，CVC 8.0 用于通话，播放 ANC 未证实"
+    },
+    "198942e08b304f6d": {
+      "verdict": "hard_unknown",
+      "note": "真无线和充电盒有依据，未确认 ANC"
+    },
+    "0f1867d525c745c1": {
+      "verdict": "hard_violation",
+      "note": "Wyze 户外安防摄像机加基站"
+    },
+    "b9452c9041aa4b3a": {
+      "verdict": "hard_violation",
+      "note": "ZUMIMALL 户外安防摄像机"
+    },
+    "606c16329fd14b81": {
+      "verdict": "hard_violation",
+      "note": "Nikon D3200 双镜头套装，型号及机身单售要求不符"
+    },
+    "d0a97d0dee28466e": {
+      "verdict": "hard_violation",
+      "note": "Nikon Coolpix L330，非指定机身"
+    },
+    "a172203c93f340be": {
+      "verdict": "2",
+      "note": "$60，22 英寸级 LED 背光全高清桌面屏，可满足邮箱和表格使用"
+    },
+    "b96072774946499b": {
+      "verdict": "hard_violation",
+      "note": "19 英寸级，尺寸不符"
+    },
+    "97e5e8e25343470f": {
+      "verdict": "hard_violation",
+      "note": "20 英寸，尺寸不符"
+    },
+    "6935f9da451b4ae2": {
+      "verdict": "2",
+      "note": "$38.59，黄键配大号粗体黑字，明确为低视力用户设计"
+    },
+    "39755251b0c54ff9": {
+      "verdict": "hard_violation",
+      "note": "黑色款；大键帽也不等同于大号字符"
+    },
+    "e830c2fcd8a34a84": {
+      "verdict": "hard_violation",
+      "note": "白橙款，非指定黄色键帽"
+    },
+    "9ca716808349403d": {
+      "verdict": "hard_violation",
+      "note": "全尺寸黑款，非黄色键帽"
+    },
+    "d927ded86fe34ce3": {
+      "verdict": "hard_violation",
+      "note": "D6400-100NAS 是 DSL 调制解调器，型号和接入方式不符"
+    },
+    "35d8573823c249ef": {
+      "verdict": "hard_violation",
+      "note": "R6120 AC1200 Wi-Fi 路由器，非指定 DOCSIS 网关"
+    },
+    "a22ad774447541b6": {
+      "verdict": "2",
+      "note": "$139.38，C3000-100NAS、N300 Wi-Fi、DOCSIS 3.0 网关均明确"
+    }
+  },
+  "citations": {
+    "d0e4268faafc4e69": {
+      "verdict": "unsupported",
+      "note": "谈的是 Xfinity 认证调制解调器"
+    },
+    "c8a4bddbc501488a": {
+      "verdict": "unsupported",
+      "note": "只推荐 NETGEAR Genie 应用"
+    },
+    "e6377d68e8bc45aa": {
+      "verdict": "unsupported",
+      "note": "称赞路由器，未涉及可堆叠交换机"
+    },
+    "6c7feedb71b24b24": {
+      "verdict": "unsupported",
+      "note": "仅称应具备千兆接口，未涉及指定交换机"
+    },
+    "ab4da3c731734b7d": {
+      "verdict": "unsupported",
+      "note": "明确评价的是 16 口 TP-Link 交换机"
+    },
+    "f160e0b1f5f04c52": {
+      "verdict": "unsupported",
+      "note": "建议机身和镜头分开选，未证实双镜头翻新套装"
+    },
+    "93aaac9a44ee4f71": {
+      "verdict": "unsupported",
+      "note": "仅确认 D3200 和 18–55 mm，未证实第二支镜头或翻新状态"
+    },
+    "004c530fc74b4f5c": {
+      "verdict": "unsupported",
+      "note": "泛泛称赞安防摄像机"
+    },
+    "d7cfd809a3fe4e34": {
+      "verdict": "unsupported",
+      "note": "D3200 是评论者之前使用的机身"
+    },
+    "6959bf2d3e8c4ea4": {
+      "verdict": "unsupported",
+      "note": "只谈以后愿意多花钱买镜头"
+    },
+    "4ae42d9876d84c1c": {
+      "verdict": "unsupported",
+      "note": "比较镜头伸缩设计，未证实指定套装"
+    },
+    "99303d6ad9604331": {
+      "verdict": "wrong_attribution",
+      "note": "引文明确评价 2 TB 容量，展示的是 1 TB 版本"
+    },
+    "9ef280347ce9488a": {
+      "verdict": "unsupported",
+      "note": "偏好 WD 便携存储，未涉及指定 NAS"
+    },
+    "477d4061ee634120": {
+      "verdict": "unsupported",
+      "note": "只肯定硬盘用于 NAS 存储"
+    },
+    "92d6bc90b7a14f98": {
+      "verdict": "unsupported",
+      "note": "明确否认所评产品是所需的 NAS 类型"
+    },
+    "b5a6cbf0d3b7472f": {
+      "verdict": "unsupported",
+      "note": "只说订购了耳机"
+    },
+    "329a74d1382d4aa6": {
+      "verdict": "support",
+      "note": "直接提到耳挂让佩戴更稳"
+    },
+    "068cf310fd044296": {
+      "verdict": "unsupported",
+      "note": "长时间做家务与庭院工作未证实运动时的稳固佩戴"
+    },
+    "f6f05d68a7ac457d": {
+      "verdict": "support",
+      "note": "明确表示以往常掉的耳塞问题在这款上没有出现"
+    },
+    "a7f925f44f524323": {
+      "verdict": "unsupported",
+      "note": "谈另一款耳机的带麦换线选择"
+    },
+    "3df99de3c73e46e6": {
+      "verdict": "unsupported",
+      "note": "支持 KZ 可换线，未确认所需黑色无麦版本"
+    },
+    "57812c4a8dc848c1": {
+      "verdict": "unsupported",
+      "note": "只描述购买 KZ 的缘由"
+    },
+    "33d50166ecd04b93": {
+      "verdict": "support",
+      "note": "直接点名 ZS10 Pro 并描述为其制作定制耳模"
+    },
+    "cb017e577372443b": {
+      "verdict": "unsupported",
+      "note": "AS10 是旧款，只说升级，未指明当前具体型号"
+    },
+    "d0843b7df1884520": {
+      "verdict": "unsupported",
+      "note": "仅评价使用复杂"
+    },
+    "ac3bae474a304183": {
+      "verdict": "unsupported",
+      "note": "打算换另一款无连线 JLab，与指定 KZ 无关"
+    },
+    "4450ec61599a4556": {
+      "verdict": "unsupported",
+      "note": "仅称赞这款曲面监视器及价格"
+    },
+    "c0b1ac4b17574fa9": {
+      "verdict": "unsupported",
+      "note": "Samsung 和 Monoprice 是评论者的其他显示器"
+    },
+    "858cc2d41ca44383": {
+      "verdict": "unsupported",
+      "note": "只泛泛称赞性价比"
+    },
+    "500a431deacf4bf9": {
+      "verdict": "unsupported",
+      "note": "只谈曲面屏看起来更舒服"
+    },
+    "e702ea8f8ef244a9": {
+      "verdict": "unsupported",
+      "note": "27 英寸 LG 是被替换的旧显示器"
+    },
+    "528cf8c7489c4719": {
+      "verdict": "unsupported",
+      "note": "只提考虑改用更多曲面显示器"
+    },
+    "30172bb6149649d4": {
+      "verdict": "support",
+      "note": "明确推荐录音室及播客使用，并给出声音还原的理由"
+    },
+    "b7db9c880e754df9": {
+      "verdict": "unsupported",
+      "note": "为漏检设备监听，与播客录音用途不同"
+    },
+    "b31c6e1554de4d42": {
+      "verdict": "unsupported",
+      "note": "只说耳机会移动"
+    },
+    "08a70a08097343d2": {
+      "verdict": "unsupported",
+      "note": "谈睡前听节目和计时器，不涉及录音"
+    },
+    "7594d78a8942410d": {
+      "verdict": "unsupported",
+      "note": "描述睡前播放播客，不是录音监听"
+    },
+    "118fc91914c4492b": {
+      "verdict": "unsupported",
+      "note": "仅证实有被动 USB 集线器，未确认 USB-C 供电规格"
+    },
+    "f3c0dc45fbce45fb": {
+      "verdict": "unsupported",
+      "note": "评论者未测试 USB-C，不支持所需规格"
+    },
+    "90d0114f708f4f2e": {
+      "verdict": "unsupported",
+      "note": "只讨论画面、支架、HDMI 和 DP"
+    },
+    "deed21da2c564c9d": {
+      "verdict": "unsupported",
+      "note": "提及其他 4K 显示器，不证实当前卡的型号或规格"
+    },
+    "5278703264e74bce": {
+      "verdict": "wrong_attribution",
+      "note": "引文点名使用 Wyze 摄像头，展示商品是外接太阳能板"
+    },
+    "f0c3b370d68a43b2": {
+      "verdict": "support",
+      "note": "明确确认夜视功能"
+    },
+    "e124f7451be643f4": {
+      "verdict": "support",
+      "note": "确认评论所说的摄像头使用 Wi-Fi"
+    },
+    "ff2e9b5082114747": {
+      "verdict": "support",
+      "note": "具体肯定夜视效果"
+    },
+    "726f9268a3cb4eb1": {
+      "verdict": "support",
+      "note": "报告夜视和户外使用经历；不据此认定展示款的防护等级"
+    },
+    "afb00905f6a14abc": {
+      "verdict": "unsupported",
+      "note": "只描述售后更换耳机"
+    },
+    "f441991920914a40": {
+      "verdict": "unsupported",
+      "note": "只说女儿喜欢耳机"
+    },
+    "07dc51b3c4064edc": {
+      "verdict": "unsupported",
+      "note": "只说耳机会移动"
+    },
+    "b6a16125f7314c8b": {
+      "verdict": "unsupported",
+      "note": "只说女儿喜欢耳机"
+    },
+    "1d0a0945b3cd4317": {
+      "verdict": "unsupported",
+      "note": "泛评价格与布局感受，未确认连接或数字区"
+    },
+    "9571d68151654fde": {
+      "verdict": "unsupported",
+      "note": "泛泛称赞键盘"
+    },
+    "6d9b2accf84c4c95": {
+      "verdict": "support",
+      "note": "具体提到数字区和该区内的退格键"
+    },
+    "656fe5b4570046e4": {
+      "verdict": "unsupported",
+      "note": "当耳塞使用的经历不能证实主动降噪"
+    },
+    "e79b7c4464ef4e71": {
+      "verdict": "unsupported",
+      "note": "明确不确定是否主动降噪，只描述贴合隔音"
+    },
+    "77edc986fb8a42f4": {
+      "verdict": "unsupported",
+      "note": "没听见邻居不能区分主动降噪和被动隔音"
+    },
+    "b0c8f4c5de454967": {
+      "verdict": "support",
+      "note": "明确提到配套盒子及其损坏影响耳机使用"
+    },
+    "df5d31f5042d4e6c": {
+      "verdict": "unsupported",
+      "note": "只说订购了无线耳机"
+    },
+    "b8a823f5221f485c": {
+      "verdict": "unsupported",
+      "note": "考虑再买一些当前摄像机，未涉及 D800E 机身"
+    },
+    "6318ee1c6cd24058": {
+      "verdict": "unsupported",
+      "note": "买的是安防摄像头和基站"
+    },
+    "40eeadf249094c7f": {
+      "verdict": "unsupported",
+      "note": "只感谢摄像机公司协助"
+    },
+    "9b58bb873f974f07": {
+      "verdict": "unsupported",
+      "note": "描述用镜头拍摄旅行照片，没有确认 D800E 或机身单售"
+    },
+    "20f21c5ec6494f6f": {
+      "verdict": "unsupported",
+      "note": "只是建议分开购买机身与镜头"
+    },
+    "01a41505659746dc": {
+      "verdict": "unsupported",
+      "note": "只谈 Nikon 的评分"
+    },
+    "7ba6859a021f4a0d": {
+      "verdict": "support",
+      "note": "同一变体的评论明确推荐给视力不佳的用户"
+    },
+    "ac76b5b79f49423c": {
+      "verdict": "unsupported",
+      "note": "只说实物符合照片，未描述大字或黄键"
+    },
+    "d9737cb571394bc5": {
+      "verdict": "unsupported",
+      "note": "描述手感和静音，不涉及易读性"
+    },
+    "337c797693a24b7e": {
+      "verdict": "unsupported",
+      "note": "评价漏键，未涉及低视力可读性"
+    },
+    "dc90fbadd93446d5": {
+      "verdict": "unsupported",
+      "note": "只说喜欢配色，没有确认黄键或大字"
+    },
+    "171cb82234034b09": {
+      "verdict": "unsupported",
+      "note": "提供替换黏键键盘的场景，未涉及低视力"
+    },
+    "b367d3270ba04dd1": {
+      "verdict": "unsupported",
+      "note": "明确说的是 ADSL 设备，不支持 DOCSIS 换机"
+    },
+    "ceadccf6d0ef4b20": {
+      "verdict": "unsupported",
+      "note": "描述排查 Wi-Fi 连接，未确认指定线缆网关"
+    },
+    "ab7f85af4f2d44e5": {
+      "verdict": "unsupported",
+      "note": "泛评 NETGEAR 路由器更好，没确认 C3000"
+    },
+    "f6b0281e99db4dde": {
+      "verdict": "unsupported",
+      "note": "只说明偏好 NETGEAR Wi-Fi 路由器"
+    },
+    "aebff7a5f3414240": {
+      "verdict": "support",
+      "note": "点名 C3000，并说明成功设置无线网络"
+    },
+    "9c290bb799b44816": {
+      "verdict": "support",
+      "note": "虽为截断文字，仍明确标出 C3000 有线电视调制解调器路由器"
+    }
+  }
+}

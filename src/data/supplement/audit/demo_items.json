@@ -1,0 +1,238 @@
+{
+  "schema_version": "1.0",
+  "release_id": "a-electronics-20261209-v2",
+  "target": {
+    "categories": 3,
+    "items_per_category": 3
+  },
+  "status": "verified_offline_historical_price_demo",
+  "price_display_requirement": "Show Historical parent-product price; date unknown; not live or child-specific price. Same qualifier required in budget explanations.",
+  "image_validation_method": "Legacy visual check OR confirmed child-page MAIN asset attribution plus HTTP image response; new images not visually inspected.",
+  "items": [
+    {
+      "release_id": "a-electronics-20261209-v2",
+      "category": "earbuds",
+      "item_id": "B07S764D9V",
+      "detail_asin": "B00E4LGTYC",
+      "evidence_ids": [
+        "e_0058fe8431c8408b6edb38337a0748eaa3e4d5244113b2e5ed120b084f04be39",
+        "e_018370ea369c09f4d01f547521c6efc2e91982842376533a879c46eb366161d4",
+        "e_05614166d920e3d1e3ccd1c17c6108badcc0ebf23090247710631ad53fadd6ee"
+      ],
+      "english_request": "Find earbuds and explain the review evidence; distinguish parent-level feedback from a verified model.",
+      "demo_ready": true,
+      "verified_conditions": {
+        "valid_price": true,
+        "with_parent_evidence": true,
+        "confirmed_variant": true,
+        "confirmed_variant_evidence": true,
+        "price_scope_clear": true,
+        "image_verified": true,
+        "link_confirmed": true
+      },
+      "missing_conditions": [],
+      "audit_reference": "verification_status.json#B07S764D9V",
+      "selection": "manually targeted categories, deterministic evidence-rich candidates; not an evaluation sample"
+    },
+    {
+      "release_id": "a-electronics-20261209-v2",
+      "category": "earbuds",
+      "item_id": "B08Y5LDGQB",
+      "detail_asin": "B08Y5LDGQB",
+      "evidence_ids": [
+        "e_067dc08efe61d41e6fbb53787b8b1bb3a723a342398633deb72f269541d6b27f",
+        "e_081b050c18df8fa5c23e242f27ea0f17ae838148d166c4e50c2a4f1eef5043bd",
+        "e_08a8d32073be65d6b6319937dde996e3c4b8ced17213dc44601d25a675fcf3b9"
+      ],
+      "english_request": "Find earbuds and explain the review evidence; distinguish parent-level feedback from a verified model.",
+      "demo_ready": true,
+      "verified_conditions": {
+        "valid_price": true,
+        "with_parent_evidence": true,
+        "confirmed_variant": true,
+        "confirmed_variant_evidence": true,
+        "price_scope_clear": true,
+        "image_verified": true,
+        "link_confirmed": true
+      },
+      "missing_conditions": [],
+      "audit_reference": "verification_status.json#B08Y5LDGQB",
+      "selection": "manually targeted categories, deterministic evidence-rich candidates; not an evaluation sample"
+    },
+    {
+      "release_id": "a-electronics-20261209-v2",
+      "category": "earbuds",
+      "item_id": "B09KT4P3M1",
+      "detail_asin": "B09JB8KPNW",
+      "evidence_ids": [
+        "e_000111492a873a42eb8d80d2a74d0418978b1d84d9cb6e022c59d4047ce84138",
+        "e_106ba1276e3f1a3b00b57778876cbf856c546c28d88185f34d1e96a368cdb7b3",
+        "e_285178643b0acfb6b823f30f46a13012bea92da5dd7d78502088a1c9fe158dc8"
+      ],
+      "english_request": "Find earbuds and explain the review evidence; distinguish parent-level feedback from a verified model.",
+      "demo_ready": true,
+      "verified_conditions": {
+        "valid_price": true,
+        "with_parent_evidence": true,
+        "confirmed_variant": true,
+        "confirmed_variant_evidence": true,
+        "price_scope_clear": true,
+        "image_verified": true,
+        "link_confirmed": true
+      },
+      "missing_conditions": [],
+      "audit_reference": "verification_status.json#B09KT4P3M1",
+      "selection": "manually targeted categories, deterministic evidence-rich candidates; not an evaluation sample"
+    },
+    {
+      "release_id": "a-electronics-20261209-v2",
+      "category": "speakers",
+      "item_id": "B008QQ9SB2",
+      "detail_asin": "B008QQ9SB2",
+      "evidence_ids": [
+        "e_0150eeda0ca80e82e030df92e18bec0e8539bfe45aae8f88ebde73835ae514d2",
+        "e_02192beb874344ede595e914ce20a0e50119bae035dfb112e81f812c4c3a3757",
+        "e_023a685b6a314d26e194ada03b4b0e13000e87d9267afacc13ee6d7de7311c60"
+      ],
+      "english_request": "Find speakers and explain the review evidence; distinguish parent-level feedback from a verified model.",
+      "demo_ready": true,
+      "verified_conditions": {
+        "valid_price": true,
+        "with_parent_evidence": true,
+        "confirmed_variant": true,
+        "confirmed_variant_evidence": true,
+        "price_scope_clear": true,
+        "image_verified": true,
+        "link_confirmed": true
+      },
+      "missing_conditions": [],
+      "audit_reference": "verification_status.json#B008QQ9SB2",
+      "selection": "manually targeted categories, deterministic evidence-rich candidates; not an evaluation sample"
+    },
+    {
+      "release_id": "a-electronics-20261209-v2",
+      "category": "speakers",
+      "item_id": "B075WKS4D8",
+      "detail_asin": "B075WKS4D8",
+      "evidence_ids": [
+        "e_013c3c2217946b51ee15a8daf4f6bcd2885bfe7925ec5f13ba7e98dd04e8ccab",
+        "e_0b124e654753e0d52246355b81e6193e4a953a66ec5f65476610ff06705e308d",
+        "e_0bd2adc500edfc331073a78989a9fa2a3ae10d84d0e56f5b11ce536f4795e43d"
+      ],
+      "english_request": "Find speakers and explain the review evidence; distinguish parent-level feedback from a verified model.",
+      "demo_ready": true,
+      "verified_conditions": {
+        "valid_price": true,
+        "with_parent_evidence": true,
+        "confirmed_variant": true,
+        "confirmed_variant_evidence": true,
+        "price_scope_clear": true,
+        "image_verified": true,
+        "link_confirmed": true
+      },
+      "missing_conditions": [],
+      "audit_reference": "verification_status.json#B075WKS4D8",
+      "selection": "manually targeted categories, deterministic evidence-rich candidates; not an evaluation sample"
+    },
+    {
+      "release_id": "a-electronics-20261209-v2",
+      "category": "speakers",
+      "item_id": "B00IN2WJUG",
+      "detail_asin": "B00IN2WJUG",
+      "evidence_ids": [
+        "e_008573e4fb090e1475bcbef510cf11ab4007d270986a5532eec75dd0972cc660",
+        "e_08fc0b092f8dfd38fd9a80f4ddf710ca61a63f455438cc6b3c13bf7149b506e5",
+        "e_0dad308d4e2e57eaadb31ca5d89e55861eccfa07fdc51c287e72d3d05c87654b"
+      ],
+      "english_request": "Find speakers and explain the review evidence; distinguish parent-level feedback from a verified model.",
+      "demo_ready": true,
+      "verified_conditions": {
+        "valid_price": true,
+        "with_parent_evidence": true,
+        "confirmed_variant": true,
+        "confirmed_variant_evidence": true,
+        "price_scope_clear": true,
+        "image_verified": true,
+        "link_confirmed": true
+      },
+      "missing_conditions": [],
+      "audit_reference": "verification_status.json#B00IN2WJUG",
+      "selection": "manually targeted categories, deterministic evidence-rich candidates; not an evaluation sample"
+    },
+    {
+      "release_id": "a-electronics-20261209-v2",
+      "category": "networking",
+      "item_id": "B00IF0JAIU",
+      "detail_asin": "B00IF0JAIU",
+      "evidence_ids": [
+        "e_012d48b2a4527e97c5fc5685d4e571f0aa4e8d0bc71285a43537645d8c8d6d47",
+        "e_023bfb8e6b43e5ff5f4aaf80311e9d0247ac9b910909602819656a074e0d9033",
+        "e_02cd7f524a83dc067c01633c77976c49ce7f8a2086c98af6e2e72966b809c9da"
+      ],
+      "english_request": "Find networking and explain the review evidence; distinguish parent-level feedback from a verified model.",
+      "demo_ready": true,
+      "verified_conditions": {
+        "valid_price": true,
+        "with_parent_evidence": true,
+        "confirmed_variant": true,
+        "confirmed_variant_evidence": true,
+        "price_scope_clear": true,
+        "image_verified": true,
+        "link_confirmed": true
+      },
+      "missing_conditions": [],
+      "audit_reference": "verification_status.json#B00IF0JAIU",
+      "selection": "manually targeted categories, deterministic evidence-rich candidates; not an evaluation sample"
+    },
+    {
+      "release_id": "a-electronics-20261209-v2",
+      "category": "networking",
+      "item_id": "B00634PLTW",
+      "detail_asin": "B00634PLTW",
+      "evidence_ids": [
+        "e_00fdfca787910e0c3c0555439c3c77b8e08e582e5a2813bb8c715db0adac4648",
+        "e_1b708f2275356811ee40dce750c772dd0486a77dfaeb42447ce812854077925d",
+        "e_23fc9223d9073dd5b76b86693518165cebec71126d001026579e0dd1a49ad027"
+      ],
+      "english_request": "Find networking and explain the review evidence; distinguish parent-level feedback from a verified model.",
+      "demo_ready": true,
+      "verified_conditions": {
+        "valid_price": true,
+        "with_parent_evidence": true,
+        "confirmed_variant": true,
+        "confirmed_variant_evidence": true,
+        "price_scope_clear": true,
+        "image_verified": true,
+        "link_confirmed": true
+      },
+      "missing_conditions": [],
+      "audit_reference": "verification_status.json#B00634PLTW",
+      "selection": "manually targeted categories, deterministic evidence-rich candidates; not an evaluation sample"
+    },
+    {
+      "release_id": "a-electronics-20261209-v2",
+      "category": "networking",
+      "item_id": "B07PZ7ZHG5",
+      "detail_asin": "B07PZ7ZHG5",
+      "evidence_ids": [
+        "e_0cca9c04f72f85018fdc812a2d326d1def9c8427108a5f152059fce04b4bc267",
+        "e_33f95e702017c59706a2d8b8daff11cb9a76b370c64dd9b047b4c64fcd2eda9a",
+        "e_45e59d2588e998c696450318707cb0a424593f5a249c1364636c8b56ea475fb5"
+      ],
+      "english_request": "Find networking and explain the review evidence; distinguish parent-level feedback from a verified model.",
+      "demo_ready": true,
+      "verified_conditions": {
+        "valid_price": true,
+        "with_parent_evidence": true,
+        "confirmed_variant": true,
+        "confirmed_variant_evidence": true,
+        "price_scope_clear": true,
+        "image_verified": true,
+        "link_confirmed": true
+      },
+      "missing_conditions": [],
+      "audit_reference": "verification_status.json#B07PZ7ZHG5",
+      "selection": "manually targeted categories, deterministic evidence-rich candidates; not an evaluation sample"
+    }
+  ]
+}

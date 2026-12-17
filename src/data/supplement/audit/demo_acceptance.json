@@ -1,0 +1,8 @@
+{
+  "selected_ready": 9,
+  "all_catalog_ready": 11,
+  "price_semantics": "historical parent-product price; observed date unknown; not child or live price",
+  "date_required": false,
+  "image_checks": "page-asset attribution and HTTP reachability; new visual inspection unavailable",
+  "B_C_display_checks": "pending"
+}

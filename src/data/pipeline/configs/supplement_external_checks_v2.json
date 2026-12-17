@@ -1,0 +1,187 @@
+{
+  "checked_on": "2026-12-09",
+  "method": "Web tool search and cached Amazon detail-page inspection; pinned metadata model comparison. No live availability or historical child-price claim.",
+  "checks": [
+    {
+      "item_id": "B077QGS9C6",
+      "url": "https://www.amazon.com/dp/B077QGS9C6",
+      "result": "tool_access_failed",
+      "reason": "Page not accessible through web tool; no identity conclusion."
+    },
+    {
+      "item_id": "B079ZNCN64",
+      "url": "https://www.amazon.com/dp/B079ZNCN64",
+      "result": "tool_access_failed",
+      "reason": "Page not accessible through web tool; no identity conclusion."
+    },
+    {
+      "item_id": "B01AS57B0I",
+      "urls": [
+        "https://www.amazon.com/dp/B01AS57B0I",
+        "https://www.amazon.com/dp/B00N32IC0W"
+      ],
+      "result": "tool_access_failed",
+      "reason": "Parent and observed child lookup failed; not evidence of a dead link."
+    },
+    {
+      "item_id": "B07TJLM1YM",
+      "urls": [
+        "https://www.amazon.com/dp/B07TJLM1YM",
+        "https://www.amazon.com/dp/B071WYXY6B"
+      ],
+      "result": "tool_access_failed",
+      "reason": "Parent and observed child lookup failed; not evidence of a dead link."
+    },
+    {
+      "item_id": "B07S764D9V",
+      "url": "https://www.amazon.com/dp/B00E4LGTYC",
+      "result": "partial_identity_corroboration",
+      "observed": "Cached page identifies Panasonic RP-TCM125-A blue in-ear headset. Pinned metadata model and color agree, and child occurs in source evidence.",
+      "limitations": [
+        "No visual image validation this round",
+        "No proof that historical parent price applies to this child",
+        "No catalog update; detail_asin stays null"
+      ]
+    },
+    {
+      "item_id": "B0BNY1L4JP",
+      "urls": [
+        "https://www.amazon.com/dp/B0BNY1L4JP",
+        "https://www.amazon.com/dp/B088GVPJBB"
+      ],
+      "result": "partial_title_corroboration",
+      "observed": "Parent lookup failed. Child cached page describes a black EDUPLINK 20W speaker; pinned metadata model is M6Pro. Title alone does not finish model identity verification.",
+      "limitations": [
+        "Model number and image not fully corroborated",
+        "Historical child price not established",
+        "No catalog update"
+      ]
+    }
+  ],
+  "next_required_source": "No additional data required for labeled historical parent-price offline demo; actual B/C display and ranking integration pending. Child-specific or live price claims remain unsupported.",
+  "large_collection_performed": false,
+  "followup_checks": [
+    {
+      "item_id": "B0BBDQRTWY",
+      "detail_asin": "B017M4IX8W",
+      "source_url": "https://www.amazon.com/dp/B017M4IX8W",
+      "checked_at": null,
+      "conclusion": "Amazon child page identifies the 99201 black wired keyboard alone, matching the metadata model and title. Browser image shows a black Verbatim wired full-size keyboard with numeric pad, without mouse.",
+      "image_url": "https://m.media-amazon.com/images/I/719LFu+MawL._AC_SL1500_.jpg",
+      "image_method": "Prior browser visual identity corroboration",
+      "price_scope": "parent_product",
+      "price_observed_at": null
+    },
+    {
+      "item_id": "B003EGY6Y8",
+      "detail_asin": "B003EGY6Y8",
+      "source_url": "https://www.amazon.com/dp/B003EGY6Y8",
+      "checked_at": null,
+      "conclusion": "Amazon page identifies ERGOGUYS CD-1038 yellow-key keyboard, matching source model and color. The same ASIN occurs in source reviews. Browser image shows yellow keys with black legends and a numeric pad.",
+      "image_url": "https://m.media-amazon.com/images/I/51sDiQIdMHL._AC_.jpg",
+      "image_method": "Prior browser visual identity corroboration",
+      "price_scope": "parent_product",
+      "price_observed_at": null
+    },
+    {
+      "item_id": "B09KT4P3M1",
+      "detail_asin": "B09JB8KPNW",
+      "source_url": "https://www.amazon.com/dp/B09JB8KPNW",
+      "checked_at": null,
+      "conclusion": "Amazon page lists the same JBLT130NCTWSBAM model, black color and child ASIN. Browser metadata image shows black JBL in-ear buds and charging case; source reviews contain this child ASIN.",
+      "image_url": "https://m.media-amazon.com/images/I/51RI5KppdXL._AC_SL1500_.jpg",
+      "image_method": "Prior browser visual identity corroboration",
+      "price_scope": "parent_product",
+      "price_observed_at": null
+    },
+    {
+      "item_id": "B00IF0JAIU",
+      "detail_asin": "B00IF0JAIU",
+      "source_url": "https://www.amazon.com/dp/B00IF0JAIU",
+      "checked_at": "2026-12-10T02:34:47.153219+00:00",
+      "conclusion": "Pinned metadata model/title and observed review child agree with cached product detail page: NETGEAR C3000-100NAS black modem router. Image is the selected child page MAIN/landingImage asset.",
+      "image_url": "https://m.media-amazon.com/images/I/6188uV34mnL._AC_SL1500_.jpg",
+      "image_method": "Exact page-to-ASIN-to-MAIN asset attribution; not human visual inspection. Browser runtime unavailable.",
+      "price_scope": "parent_product",
+      "price_observed_at": null
+    },
+    {
+      "item_id": "B00634PLTW",
+      "detail_asin": "B00634PLTW",
+      "source_url": "https://www.amazon.com/dp/B00634PLTW",
+      "checked_at": "2026-12-10T02:34:47.153219+00:00",
+      "conclusion": "Pinned metadata model/title and observed review child agree with cached product detail page: TP-Link TL-MR3020 portable router. Image is the selected child page MAIN/landingImage asset.",
+      "image_url": "https://m.media-amazon.com/images/I/41xC4SpYJ1L._AC_SL1000_.jpg",
+      "image_method": "Exact page-to-ASIN-to-MAIN asset attribution; not human visual inspection. Browser runtime unavailable.",
+      "price_scope": "parent_product",
+      "price_observed_at": null
+    },
+    {
+      "item_id": "B07PZ7ZHG5",
+      "detail_asin": "B07PZ7ZHG5",
+      "source_url": "https://www.amazon.com/dp/B07PZ7ZHG5",
+      "checked_at": "2026-12-10T02:34:47.153219+00:00",
+      "conclusion": "Pinned metadata model/title and observed review child agree with cached product detail page: ConBee II BN-600107 USB gateway. Image is the selected child page MAIN/landingImage asset.",
+      "image_url": "https://m.media-amazon.com/images/I/518WBfTjipL._AC_SL1500_.jpg",
+      "image_method": "Exact page-to-ASIN-to-MAIN asset attribution; not human visual inspection. Browser runtime unavailable.",
+      "price_scope": "parent_product",
+      "price_observed_at": null
+    },
+    {
+      "item_id": "B008QQ9SB2",
+      "detail_asin": "B008QQ9SB2",
+      "source_url": "https://www.amazon.com/dp/B008QQ9SB2",
+      "checked_at": "2026-12-10T02:34:47.153219+00:00",
+      "conclusion": "Pinned metadata model/title and observed review child agree with cached product detail page: Micca R-8C white single speaker, not pair. Image is the selected child page MAIN/landingImage asset.",
+      "image_url": "https://m.media-amazon.com/images/I/71k14+azJ1L._AC_SL1500_.jpg",
+      "image_method": "Exact page-to-ASIN-to-MAIN asset attribution; not human visual inspection. Browser runtime unavailable.",
+      "price_scope": "parent_product",
+      "price_observed_at": null
+    },
+    {
+      "item_id": "B075WKS4D8",
+      "detail_asin": "B075WKS4D8",
+      "source_url": "https://www.amazon.com/dp/B075WKS4D8",
+      "checked_at": "2026-12-10T02:34:47.153219+00:00",
+      "conclusion": "Pinned metadata model/title and observed review child agree with cached product detail page: Ultimate Ears MEGABLAST graphite model 984-000911. Image is the selected child page MAIN/landingImage asset.",
+      "image_url": "https://m.media-amazon.com/images/I/61S6Xq0k+UL._AC_SL1000_.jpg",
+      "image_method": "Exact page-to-ASIN-to-MAIN asset attribution; not human visual inspection. Browser runtime unavailable.",
+      "price_scope": "parent_product",
+      "price_observed_at": null
+    },
+    {
+      "item_id": "B00IN2WJUG",
+      "detail_asin": "B00IN2WJUG",
+      "source_url": "https://www.amazon.com/dp/B00IN2WJUG",
+      "checked_at": "2026-12-10T02:34:47.153219+00:00",
+      "conclusion": "Pinned metadata model/title and observed review child agree with cached product detail page: Samsung HW-H450 2.1 soundbar system. Image is the selected child page MAIN/landingImage asset.",
+      "image_url": "https://m.media-amazon.com/images/I/61vR2QaoBpL._AC_SL1500_.jpg",
+      "image_method": "Exact page-to-ASIN-to-MAIN asset attribution; not human visual inspection. Browser runtime unavailable.",
+      "price_scope": "parent_product",
+      "price_observed_at": null
+    },
+    {
+      "item_id": "B08Y5LDGQB",
+      "detail_asin": "B08Y5LDGQB",
+      "source_url": "https://www.amazon.com/dp/B08Y5LDGQB",
+      "checked_at": "2026-12-10T02:34:47.153219+00:00",
+      "conclusion": "Pinned metadata model/title and observed review child agree with cached product detail page: iMangoo-0488 white USB-C wired earbuds, page selected white variation. Image is the selected child page MAIN/landingImage asset.",
+      "image_url": "https://m.media-amazon.com/images/I/61i2KAzvneL._AC_SL1500_.jpg",
+      "image_method": "Exact page-to-ASIN-to-MAIN asset attribution; not human visual inspection. Browser runtime unavailable.",
+      "price_scope": "parent_product",
+      "price_observed_at": null
+    },
+    {
+      "item_id": "B07S764D9V",
+      "detail_asin": "B00E4LGTYC",
+      "source_url": "https://www.amazon.com/dp/B00E4LGTYC",
+      "checked_at": "2026-12-10T02:34:47.153219+00:00",
+      "conclusion": "Pinned metadata model/title and observed review child agree with cached product detail page: Panasonic RP-TCM125-A blue wired headset. Image is the selected child page MAIN/landingImage asset.",
+      "image_url": "https://m.media-amazon.com/images/I/51YN9hll+OL._AC_SL1500_.jpg",
+      "image_method": "Exact page-to-ASIN-to-MAIN asset attribution; not human visual inspection. Browser runtime unavailable.",
+      "price_scope": "parent_product",
+      "price_observed_at": null
+    }
+  ],
+  "browser_limitation": "CUA and native node computer runtime both failed to initialize: kernel asset path missing. New image checks use source page MAIN attribution and HTTP headers, not visual inspection."
+}

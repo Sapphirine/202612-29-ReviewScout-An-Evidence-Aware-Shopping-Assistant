@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "dimensions": {
+    "model": [
+      "confirmed",
+      "unverified",
+      "mismatch"
+    ],
+    "image_access": [
+      "reachable",
+      "unavailable",
+      "unchecked"
+    ],
+    "image_consistency": [
+      "consistent",
+      "mismatch",
+      "unchecked"
+    ],
+    "product_link": [
+      "confirmed",
+      "mismatch",
+      "unavailable",
+      "unchecked"
+    ],
+    "price_scope": [
+      "displayed_variant",
+      "parent_product",
+      "unknown"
+    ]
+  },
+  "legacy": {
+    "variant_status": {
+      "verified": "confirmed",
+      "unverified": "unverified",
+      "unresolved_no_verified_child": "unverified"
+    },
+    "image_check.status": {
+      "reachable_image": "reachable"
+    },
+    "image_status": {
+      "visually_consistent_with_model_color_and_bundle": "consistent",
+      "metadata_MAIN_unchecked": "unchecked",
+      "missing": "unchecked",
+      "confirmed_child_page_MAIN_asset": "consistent"
+    },
+    "link_status": {
+      "identity_confirmed_from_cached_product_page; live_stock_unverified": "confirmed",
+      "hidden_unverified_model": "unchecked"
+    }
+  },
+  "semantics": {
+    "unverified": "Insufficient identity evidence, not a negative finding",
+    "unchecked": "No check for this dimension; not equivalent to unavailable",
+    "mismatch": "Specific candidate contradicted by evidence; see rejected_candidate",
+    "confirmed": "Identity only, no live stock or price promise",
+    "price_observed_at": "null when unknown; never substitute download date",
+    "parent_product": "Price field is on parent-keyed metadata, not proof of specific child price"
+  },
+  "rejected_candidate_status": {
+    "model_revision_mismatch": "mismatch",
+    "color_mismatch": "mismatch",
+    "color_mismatch_secondary_source": "mismatch"
+  }
+}

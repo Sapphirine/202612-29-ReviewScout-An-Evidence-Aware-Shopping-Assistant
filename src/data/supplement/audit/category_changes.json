@@ -1,0 +1,306 @@
+{
+  "previous_version": "electronics-v1",
+  "version": "electronics-v2",
+  "changes": [
+    {
+      "item_id": "B00N2M9KQS",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B00O31KX22",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B010CQ4LRE",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B015643O52",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B019IHBIV0",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B01HCGD498",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B01M68KNI4",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B076DVY27X",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B0792VNG1N",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B07BF76P3Q",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B07D9CC1DX",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B07GWCXCY4",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B07GZLNFM7",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B07H8SRGXP",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B07JR39KDV",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B07JYYT5G6",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B07K75LPT3",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B07KGGWMQZ",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B07SL8VKDR",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B07W5WL6NJ",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B07X8XNPYX",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B07XLMCVF2",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B07Y7WDLG8",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B07YWNTVBB",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B07ZJK3B5H",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B082D66J7X",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B087382ZH7",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B089713XVB",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B089CNGZCW",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B08B671FZZ",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B08DMMBZXV",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B08F4B4721",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B08S3FFXS9",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B08SLH5JFJ",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B08W3BY394",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B08XYNRQ18",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B091HW6T34",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B09DK4T2C9",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B09FQ3VK1H",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B09GK26HYM",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B09NRJC3DM",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B09NTPZM65",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B09R4N2QXZ",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B09T6DSTH4",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B0B2QFQQR6",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B0B38CSBHJ",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B0B4NWM26V",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B0B4S627VC",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B0B59YDLCM",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    },
+    {
+      "item_id": "B0B9JWRXJ4",
+      "old_category": "wearables",
+      "new_category": "accessories",
+      "basis": "Exact source label Clips, Arm & Wristbands"
+    }
+  ]
+}

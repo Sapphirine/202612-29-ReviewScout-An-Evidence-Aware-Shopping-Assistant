@@ -1,0 +1,12 @@
+{
+  "release_id": "b-hybrid-20261210-v1",
+  "sentinels": 95,
+  "sentinel_purpose": "Deterministic package regression, not relevance evaluation",
+  "intentional_changes": [
+    "new algorithms",
+    "scene keywords changed from hard filtering to soft ranking"
+  ],
+  "old_monitor_rule": "Existing monitor-part exclusion retained; old frozen expectations not edited",
+  "serving_manifest_sha256": "0624a693a94440a87bb476136b0ca43575008aa8e1e6c98345d4b65e4de41a76",
+  "models_manifest_sha256": "910fc192af0990f384aa9a797d887aed0769d2cb3b59615a5e07dea57b9c31a4"
+}

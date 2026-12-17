@@ -1,0 +1,7 @@
+{
+  "budget_usd": 80,
+  "scenario": "street_calls",
+  "priority_aspects": [
+    "microphone"
+  ]
+}

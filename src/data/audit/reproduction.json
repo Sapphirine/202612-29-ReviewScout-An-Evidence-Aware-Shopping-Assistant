@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "release_id": "a-electronics-20261209-v2",
+  "logical_sha256": {
+    "products": "f626e59144605e2625a1312ea03f9309a4f4801faf4a72ec25326c843b20f743",
+    "evidence": "1bb89fc07a14aa39c9534ac12cd648e459d03c10415695f7682a4712e8d2be0f",
+    "ratings": "701dbffb4011b5e4b6585b845dc1354b62f8c2bd501bd81bae280808c8e3d90d",
+    "mapping": "08b0742a8b2aebe116c645830cd949612df0cbdbf769abb59142d497391122db"
+  },
+  "checks": [
+    "raw-to-product transformation",
+    "raw-review identity and quote lineage",
+    "source-record duplicate elimination",
+    "latest rating per window",
+    "stable cold split and mapping"
+  ]
+}

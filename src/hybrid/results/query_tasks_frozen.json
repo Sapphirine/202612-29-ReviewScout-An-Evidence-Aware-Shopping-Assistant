@@ -1,0 +1,585 @@
+{
+  "protocol_version": 3,
+  "development_revision": "Cumulative components and rank-based reranker fusion after development score-scale bug fix; pre-fix results retained. No weight search or human/blind relevance labels.",
+  "scope": "B development smoke cases, not C sealed blind tasks or human relevance evaluation",
+  "modes": [
+    "text",
+    "text_review",
+    "semantic",
+    "semantic_rerank",
+    "hybrid"
+  ],
+  "components": {
+    "text": [
+      "BM25"
+    ],
+    "text_review": [
+      "BM25",
+      "review"
+    ],
+    "semantic": [
+      "BM25",
+      "review",
+      "semantic"
+    ],
+    "semantic_rerank": [
+      "BM25",
+      "review",
+      "semantic",
+      "reranker"
+    ],
+    "hybrid": [
+      "BM25",
+      "review",
+      "semantic",
+      "reranker",
+      "Item-KNN"
+    ]
+  },
+  "tasks": [
+    {
+      "case_id": "Q01",
+      "kind": "development_smoke_no_human_labels",
+      "query": {
+        "category": "headphones",
+        "scenario": "commuting",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "must": [],
+        "preferences": []
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    },
+    {
+      "case_id": "Q02",
+      "kind": "development_smoke_no_human_labels",
+      "query": {
+        "category": "headphones",
+        "scenario": "daily train ride",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "must": [],
+        "preferences": [
+          "noise cancellation"
+        ]
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    },
+    {
+      "case_id": "Q03",
+      "kind": "development_smoke_no_human_labels",
+      "query": {
+        "category": "headphones",
+        "scenario": "conference calls",
+        "budget_usd": 100,
+        "budget_op": "lt",
+        "must": [],
+        "preferences": [
+          "microphone"
+        ]
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    },
+    {
+      "case_id": "Q04",
+      "kind": "development_smoke_no_human_labels",
+      "query": {
+        "category": "headphones",
+        "scenario": "working out",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "must": [],
+        "preferences": [
+          "secure fit"
+        ]
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    },
+    {
+      "case_id": "Q05",
+      "kind": "development_smoke_no_human_labels",
+      "query": {
+        "category": "headphones",
+        "scenario": "sleeping on my side",
+        "budget_usd": 60,
+        "budget_op": "lt",
+        "must": [],
+        "preferences": []
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    },
+    {
+      "case_id": "Q06",
+      "kind": "development_smoke_no_human_labels",
+      "query": {
+        "category": "earbuds",
+        "scenario": "commuting",
+        "budget_usd": 60,
+        "budget_op": "lt",
+        "must": [],
+        "preferences": [
+          "battery life"
+        ]
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    },
+    {
+      "case_id": "Q07",
+      "kind": "development_smoke_no_human_labels",
+      "query": {
+        "category": "earbuds",
+        "scenario": "running at the gym",
+        "budget_usd": 60,
+        "budget_op": "lt",
+        "must": [],
+        "preferences": [
+          "secure fit"
+        ]
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    },
+    {
+      "case_id": "Q08",
+      "kind": "development_smoke_no_human_labels",
+      "query": {
+        "category": "earbuds",
+        "scenario": "work phone calls",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "must": [],
+        "preferences": [
+          "microphone"
+        ]
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    },
+    {
+      "case_id": "Q09",
+      "kind": "development_smoke_no_human_labels",
+      "query": {
+        "category": "keyboard",
+        "scenario": "shared office",
+        "budget_usd": 60,
+        "budget_op": "lt",
+        "must": [],
+        "preferences": [
+          "quiet"
+        ]
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    },
+    {
+      "case_id": "Q10",
+      "kind": "development_smoke_no_human_labels",
+      "query": {
+        "category": "keyboard",
+        "scenario": "coding at a desk",
+        "budget_usd": 100,
+        "budget_op": "lt",
+        "must": [],
+        "preferences": [
+          "comfortable typing"
+        ]
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    },
+    {
+      "case_id": "Q11",
+      "kind": "development_smoke_no_human_labels",
+      "query": {
+        "category": "keyboard",
+        "scenario": "travel with a laptop",
+        "budget_usd": 50,
+        "budget_op": "lt",
+        "must": [],
+        "preferences": [
+          "portable"
+        ]
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    },
+    {
+      "case_id": "Q12",
+      "kind": "development_smoke_no_human_labels",
+      "query": {
+        "category": "monitors",
+        "scenario": "office spreadsheets",
+        "budget_usd": 200,
+        "budget_op": "lt",
+        "must": [],
+        "preferences": [
+          "large display"
+        ]
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    },
+    {
+      "case_id": "Q13",
+      "kind": "development_smoke_no_human_labels",
+      "query": {
+        "category": "monitors",
+        "scenario": "gaming",
+        "budget_usd": 250,
+        "budget_op": "lt",
+        "must": [],
+        "preferences": [
+          "smooth motion"
+        ]
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    },
+    {
+      "case_id": "Q14",
+      "kind": "development_smoke_no_human_labels",
+      "query": {
+        "category": "speakers",
+        "scenario": "desk in a small room",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "must": [],
+        "preferences": [
+          "clear sound"
+        ]
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    },
+    {
+      "case_id": "Q15",
+      "kind": "development_smoke_no_human_labels",
+      "query": {
+        "category": "speakers",
+        "scenario": "outdoor picnic",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "must": [],
+        "preferences": [
+          "portable"
+        ]
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    },
+    {
+      "case_id": "Q16",
+      "kind": "development_smoke_no_human_labels",
+      "query": {
+        "category": "networking",
+        "scenario": "WiFi in an apartment",
+        "budget_usd": 100,
+        "budget_op": "lt",
+        "must": [],
+        "preferences": [
+          "reliable connection"
+        ]
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    },
+    {
+      "case_id": "Q17",
+      "kind": "development_smoke_no_human_labels",
+      "query": {
+        "category": "storage",
+        "scenario": "backing up family photos",
+        "budget_usd": 100,
+        "budget_op": "lt",
+        "must": [],
+        "preferences": [
+          "portable"
+        ]
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    },
+    {
+      "case_id": "Q18",
+      "kind": "development_smoke_no_human_labels",
+      "query": {
+        "category": "storage",
+        "scenario": "speed up an old laptop",
+        "budget_usd": 100,
+        "budget_op": "lt",
+        "must": [],
+        "preferences": [
+          "fast"
+        ]
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    },
+    {
+      "case_id": "Q19",
+      "kind": "development_smoke_no_human_labels",
+      "query": {
+        "category": "cameras",
+        "scenario": "video meetings",
+        "budget_usd": 100,
+        "budget_op": "lt",
+        "must": [],
+        "preferences": [
+          "clear picture"
+        ]
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    },
+    {
+      "case_id": "Q20",
+      "kind": "development_smoke_no_human_labels",
+      "query": {
+        "category": "wearables",
+        "scenario": "tracking exercise",
+        "budget_usd": 100,
+        "budget_op": "lt",
+        "must": [],
+        "preferences": [
+          "battery"
+        ]
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    },
+    {
+      "case_id": "Q21",
+      "kind": "development_smoke_no_human_labels",
+      "query": {
+        "category": "computers",
+        "scenario": "studying and writing essays",
+        "budget_usd": 400,
+        "budget_op": "lt",
+        "must": [],
+        "preferences": []
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    },
+    {
+      "case_id": "Q22",
+      "kind": "development_smoke_no_human_labels",
+      "query": {
+        "category": "ebook_readers",
+        "scenario": "reading books while traveling",
+        "budget_usd": 150,
+        "budget_op": "lt",
+        "must": [],
+        "preferences": []
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    },
+    {
+      "case_id": "Q23",
+      "kind": "development_smoke_no_human_labels",
+      "query": {
+        "category": "computer_peripherals",
+        "scenario": "comfortable desk work",
+        "budget_usd": 60,
+        "budget_op": "lt",
+        "must": [],
+        "preferences": [
+          "ergonomic mouse"
+        ]
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    },
+    {
+      "case_id": "Q24",
+      "kind": "development_smoke_no_human_labels",
+      "query": {
+        "category": "audio",
+        "scenario": "listening to music at home",
+        "budget_usd": 100,
+        "budget_op": "lt",
+        "must": [],
+        "preferences": []
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    },
+    {
+      "case_id": "E01",
+      "kind": "empty_budget",
+      "query": {
+        "category": "headphones",
+        "budget_usd": 0,
+        "budget_op": "lt",
+        "scenario": "commuting",
+        "must": [],
+        "preferences": []
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    },
+    {
+      "case_id": "E02",
+      "kind": "empty_allowed_category",
+      "query": {
+        "category": "gps",
+        "scenario": "",
+        "must": [],
+        "preferences": []
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    },
+    {
+      "case_id": "E03",
+      "kind": "unsupported_category",
+      "query": {
+        "category": "not_a_category",
+        "scenario": "",
+        "must": [],
+        "preferences": []
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    },
+    {
+      "case_id": "E04",
+      "kind": "strict_required_attribute",
+      "query": {
+        "category": "keyboard",
+        "budget_usd": 60,
+        "budget_op": "lt",
+        "scenario": "shared office",
+        "must": [
+          {
+            "field": "number_pad",
+            "op": "eq",
+            "value": true
+          }
+        ],
+        "preferences": [
+          "quiet"
+        ]
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    },
+    {
+      "case_id": "E05",
+      "kind": "unknown_required_attribute",
+      "query": {
+        "category": "headphones",
+        "scenario": "commuting",
+        "must": [
+          {
+            "field": "unverified_waterproof",
+            "op": "eq",
+            "value": true
+          }
+        ],
+        "preferences": []
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    },
+    {
+      "case_id": "E06",
+      "kind": "verified_wireless_required",
+      "query": {
+        "category": "headphones",
+        "budget_usd": 80,
+        "budget_op": "lt",
+        "scenario": "commuting",
+        "must": [
+          {
+            "field": "wireless",
+            "op": "eq",
+            "value": true
+          }
+        ],
+        "preferences": []
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    },
+    {
+      "case_id": "E07",
+      "kind": "inclusive_budget",
+      "query": {
+        "category": "headphones",
+        "budget_usd": 80,
+        "budget_op": "lte",
+        "scenario": "commuting",
+        "must": [],
+        "preferences": []
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    },
+    {
+      "case_id": "E08",
+      "kind": "price_range",
+      "query": {
+        "category": "keyboard",
+        "min_price_usd": 20,
+        "min_price_op": "gt",
+        "budget_usd": 60,
+        "budget_op": "lte",
+        "scenario": "office",
+        "must": [],
+        "preferences": []
+      },
+      "profile": {
+        "kind": "anonymous"
+      }
+    }
+  ],
+  "hyperparameters": {
+    "retrieval_top_k": 80,
+    "knn_k": 50,
+    "knn_shrink": 20,
+    "personalization_max_weight": 0.15,
+    "personalization_logit_margin": 2.0,
+    "reranker_weight": 0.85
+  },
+  "tuning_policy": "Fixed before query results; no selecting a winner by these tasks",
+  "historical_test_previously_seen": true
+}

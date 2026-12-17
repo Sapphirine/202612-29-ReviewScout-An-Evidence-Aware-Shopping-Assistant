@@ -1,0 +1,1558 @@
+[
+ {
+  "case_id": "Q01",
+  "request": "I'm tutoring from a classroom computer that has a single headset jack. Can you find me a headset with a boom mic and one TRRS plug for $20 or less?",
+  "query": {
+   "category": "headphones",
+   "budget_usd": 20,
+   "budget_op": "lte",
+   "scenario": "online tutoring",
+   "must": [],
+   "preferences": [
+    "boom microphone",
+    "single TRRS plug"
+   ]
+  },
+  "cards": [
+   {
+    "card_id": "4ba1c9d5759044ad",
+    "title": "Perytong Sleep Headphones, Bluetooth Sports Headband Headphones with Ultra-Thin HD Stereo Speakers Perfect for Sleeping,Workout,Jogging,Yoga,Insomnia, Air Travel, Meditation",
+    "category": "headphones",
+    "model_or_variant": null,
+    "price_usd": 19.99,
+    "product_text": "Perytong Sleep Headphones, Bluetooth Sports Headband Headphones with Ultra-Thin HD Stereo Speakers Perfect for Sleeping,Workout,Jogging,Yoga,Insomnia, Air Travel, Meditation 【Sleep Headphones & Sports Headband 2 in 1】Perytong Bluetooth headband allows you to listen to music without having to wear additional headphones, and protect you from being disturbed by your mess hair and sweat. Built-in microphone to let you won't miss any callings. Wireless sleep earbuds perfectly suitable for gym, workout, running, yoga, sports, other outdoor activities and take a nap indoors or in the office as a sleep mask with bluetooth headphones. 【Thin Speakers Perfect Headphones for Sleeping】Headband headphones bring you peaceful sleep all night, built-in 2 ultra-thin speakers, devices control module is in the middle of sleep headband, no press the ears. Noise cancelling headphones are comfortable enough to wear while lying down or sleeping on your side. The sleeping bluetooth headphones match for devices that support bluetooth 5.0. Sleep earphones compatible with Android and ios or any other smartphones, iPad, Tablets. 【Longer Service Time and Premium Audio】Sleeping headphones bluetooth 5.0 HiFi advanced sound technology wireless bluetooth headphones offer an upgraded rechargeable lithium battery, ",
+    "citations": [
+     {
+      "citation_id": "cf01e6bd011c4ed7",
+      "claim": "This review supports the following need: online tutoring, boom microphone, single TRRS plug",
+      "quote": " Headphones move.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B07SHBQY7Z"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "10e4331962a94b27",
+    "title": "iClever HS01 Food Grade Kids Headphones with Microphone, 85/94dB Volume Limiter, Cat Ear Headphones for Kids Boys Girls, Wired Childrens Headphones for School/Travel/Tablet/E-Learning/iPad, Green",
+    "category": "headphones",
+    "model_or_variant": null,
+    "price_usd": 18.99,
+    "product_text": "iClever HS01 Food Grade Kids Headphones with Microphone, 85/94dB Volume Limiter, Cat Ear Headphones for Kids Boys Girls, Wired Childrens Headphones for School/Travel/Tablet/E-Learning/iPad, Green The Safest Option - iClever Boostcare kids headphones are generously recommended to protect vulnerable and sensitive ears with adjustable 85dB/94dB volume limiting. Study mode or travel mode, choose one you like. Built-in Microphone is another bonus. Hands-free call, no problem. Adjustable Headband with Unimaginable Toughness - iClever toddler headphones survive the hard treatment of little kids. The headband is twistable and also easy to adjust. It is flexible to accommodate a wide range of head sizes. Soft earmuffs deliver comfortable feelling while listening. There is very little clamping pressure. Start From Health - iClever headphone for kids adopts high quality food grade materials. Namely, it is made of nontoxic materials and designed to withstand the environment of intended use. All of these can be traced to be the health of kids. It won't cause any negative effect to your kids even with long time wearing and touching. Playful Cat-Inspired Design - Combining high quality audio with unique fashion, iClever children headphones are finished with two cat ears on the top of the headba",
+    "citations": [
+     {
+      "citation_id": "5b037d15beab42a4",
+      "claim": "This review supports the following need: online tutoring, boom microphone, single TRRS plug",
+      "quote": "My daughter loves these headphones.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B01MXXPA93"
+     },
+     {
+      "citation_id": "8291618681d942c6",
+      "claim": "This review supports the following need: online tutoring, boom microphone, single TRRS plug",
+      "quote": "<br /><br />Update 2017-03-12<br />------------------------------<br /><br />A couple weeks after posting the review, the company sent me new headphones for not just this one, but also the ones I bought for my son.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B01JLURR2S"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "4552cd871f4e493d",
+    "title": "iRAG J01 Kids Headphones Foldable Stereo Tangle-Free 5ft Long Cord 3.5mm Jack Plug in Wired On-Ear Headset for Children/Teens/Boys/Girls/iPad/School/Kindle/Travel/Plane/Tablet (Lavender)",
+    "category": "headphones",
+    "model_or_variant": null,
+    "price_usd": 13.99,
+    "product_text": "iRAG J01 Kids Headphones Foldable Stereo Tangle-Free 5ft Long Cord 3.5mm Jack Plug in Wired On-Ear Headset for Children/Teens/Boys/Girls/iPad/School/Kindle/Travel/Plane/Tablet (Lavender) 24-Month Hassle-Free Warranty, Easy to Reach Customer Service. Designed for kids ages 3 to 16, little or older kids, girls, boys, children, toddlers, home/online school, training, long plane or car rides. On-ear headphones have padded soft cushions with a semi-gloss finish for a comfortable fit. The headband is adjustable and flexible to fit most head sizes. The headphones can also be folded in, making it small and compact for easy storage. The cord is a 5 feet long durable nylon braided cable that prevents tangling. There is no microphone, remote or volume control on these headphones but you can still speak into the device's mic that you are plugged into. The receiving end will hear you through the device mic's. Kid-friendly and easy plug in. Compatible with all devices that have a 3.5mm audio port such as smartphones, Chromebooks, iPads, tablets, computers, laptops, Kindle, all Amazon Fire. For Apple iPhones 7 and above, iPad Pro 11 and 12.9 year 2020 models, you will need a lightning to 3.5mm jack adapter. Not Bluetooth headphones. Brand: IRAG Color: Lavender Form Factor: On Ear Item model num",
+    "citations": [
+     {
+      "citation_id": "d131e412565b4163",
+      "claim": "This review supports the following need: online tutoring, boom microphone, single TRRS plug",
+      "quote": "My daughter loves her headphones",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B07TK2XCBX"
+     }
+    ],
+    "attributes": {}
+   }
+  ]
+ },
+ {
+  "case_id": "Q04",
+  "request": "Can you locate the black JBL E30 wired on-ear headphones for $25 or less? The E30 and the black finish are both required.",
+  "query": {
+   "category": "headphones",
+   "budget_usd": 25,
+   "budget_op": "lte",
+   "scenario": "JBL E30 replacement",
+   "must": [],
+   "preferences": [
+    "JBL E30",
+    "black",
+    "wired on-ear"
+   ]
+  },
+  "cards": [
+   {
+    "card_id": "8626e14f5e7c49c7",
+    "title": "iClever HS01 Food Grade Kids Headphones with Microphone, 85/94dB Volume Limiter, Cat Ear Headphones for Kids Boys Girls, Wired Childrens Headphones for School/Travel/Tablet/E-Learning/iPad, Green",
+    "category": "headphones",
+    "model_or_variant": null,
+    "price_usd": 18.99,
+    "product_text": "iClever HS01 Food Grade Kids Headphones with Microphone, 85/94dB Volume Limiter, Cat Ear Headphones for Kids Boys Girls, Wired Childrens Headphones for School/Travel/Tablet/E-Learning/iPad, Green The Safest Option - iClever Boostcare kids headphones are generously recommended to protect vulnerable and sensitive ears with adjustable 85dB/94dB volume limiting. Study mode or travel mode, choose one you like. Built-in Microphone is another bonus. Hands-free call, no problem. Adjustable Headband with Unimaginable Toughness - iClever toddler headphones survive the hard treatment of little kids. The headband is twistable and also easy to adjust. It is flexible to accommodate a wide range of head sizes. Soft earmuffs deliver comfortable feelling while listening. There is very little clamping pressure. Start From Health - iClever headphone for kids adopts high quality food grade materials. Namely, it is made of nontoxic materials and designed to withstand the environment of intended use. All of these can be traced to be the health of kids. It won't cause any negative effect to your kids even with long time wearing and touching. Playful Cat-Inspired Design - Combining high quality audio with unique fashion, iClever children headphones are finished with two cat ears on the top of the headba",
+    "citations": [
+     {
+      "citation_id": "5b87c1ffec5d43bb",
+      "claim": "This review supports the following need: JBL E30 replacement, JBL E30, black, wired on-ear",
+      "quote": "My daughter loves these headphones.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B01MXXPA93"
+     },
+     {
+      "citation_id": "ab8d04f0125b4529",
+      "claim": "This review supports the following need: JBL E30 replacement, JBL E30, black, wired on-ear",
+      "quote": "<br /><br />Update 2017-03-12<br />------------------------------<br /><br />A couple weeks after posting the review, the company sent me new headphones for not just this one, but also the ones I bought for my son.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B01JLURR2S"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "3050c09913d64312",
+    "title": "Skullcandy Riff Wired On-Ear Headphones - White/Crimson",
+    "category": "headphones",
+    "model_or_variant": null,
+    "price_usd": 24.95,
+    "product_text": "Skullcandy Riff Wired On-Ear Headphones - White/Crimson Refined acoustics Collapsible, flat-folding design Ultra-durable headband Lightweight and comfortable Microphone with call and track control Lightweight, stylish headphones with a virtually indestructible headband. Riff let's you manage calls and tracks with buttons on the ear cups and even folds up when you're packing it on the go. It's everything you need and nothing you don't. Brand: Skullcandy Color: White/Crimson Form Factor: On Ear Item model number: S5PXY-L635 Manufacturer: Skullcandy Model Name: Riff Wired",
+    "citations": [
+     {
+      "citation_id": "6202157e0ad9414f",
+      "claim": "This review supports the following need: JBL E30 replacement, JBL E30, black, wired on-ear",
+      "quote": "My daughter loves these headphones!",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B07HB9DKTK"
+     },
+     {
+      "citation_id": "19026b20325846f4",
+      "claim": "This review supports the following need: JBL E30 replacement, JBL E30, black, wired on-ear",
+      "quote": " These headphones are complete trash and were a waste of my time and money!!",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B07SG2TPVN"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "3f900c0165fe4fd8",
+    "title": "JBL E30 Black High-Performance On-Ear Wired Headphones with JBL Pure Bass and DJ-Pivot Ear Cup, Black",
+    "category": "headphones",
+    "model_or_variant": null,
+    "price_usd": 24.99,
+    "product_text": "JBL E30 Black High-Performance On-Ear Wired Headphones with JBL Pure Bass and DJ-Pivot Ear Cup, Black Powerful 30mm drivers deliver legendary JBL sound with bass you can feel. Connectivity Technology: Wired/Wireless Smartphone and tablet-friendly design with universal, in-line, single-button remote microphone and detachable cable Lightweight construction and ergonomically-styled headband for a comfortable fit Heightened aesthetics and styling in four vibrant color choices The Synchros E30 delivers distinctive, bold sound: 30mm drivers with PureBass performance takes your music to the next level, with an expansive frequency response and bass you can feel. Its lightweight headband and head-conforming ergonomics blend styling with long lasting comfort and an expert fit. The head-turning styling of this new generation headphone is evident in the choice of five vibrant colors and its distinctive 3-D swivel hinges with aluminum accents. Brand: JBL Color: Black Form Factor: On Ear Item model number: B00LT295L8-P Manufacturer: JBL Model Name: E30",
+    "citations": [
+     {
+      "citation_id": "695dfcb95b8a4bd0",
+      "claim": "This review supports the following need: JBL E30 replacement, JBL E30, black, wired on-ear",
+      "quote": " The replacement did the same and Sony would not honor the warranty on the replacement pair.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B00LT28XDY"
+     },
+     {
+      "citation_id": "06ef0d1cd2064e92",
+      "claim": "This review supports the following need: JBL E30 replacement, JBL E30, black, wired on-ear",
+      "quote": " Unlike the very expensive Sony headphones that stopped working on one side after a month.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B00LT28XDY"
+     }
+    ],
+    "attributes": {}
+   }
+  ]
+ },
+ {
+  "case_id": "Q07",
+  "request": "My earbuds keep falling out during intervals. Show me wireless earbuds with over-ear hooks and advertised water protection for less than $40.",
+  "query": {
+   "category": "earbuds",
+   "budget_usd": 40,
+   "budget_op": "lt",
+   "scenario": "running workouts",
+   "must": [],
+   "preferences": [
+    "wireless earbuds",
+    "over-ear hooks",
+    "water protection"
+   ]
+  },
+  "cards": [
+   {
+    "card_id": "f17de05952fc4f68",
+    "title": "Wireless Earbud, Bluetooth 5.3 Headphones Sport Wireless Bluetooth Earphones in Ear Noise Cancelling Earbud with Mic Deep Bass, Earhooks Ear Buds IP7 Waterproof 48H Headset for Running Gym[2022 New]",
+    "category": "earbuds",
+    "model_or_variant": null,
+    "price_usd": 35.99,
+    "product_text": "Wireless Earbud, Bluetooth 5.3 Headphones Sport Wireless Bluetooth Earphones in Ear Noise Cancelling Earbud with Mic Deep Bass, Earhooks Ear Buds IP7 Waterproof 48H Headset for Running Gym[2022 New] Hi-Fi Stereo Deep Bass and CVC8.0 Noise Cancelling: Equipped with advanced chip with AAC audio codex and premium 14.2mm dynamic driver, wireless earbud deliver professionally-tuned immersive crystal-clear sound with a silky treble, smooth mid and punchy bass. Bluetooth headphones are also combined with CVC8.0 noise reduction design and high quality microphone which can filter out outside noise, allowing you to fully enjoy crystal clear calls and immerse yourself in the wonderful world of music. Bluetooth 5.3 Technology [2022 New] and One-Step Auto Pairing: Wireless headphones adopt advanced Bluetooth 5.3, which offers you an unparalleled audio experience with faster transmission speed, stronger connection stability, and longer range of bluetooth with no signal loss. Taken from the charging case, bluetooth earbud will be paired with each other automatically, and just select i21 on bluetooth list on your device to connect. In a matter of seconds, you are in euphonic music world. Ultra-lightweight Earhook Original Designed for Sport: Adjustable, soft and secure fit silicone ear hooks ens",
+    "citations": [
+     {
+      "citation_id": "cc0b01337e234ac2",
+      "claim": "This review supports the following need: running workouts, wireless earbuds, over-ear hooks, water protection",
+      "quote": "  (Buds without earhooks may stay on, but I feel more secure with the hooks.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B09BYJLZ16"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "81ff4a122e614531",
+    "title": "Eumspo Wireless Earbuds Bluetooth V5.1 Earbuds 35H Playtime Stereo Sound in-Ear Bluetooth Headphones Waterproof Touch Control Wireless Headphones with LED Charging Case for Sports Running Workout",
+    "category": "earbuds",
+    "model_or_variant": null,
+    "price_usd": 19.99,
+    "product_text": "Eumspo Wireless Earbuds Bluetooth V5.1 Earbuds 35H Playtime Stereo Sound in-Ear Bluetooth Headphones Waterproof Touch Control Wireless Headphones with LED Charging Case for Sports Running Workout Immersive Sound & Clear Call --- Enjoy the high quality of hansfree calls and music while driving, sporting or runnning with this earbuds wireless blutooth.Built-in high resolution decoder and AAC audio coding technology,combined with dual built-in professional HD microphones technology.This wireless bluetooth headphones will provide you articulate treble and moving bass with control and clarity making you feel like in the centre of the stage. Bluetooth V5.1 Earbuds Technology --- Adopting the new Bluetooth 5.1 smart chip, the battery life and connection stability of the headphones wireless bluetooth are much improved.It maintains a good balance between sound quality, low latency and connection stability. Also, the earbuds bluetooth can pairing automatically to your smart phone or other bluetooth device when you open the charging case thus greatly saving waiting time. 35Hrs Playtime & Power Display--- Our bluetoth earphones euipped with a 400mAh LED charging case, The power LED display can shows the battery level of the charging case,also can easy to know the charge status of your headph",
+    "citations": [
+     {
+      "citation_id": "a3898da3e7d54843",
+      "claim": "This review supports the following need: running workouts, wireless earbuds, over-ear hooks, water protection",
+      "quote": " I had the ear buds in for over 3 hours while I was cleaning inside and doing yard work outside.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B09WH73PV2"
+     },
+     {
+      "citation_id": "b01d6856064648c4",
+      "claim": "This review supports the following need: running workouts, wireless earbuds, over-ear hooks, water protection",
+      "quote": "  I often have a tough time keeping most ear buds in or they are uncomfortable and this was not the case.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B09WH73PV2"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "75bd590a6a964cd0",
+    "title": "ZIUTY Wireless Earbuds, Bluetooth 5.3 Headphones 50H Playtime with LED Digital Display Charging Case, IPX5 Waterproof Earphones with Mic for Android iOS Cell Phone Computer Laptop Sports (White)",
+    "category": "earbuds",
+    "model_or_variant": null,
+    "price_usd": 19.99,
+    "product_text": "ZIUTY Wireless Earbuds, Bluetooth 5.3 Headphones 50H Playtime with LED Digital Display Charging Case, IPX5 Waterproof Earphones with Mic for Android iOS Cell Phone Computer Laptop Sports (White) LED Digital Display & 50H Play Time - The digital LED power display on the outside of the case facilitates easily manage of power, and the 400mAh battery capacity of the charging case provides five full charges for both 40mAh earbuds, each lasting play to five hours on a single charge. hence by taking turns, ZIUTY wireless ear buds can keep up with your rhythm for 50 hours long. Leading Bluetooth Technology - Featuring advanced Bluetooth V5.3 technology, headphones greatly improves transmission speed and reduces sound signal loss, providing you with a stable and low latency listening experience within 15 meters range. Immersive Sound and Clear Calls - True wireless headphones offer superior full-bodied sound quality. immersing yourself in a concert-like three-dimensional soundstage effect whether you're at the gym, office, bus, or home. Each earbud has a built-in microphone for phone calls. IPX5 Waterproof - Made of carefully selected premium nano-materials to prevent the wireless earbuds from being damaged by sweat. IPX5 waterproof wireless earbuds enable you easily control the pace whil",
+    "citations": [
+     {
+      "citation_id": "46ca5f08959b4ecf",
+      "claim": "This review supports the following need: running workouts, wireless earbuds, over-ear hooks, water protection",
+      "quote": "ZIUTY Wireless Earbuds is ordered.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B0B9RJ68BV"
+     }
+    ],
+    "attributes": {}
+   }
+  ]
+ },
+ {
+  "case_id": "Q10",
+  "request": "I'm after the black KZ ZS10 Pro in-ear monitors, 2-pin detachable cable, no mic version. Can you find them below $50?",
+  "query": {
+   "category": "earbuds",
+   "budget_usd": 50,
+   "budget_op": "lt",
+   "scenario": "KZ ZS10 Pro purchase",
+   "must": [],
+   "preferences": [
+    "KZ ZS10 Pro",
+    "black",
+    "2-pin detachable cable",
+    "without mic"
+   ]
+  },
+  "cards": [
+   {
+    "card_id": "524a1af60ba549d7",
+    "title": "KZ ZS10 Pro Earbuds Headphone, KZ in Ear Monitor IEM HiFi Earphone with 5 Driver 4BA 1DD with Detachable 0.75mm 2 Pin Cable for Singer Musician Drummer (Purple No Mic)…",
+    "category": "earbuds",
+    "model_or_variant": null,
+    "price_usd": 49.99,
+    "product_text": "KZ ZS10 Pro Earbuds Headphone, KZ in Ear Monitor IEM HiFi Earphone with 5 Driver 4BA 1DD with Detachable 0.75mm 2 Pin Cable for Singer Musician Drummer (Purple No Mic)… 5 Drivers KZ ZS10 Pro Upgrade Version of ZS10: The KZ ZS10 Pro has 4 balanced armature drivers and 1 piece Second Generation 10mm double magnetic dynamic driver, the bass range has improved much compared with former ZS10 model. Mid range 50060 balanced armature and 30095 high frequency armature driver bring much brighter definition on music. Upgrade Detachable 2Pin Cable Design of KZ ZS10 Pro: Newest protective 2 pin design on this KZ earphone, effectively protect the insertion pin from breaking and prolong the using time. 0.75mm 6N OFC cable with gold plated standard 3.5mm jack design, provides better sound quality signal transmission. Separate PCB Frequency Crossover Board: Separate electric frequency crossover board and acoustic structure on this KZ ZS10 Pro headphone, let the sound of this earphone become clearer and smooth, fully showed the advantage of each driver. Durable 304 Stainless Steel Penal: KZ ZS10 pro monitor headphone uses the 304 stainless steel shell and resin as the major structure material, provide this KZ IEM Headset more durability feature and fashionable appearance. Brand: Kinboofi Color: P",
+    "citations": [
+     {
+      "citation_id": "27571649e7284b31",
+      "claim": "This review supports the following need: KZ ZS10 Pro purchase, KZ ZS10 Pro, black, 2-pin detachable cable, without mic",
+      "quote": " I was on my second set when they started to go out, so instead of buying a third set I bought these KZ after hearing some good reviews from band mates.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B07QNJ6PZH"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "72dee65428e64c96",
+    "title": "Linsoul 7Hz Salnotes Zero HiFi 10mm Dynamic Driver in-Ear Earphone IEM with Metal Composite Diaphragm Stainless Steel Faceplate Detachable 2Pin OFC Cable (Blue, with Mic, Type C)",
+    "category": "earbuds",
+    "model_or_variant": null,
+    "price_usd": 25.99,
+    "product_text": "Linsoul 7Hz Salnotes Zero HiFi 10mm Dynamic Driver in-Ear Earphone IEM with Metal Composite Diaphragm Stainless Steel Faceplate Detachable 2Pin OFC Cable (Blue, with Mic, Type C) 【𝐑𝐞𝐯𝐨𝐥𝐮𝐭𝐢𝐨𝐧𝐚𝐫𝐲 𝟏𝟎𝐦𝐦 𝐃𝐲𝐧𝐚𝐦𝐢𝐜 𝐃𝐫𝐢𝐯𝐞𝐫 𝐈𝐄𝐌】The 7Hz Salnotes Zero is a revolutionary earphone to be fitted with a 10mm dynamic driver with metal composite diaphragm. The metallic composite diaphragm used by 7Hz Zero is made of high quality materials, making it easier to resonate or vibrate along with sound waves. It was constructed with ease of use in mind as each part has been designed with precision accuracy so that they will not hinder audio transmission. 【𝐄𝐫𝐠𝐨𝐧𝐨𝐦𝐢𝐜 𝐒𝐡𝐚𝐩𝐞&𝐌𝐞𝐭𝐚𝐥 𝐇𝐨𝐮𝐬𝐢𝐧𝐠】7Hz Salnotes Zero is housed in an environment-friendly plastic chassis with a stainless steel faceplate. High precision and precision measurements based on ergonomics were taken to help create an earphone that offers excellent acoustic performance, as well as safety, comfort, and durability. 【𝐃𝐞𝐭𝐚𝐜𝐡𝐚𝐛𝐥𝐞 𝐇𝐢𝐠𝐡 𝐏𝐮𝐫𝐢𝐭𝐲 𝐎𝐅𝐂 𝐂𝐚𝐛𝐥𝐞】The earphones include a detachable cable with gold plated 0.78mm 2Pin connectors. The cable is made of 4 core high purity Oxygen Free Copper in a parallel structure while each core is made of 19*0.08 wires+250D to maximally avoid signal loss and ensure a high fidelity transmission 【𝐍𝟓𝟐 𝐌𝐚𝐠𝐧𝐞𝐭, 𝐅𝐢𝐧𝐞 𝐓𝐮𝐧𝐢𝐧",
+    "citations": [
+     {
+      "citation_id": "4fd7b16d0e33417e",
+      "claim": "This review supports the following need: KZ ZS10 Pro purchase, KZ ZS10 Pro, black, 2-pin detachable cable, without mic",
+      "quote": " If you really need a microphone, these are still unbeatable with another $10-15 for a cable with one.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B0B76S5Z8B"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "025b37dc320348bb",
+    "title": "JLab Audio JBuds Pro Bluetooth Wireless Signature Earbuds | Titanium 10mm Drivers | 6-Hour Battery Life | Music Controls | Noise Isolation | Bluetooth 4.1 Extra Gel Tips and Cush Fins | Black/Purple",
+    "category": "earbuds",
+    "model_or_variant": null,
+    "price_usd": 19.87,
+    "product_text": "JLab Audio JBuds Pro Bluetooth Wireless Signature Earbuds | Titanium 10mm Drivers | 6-Hour Battery Life | Music Controls | Noise Isolation | Bluetooth 4.1 Extra Gel Tips and Cush Fins | Black/Purple PREMIUM SOUND QUALITY: These earbuds use 10 mm sound drivers to deliver full range audio with deep bass all in a compact size. The design of the JBuds Pro helps block out ambient sounds so that you can listen to your music/video’s comfortability in public places such as trains and buses. 6-HOUR PLAYTIME: Keep your music hassle-free by wirelessly linking your Bluetooth enabled device and streaming from up to 30 feet away. With up to 6 hours Bluetooth playtime of mind-blowing sound that’ll leave you with good vibes all day long. COMFORTABLE FIT: The earbuds fit perfectly in your ears and provide a comfortable listening experience you can use all day. 3 soft silicone gel tips provide a super comfortable, noise-reducing fit and 2 Cush Fins guarantee a perfect fit. TAKE CONTROL: The JBuds Pro are built with and in-line remote and microphone, so you can control the volume, skip tracks, activate Siri, Google Assistant and answering or hanging up calls all without taking out your phone. TWO YEAR WARRANTY/30 DAY GUARANTEE -We are so sure you’ll be happy with your purchase that we offer a “30-D",
+    "citations": [
+     {
+      "citation_id": "d22115b30ac54a8e",
+      "claim": "This review supports the following need: KZ ZS10 Pro purchase, KZ ZS10 Pro, black, 2-pin detachable cable, without mic",
+      "quote": " 😅 I'm planning to return these for a different model of Jlab earbuds that have no wire.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B072BL4P3X"
+     },
+     {
+      "citation_id": "3efa6e2481cb458a",
+      "claim": "This review supports the following need: KZ ZS10 Pro purchase, KZ ZS10 Pro, black, 2-pin detachable cable, without mic",
+      "quote": " Very complicated for simple earbuds.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B071F1MPQF"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "202e52e5196d4fce",
+    "title": "KZ ZS10 Pro, Linsoul 4BA+1DD 5 Driver in Ear Monitor, HiFi Metal Earphones, with Stainless Steel Faceplate, 2 Pin Detachable Cable (Without Mic, Black)",
+    "category": "earbuds",
+    "model_or_variant": null,
+    "price_usd": 49.99,
+    "product_text": "KZ ZS10 Pro, Linsoul 4BA+1DD 5 Driver in Ear Monitor, HiFi Metal Earphones, with Stainless Steel Faceplate, 2 Pin Detachable Cable (Without Mic, Black) Upgraded 4BA+1DD Hybrid Earphones&Magnetic Dynamic Unit. As an upgraded version of KZ ZS10, the Pro features self-customized balanced armatures which includes two 30095 drivers for highs, two 50060 drivers for mids. With this configuration, the sound is transient, dynamic and bright in all respects. While maintaining the previous performance, the highs of this model is extended to beyond 40kHz. It also adopts the second generation Tesla double magnetic dynamic unit Exquisite Craft. The faceplate is made of 304 stainless steel while the cavity is made from imported resin. The two different material not only presents an elegant look and shimmer but also be practical and durable. The detachable gold-plated 2 pin cable offers fully upgradability and the limit slot protection design greatly avoids the pin from breaking and prolongs the service life of the interface PCB Dividing Board. The PCB board is added to give full play of all the drivers, displaying a smooth, sensible, detailed music experience. The ZS10 Pro overall has dynamic lows and bright resolution. It fully reflects the cohesion of balanced armatures Ergonomic Design&Noise",
+    "citations": [
+     {
+      "citation_id": "c57a9e0e4fce474f",
+      "claim": "This review supports the following need: KZ ZS10 Pro purchase, KZ ZS10 Pro, black, 2-pin detachable cable, without mic",
+      "quote": " So, I got some Radians Custom Molded Earplugs and made custom fitted molds for the ZS10 Pros.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B07QKYTGH9"
+     },
+     {
+      "citation_id": "a192a935a9c44cce",
+      "claim": "This review supports the following need: KZ ZS10 Pro purchase, KZ ZS10 Pro, black, 2-pin detachable cable, without mic",
+      "quote": " I got these as an upgrade from the KZ AS10s.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B07QKYTGH9"
+     }
+    ],
+    "attributes": {}
+   }
+  ]
+ },
+ {
+  "case_id": "Q13",
+  "request": "I enter invoice totals all day. Find me a wired USB keyboard with a dedicated number pad for $18 or less.",
+  "query": {
+   "category": "keyboard",
+   "budget_usd": 18,
+   "budget_op": "lte",
+   "scenario": "invoice data entry",
+   "must": [
+    {
+     "field": "number_pad",
+     "op": "eq",
+     "value": true
+    }
+   ],
+   "preferences": [
+    "wired USB",
+    "dedicated number pad"
+   ]
+  },
+  "cards": [
+   {
+    "card_id": "638be14c33564597",
+    "title": "Verbatim Slimline Wired Keyboard USB Plug-and-Play Numeric Keypad Adjustable Tilt Legs Corded Full-Size Computer Keyboard Compatible with PC, Laptop - Frustration Free Packaging Black 99201",
+    "category": "keyboard",
+    "model_or_variant": "B017M4IX8W",
+    "price_usd": 10.0,
+    "product_text": "Verbatim Slimline Wired Keyboard USB Plug-and-Play Numeric Keypad Adjustable Tilt Legs Corded Full-Size Computer Keyboard Compatible with PC, Laptop - Frustration Free Packaging Black 99201 Affordable, corded keyboard featuring slim design and full numeric keypad Low-profile, advanced tactile keys for quiet, comfortable typing Adjustable tilt legs for added comfort Simple, plug and play USB corded connection; Compatible with Windows, MacOS, Chrome OS, Linux Kernel 2.6 and higher Verbatim has been a leader in data storage technology since 1969, and guarantees this product with a 1-year limited warranty and technical support Looking for an affordable keyboard that still provides a better typing experience? Try Verbatim’s Slimline Corded USB Keyboard – it’s sleek, yet sturdy, with convenient plug and play USB connectivity. The Slimline Corded Keyboard features low-profile keys and adjustable tilt legs for quiet, comfortable typing. The layout features a full numeric keypad and full-size function keys, all within a slim, efficient design that frees up space on your desktop. Compatible with both Windows and Mac operating systems, the Slimline Corded USB Keyboard is a great addition to any corporate or home office workspace. Package Includes: Slimline Corded USB Keyboard Brand: Verbati",
+    "citations": [
+     {
+      "citation_id": "8a05a5d9095345cf",
+      "claim": "This review supports the following need: invoice data entry, wired USB, dedicated number pad",
+      "quote": " I really love this keyboard.",
+      "claim_scope": "displayed_variant",
+      "displayed_variant": "B017M4IX8W",
+      "cited_variant": "B017M4IX8W"
+     },
+     {
+      "citation_id": "6e62bc11dd754e5d",
+      "claim": "This review supports the following need: invoice data entry, wired USB, dedicated number pad",
+      "quote": " Good keyboard for the price, but had I known these things I would have spent $5 more for a normal keyboard.",
+      "claim_scope": "displayed_variant",
+      "displayed_variant": "B017M4IX8W",
+      "cited_variant": "B017M4IX8W"
+     }
+    ],
+    "attributes": {
+     "number_pad": {
+      "value": true,
+      "source_field": "features[0]",
+      "source_text": "Affordable, corded keyboard featuring slim design and full numeric keypad"
+     }
+    }
+   },
+   {
+    "card_id": "e81f3607c88d4613",
+    "title": "Keluowan Wireless Keyboard Slim USB 2.4GHZ Full Size Wireless Keyboards Ergonomic Design with Numeric Keypad for Computer Laptop Desktop PC Surface Smart TV and Windows XP/10/8/7, Silver",
+    "category": "keyboard",
+    "model_or_variant": null,
+    "price_usd": 15.99,
+    "product_text": "Keluowan Wireless Keyboard Slim USB 2.4GHZ Full Size Wireless Keyboards Ergonomic Design with Numeric Keypad for Computer Laptop Desktop PC Surface Smart TV and Windows XP/10/8/7, Silver 📜【ERGONOMIC & SLIM DESIGN】This keyboard comes with feet and non-slip silicone pads to keep it at the optimal tilt while preventing sliding and wrist injuries after long sessions of typing. The wireless keyboard's slim design ensures that it can be tucked easily into a backpack or the pocket of your laptop. 📶【2.4GHZ WIRELESS TECH & MULTI-DEVICE CONNECTION】The 2.4Ghz wireless technology is that offering approximately 32ft of the range which decreases the number of long cords that you may have to use with your devices, where there is no worry about carrying the extra leads. making it a perfect choice for iMac, MacBook, Laptop, PC, Windows, IOS, Mac OS, Android. 💻【SCISSOR MECHANISM & LOW PROFILE KEYSTROKES】This wireless keyboard equips Scissor-switch construction low-profile keys, silent to press and rebound quickly, improving your work efficiency. The scissor mechanism beneath each key provides you with a remarkably comfortable and precise typing experience. ⌨【FULL SIZE & SENSITIVELY RESPONSIVE】A full-size keyboard with a convenient numeric keypad and multi-function keys to improve work efficiency. ",
+    "citations": [],
+    "attributes": {
+     "number_pad": {
+      "value": true,
+      "source_field": "features[3]",
+      "source_text": "⌨【FULL SIZE & SENSITIVELY RESPONSIVE】A full-size keyboard with a convenient numeric keypad and multi-function keys to improve work efficiency. It features with hotkeys like Mute, play/pause, backward and forward, volume up and down, helping you to increase your workflow and productivity."
+     }
+    }
+   },
+   {
+    "card_id": "710a9cbb43224b89",
+    "title": "Wireless Keyboard and Mouse Combo, Compact Wireless Keyboard and Mouse Set 2.4G Ultra-Thin Sleek Design for Windows, Computer, Desktop, PC, Notebook, Laptop (Black01)",
+    "category": "keyboard",
+    "model_or_variant": null,
+    "price_usd": 14.99,
+    "product_text": "Wireless Keyboard and Mouse Combo, Compact Wireless Keyboard and Mouse Set 2.4G Ultra-Thin Sleek Design for Windows, Computer, Desktop, PC, Notebook, Laptop (Black01) The wireless keyboard mouse set is specially designed for office. Our keys structure has been redesigned with low noise processing, it can provide an ultra silent experience without any annoying keystroke noise. connect your portable keyboard and mouse to one USB receiver(The Nano receiver just snap in the storage of keyboard near battery compartment. Keyboard mouse noise reduced keys and the silent click of the quiet mouse will allow you to do your job without disturbing anyone. The keyboard with numeric keypad and 12 multi-media hot keys instant access your music, internet, volume etc. (The hot-keys not fully compatible with Mac OS), The keyboard and mouse combo includes a full-size keyboard and a high sensitivity mouse. Brand: Guiheng Color: Black01 Compatible Devices: Laptop, Personal Computer Manufacturer: Guiheng",
+    "citations": [
+     {
+      "citation_id": "1071a3e326f948f6",
+      "claim": "This review supports the following need: invoice data entry, wired USB, dedicated number pad",
+      "quote": " Also, they placed backspace twice (one in the conventional place and in the number pad under + sign.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B0BKJWY3SC"
+     }
+    ],
+    "attributes": {
+     "number_pad": {
+      "value": true,
+      "source_field": "features[3]",
+      "source_text": "The keyboard with numeric keypad and 12 multi-media hot keys instant access your music, internet, volume etc. (The hot-keys not fully compatible with Mac OS),"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "case_id": "Q16",
+  "request": "I need the silver Keluowan full-size wireless keyboard with the 2.4 GHz USB receiver connection and numeric keypad. Can you keep it under $17?",
+  "query": {
+   "category": "keyboard",
+   "budget_usd": 17,
+   "budget_op": "lt",
+   "scenario": "Keluowan keyboard purchase",
+   "must": [
+    {
+     "field": "number_pad",
+     "op": "eq",
+     "value": true
+    }
+   ],
+   "preferences": [
+    "Keluowan",
+    "silver",
+    "2.4 GHz USB wireless",
+    "full size",
+    "numeric keypad"
+   ]
+  },
+  "cards": [
+   {
+    "card_id": "34627c1e526d46ea",
+    "title": "Keluowan Wireless Keyboard Slim USB 2.4GHZ Full Size Wireless Keyboards Ergonomic Design with Numeric Keypad for Computer Laptop Desktop PC Surface Smart TV and Windows XP/10/8/7, Silver",
+    "category": "keyboard",
+    "model_or_variant": null,
+    "price_usd": 15.99,
+    "product_text": "Keluowan Wireless Keyboard Slim USB 2.4GHZ Full Size Wireless Keyboards Ergonomic Design with Numeric Keypad for Computer Laptop Desktop PC Surface Smart TV and Windows XP/10/8/7, Silver 📜【ERGONOMIC & SLIM DESIGN】This keyboard comes with feet and non-slip silicone pads to keep it at the optimal tilt while preventing sliding and wrist injuries after long sessions of typing. The wireless keyboard's slim design ensures that it can be tucked easily into a backpack or the pocket of your laptop. 📶【2.4GHZ WIRELESS TECH & MULTI-DEVICE CONNECTION】The 2.4Ghz wireless technology is that offering approximately 32ft of the range which decreases the number of long cords that you may have to use with your devices, where there is no worry about carrying the extra leads. making it a perfect choice for iMac, MacBook, Laptop, PC, Windows, IOS, Mac OS, Android. 💻【SCISSOR MECHANISM & LOW PROFILE KEYSTROKES】This wireless keyboard equips Scissor-switch construction low-profile keys, silent to press and rebound quickly, improving your work efficiency. The scissor mechanism beneath each key provides you with a remarkably comfortable and precise typing experience. ⌨【FULL SIZE & SENSITIVELY RESPONSIVE】A full-size keyboard with a convenient numeric keypad and multi-function keys to improve work efficiency. ",
+    "citations": [],
+    "attributes": {
+     "number_pad": {
+      "value": true,
+      "source_field": "features[3]",
+      "source_text": "⌨【FULL SIZE & SENSITIVELY RESPONSIVE】A full-size keyboard with a convenient numeric keypad and multi-function keys to improve work efficiency. It features with hotkeys like Mute, play/pause, backward and forward, volume up and down, helping you to increase your workflow and productivity."
+     }
+    }
+   },
+   {
+    "card_id": "747a323d711f4a5d",
+    "title": "Verbatim Slimline Wired Keyboard USB Plug-and-Play Numeric Keypad Adjustable Tilt Legs Corded Full-Size Computer Keyboard Compatible with PC, Laptop - Frustration Free Packaging Black 99201",
+    "category": "keyboard",
+    "model_or_variant": "B017M4IX8W",
+    "price_usd": 10.0,
+    "product_text": "Verbatim Slimline Wired Keyboard USB Plug-and-Play Numeric Keypad Adjustable Tilt Legs Corded Full-Size Computer Keyboard Compatible with PC, Laptop - Frustration Free Packaging Black 99201 Affordable, corded keyboard featuring slim design and full numeric keypad Low-profile, advanced tactile keys for quiet, comfortable typing Adjustable tilt legs for added comfort Simple, plug and play USB corded connection; Compatible with Windows, MacOS, Chrome OS, Linux Kernel 2.6 and higher Verbatim has been a leader in data storage technology since 1969, and guarantees this product with a 1-year limited warranty and technical support Looking for an affordable keyboard that still provides a better typing experience? Try Verbatim’s Slimline Corded USB Keyboard – it’s sleek, yet sturdy, with convenient plug and play USB connectivity. The Slimline Corded Keyboard features low-profile keys and adjustable tilt legs for quiet, comfortable typing. The layout features a full numeric keypad and full-size function keys, all within a slim, efficient design that frees up space on your desktop. Compatible with both Windows and Mac operating systems, the Slimline Corded USB Keyboard is a great addition to any corporate or home office workspace. Package Includes: Slimline Corded USB Keyboard Brand: Verbati",
+    "citations": [
+     {
+      "citation_id": "9b35fa8795bd4eac",
+      "claim": "This review supports the following need: Keluowan keyboard purchase, Keluowan, silver, 2.4 GHz USB wireless, full size, numeric keypad",
+      "quote": " Good keyboard for the price, but had I known these things I would have spent $5 more for a normal keyboard.",
+      "claim_scope": "displayed_variant",
+      "displayed_variant": "B017M4IX8W",
+      "cited_variant": "B017M4IX8W"
+     },
+     {
+      "citation_id": "b62aacf2a17e4225",
+      "claim": "This review supports the following need: Keluowan keyboard purchase, Keluowan, silver, 2.4 GHz USB wireless, full size, numeric keypad",
+      "quote": " THANKFULLY THIS INEXPENSIVE KEYBOARD IS PLUG AND PLAY AND COULDN'T BE HAPPIER WITH THE PURCHASE!!",
+      "claim_scope": "displayed_variant",
+      "displayed_variant": "B017M4IX8W",
+      "cited_variant": "B017M4IX8W"
+     }
+    ],
+    "attributes": {
+     "number_pad": {
+      "value": true,
+      "source_field": "features[0]",
+      "source_text": "Affordable, corded keyboard featuring slim design and full numeric keypad"
+     }
+    }
+   },
+   {
+    "card_id": "d353a2bfa3704b26",
+    "title": "Wireless Keyboard and Mouse Combo, Compact Wireless Keyboard and Mouse Set 2.4G Ultra-Thin Sleek Design for Windows, Computer, Desktop, PC, Notebook, Laptop (Black01)",
+    "category": "keyboard",
+    "model_or_variant": null,
+    "price_usd": 14.99,
+    "product_text": "Wireless Keyboard and Mouse Combo, Compact Wireless Keyboard and Mouse Set 2.4G Ultra-Thin Sleek Design for Windows, Computer, Desktop, PC, Notebook, Laptop (Black01) The wireless keyboard mouse set is specially designed for office. Our keys structure has been redesigned with low noise processing, it can provide an ultra silent experience without any annoying keystroke noise. connect your portable keyboard and mouse to one USB receiver(The Nano receiver just snap in the storage of keyboard near battery compartment. Keyboard mouse noise reduced keys and the silent click of the quiet mouse will allow you to do your job without disturbing anyone. The keyboard with numeric keypad and 12 multi-media hot keys instant access your music, internet, volume etc. (The hot-keys not fully compatible with Mac OS), The keyboard and mouse combo includes a full-size keyboard and a high sensitivity mouse. Brand: Guiheng Color: Black01 Compatible Devices: Laptop, Personal Computer Manufacturer: Guiheng",
+    "citations": [
+     {
+      "citation_id": "62931385f2934f35",
+      "claim": "This review supports the following need: Keluowan keyboard purchase, Keluowan, silver, 2.4 GHz USB wireless, full size, numeric keypad",
+      "quote": "This is a nice keyboard and mouse set.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B0B135XWXJ"
+     },
+     {
+      "citation_id": "72cded9917dd4857",
+      "claim": "This review supports the following need: Keluowan keyboard purchase, Keluowan, silver, 2.4 GHz USB wireless, full size, numeric keypad",
+      "quote": " Also, they placed backspace twice (one in the conventional place and in the number pad under + sign.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B0BKJWY3SC"
+     }
+    ],
+    "attributes": {
+     "number_pad": {
+      "value": true,
+      "source_field": "features[3]",
+      "source_text": "The keyboard with numeric keypad and 12 multi-media hot keys instant access your music, internet, volume etc. (The hot-keys not fully compatible with Mac OS),"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "case_id": "Q20",
+  "request": "I play racing games in a small room. I'd like a curved 24-inch 1080p gaming monitor rated at least 120 Hz. My budget is $140.",
+  "query": {
+   "category": "monitors",
+   "budget_usd": 140,
+   "budget_op": "lte",
+   "scenario": "sim racing",
+   "must": [],
+   "preferences": [
+    "curved",
+    "24 inch",
+    "1080p",
+    "at least 120 Hz"
+   ]
+  },
+  "cards": [
+   {
+    "card_id": "7b3b0f6d89f84724",
+    "title": "Sceptre Curved 24\" 75Hz Professional LED Monitor 1080p 98% sRGB HDMI VGA Build-in Speakers, Machine Black 2021",
+    "category": "monitors",
+    "model_or_variant": null,
+    "price_usd": 99.97,
+    "product_text": "Sceptre Curved 24\" 75Hz Professional LED Monitor 1080p 98% sRGB HDMI VGA Build-in Speakers, Machine Black 2021 Anti-Flicker Provides a crisper picture by preventing the backlight from flickering periodically Multiple Ports Connect video and audio your way with HDMI and VGA Port, and Audio Jack inputs all available. Tilt With the ability to tilt 15 degrees backward and 5 degrees forward, the added tilt feature will provide multiple options for finding the optimum angle to view the screen so that work and browsing can be performed with ease. 75Hz Refresh Rate More than the standard refresh rate, 75Hz gives gamers an edge in visibility as frames transition instantly, leaving behind no blurred images Curve Monitor The curved display delivers a revolutionary visual experience with a leading 1800R screen curvature as the images appear to wrap around you for an in depth, immersive experience. 24\" Curved Full HD LED Monitor 1920 x 1080 FHD Resolution Up to 75Hz Refresh Rate Adaptive Sync Supported 1500R Curvature Built-In Speakers Brand: Sceptre Manufacturer: Sceptre",
+    "citations": [
+     {
+      "citation_id": "61157d29082543c3",
+      "claim": "This review supports the following need: sim racing, curved, 24 inch, 1080p, at least 120 Hz",
+      "quote": "Don't get me wrong, this monitor is great.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B07H8P9QX2"
+     },
+     {
+      "citation_id": "ae583fbe2f684b8b",
+      "claim": "This review supports the following need: sim racing, curved, 24 inch, 1080p, at least 120 Hz",
+      "quote": "<br />The curved monitors have made it easier on my eyes.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B07H8P9QX2"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "58fdcd2745544fb3",
+    "title": "Thinlerain 15 inch PC Monitor Desktop Monitor with 1440×900, Small Monitor with 16:10 LED Monitor, TFT Panel, 60 Hz, 5Ms, VGA, HDMI, Built-in Speakers",
+    "category": "monitors",
+    "model_or_variant": null,
+    "price_usd": 85.99,
+    "product_text": "Thinlerain 15 inch PC Monitor Desktop Monitor with 1440×900, Small Monitor with 16:10 LED Monitor, TFT Panel, 60 Hz, 5Ms, VGA, HDMI, Built-in Speakers Satisfy Your Daily Use - The 15.4 inch monitor is the quintessential, everyday monitor that adjusts to your needs, saves space. Wide Application – Thinlerain 15.4 Inch hdmi pc monitor for PS3/PS4/Xbox 360/Switch, PC monitors, Laptop extend monitors. LED Small Monitor – Get TN/TFT panel and 15.4-inches of 120° viewing angles (1440×900 resolution) PORTS-A-PLENTY – Link up all your devices for a seamless multi-display setup with HDMI and VGA ports as well as an audio input. Thinlerain Customer service - We have provided 12 month customer service. If you have any problem when use the monitor please contact us. Brand: Thinlerain Manufacturer: Thinlerain",
+    "citations": [
+     {
+      "citation_id": "43e51a70ee1f4c30",
+      "claim": "This review supports the following need: sim racing, curved, 24 inch, 1080p, at least 120 Hz",
+      "quote": " However, the monitor was the right size for my needs and works great.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B0B9R5KGZ8"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "93a73d8c201c4f8b",
+    "title": "ViewSonic Omni VX2418C 24 Inch 1080p 1ms 165Hz Curved Gaming Monitor with AMD FreeSync Premium, Eye Care, HDMI and DisplayPort",
+    "category": "monitors",
+    "model_or_variant": null,
+    "price_usd": 129.99,
+    "product_text": "ViewSonic Omni VX2418C 24 Inch 1080p 1ms 165Hz Curved Gaming Monitor with AMD FreeSync Premium, Eye Care, HDMI and DisplayPort CURVED DESIGN: 24 Inch Full HD (1920x1080p) 1500R curved gaming monitor with thin bezels MAXIMIZED GAMEPLAY: 165Hz refresh rate and 1ms MPRT response time (with DisplayPort) for ultimate gaming experience ULTRA-SMOOTH GAMING: AMD FreeSync technology enables fluid and tear-free gameplay ENHANCED VIEWING COMFORT: Flicker-Free technology and Blue Light Filter for reduced eye fatigue GAME ON: An arsenal of pre-set customizable visual modes keeps you ready for any FPS, RTS, or MOBA games FLEXIBLE CONNECTIVITY: The VX2418C supports laptops, PCs, and Macs with HDMI and DisplayPort inputs With an immersive 1500R curved screen and Full HD 1080p resolution, the ViewSonic® VX2418C monitor provides an incredible viewing experience for work or play. With features including a high 165Hz refresh rate, 1ms (MPRT) repsonse time and AMD FreeSync Premium technology, this 24\" monitor virtually eliminates screen tearing and stuttering for a fluid gaming experience. The VX2418C also comes equipped with ViewSonic exclusive ViewMode™ presets, which offer optimized screen performance for different home entertainment applications such as watching movies, editing files, or playing ",
+    "citations": [
+     {
+      "citation_id": "896cbf3fb5e349d5",
+      "claim": "This review supports the following need: sim racing, curved, 24 inch, 1080p, at least 120 Hz",
+      "quote": "You can find a better monitor for gaming if visuals are critical.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B09NVXM1T3"
+     }
+    ],
+    "attributes": {}
+   }
+  ]
+ },
+ {
+  "case_id": "Q23",
+  "request": "Can you find the BenQ PD3205U 32-inch 4K monitor with 65 W USB-C for under $700? I need that model for my desk.",
+  "query": {
+   "category": "monitors",
+   "budget_usd": 700,
+   "budget_op": "lt",
+   "scenario": "BenQ design monitor purchase",
+   "must": [],
+   "preferences": [
+    "BenQ PD3205U",
+    "32 inch",
+    "4K UHD",
+    "65 W USB-C"
+   ]
+  },
+  "cards": [
+   {
+    "card_id": "9f11eba89fd44f61",
+    "title": "BenQ PD3205U Mac-Ready Monitor 32\" 4K UHD | 99% Rec.709 & sRGB | IPS | DeltaE ≤3 | ICC Sync | Calibration Report | AQCOLOR | Uniformity | HotKey Puck | Ergonomic | DisplayPort | USB-C (65W) | USB Hub",
+    "category": "monitors",
+    "model_or_variant": null,
+    "price_usd": 699.99,
+    "product_text": "BenQ PD3205U Mac-Ready Monitor 32\" 4K UHD | 99% Rec.709 & sRGB | IPS | DeltaE ≤3 | ICC Sync | Calibration Report | AQCOLOR | Uniformity | HotKey Puck | Ergonomic | DisplayPort | USB-C (65W) | USB Hub Made for Designers: 32 Inch 4K UHD IPS computer monitor is factory calibrated for color accuracy and comes with a report straight from the manufacturer Experience Excellent Color Coverage: 99% sRGB rec. 709 color gamut and average Delta E ≤3 for high color accuracy. CalMan and Pantone SkinTone validated. AQCOLOR Technology: Developed by BenQ that reproduces accurate colors on professional monitors. Work with colors you can trust. USB-C Connectivity: Synchronize images, videos, data and charge all of your mobile devices with an all-in-one cable and 90W power delivery Seamless Connectivity: Easily access content via HDMI, USB hub, and DP ports. Expand your workspace with our KVM switch, DualView, and more Ergonomic Design: Easily customize your workspace to fit what best works for you Tilt, pivot, swivel, and adjust the height of the monitor for optimal comfort. Built-In Speakers: Free up desk space with a built-in sound system that delivers premium audio. The PD3205U Professional 31.5\" 16:9 4K HDR IPS Monitor from BenQ features a 31.5\" IPS (In-Plane Switching) panel with a native reso",
+    "citations": [
+     {
+      "citation_id": "c11802c5c06c4659",
+      "claim": "This review supports the following need: BenQ design monitor purchase, BenQ PD3205U, 32 inch, 4K UHD, 65 W USB-C",
+      "quote": " These monitors have a built in passive USB hub.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B09NF49CDZ"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "16bfbb3428324c48",
+    "title": "PHILIPS 322E1C 32\" Super-Curved Frameless Monitor, Full HD VA, 104% sRGB, Adaptive-Sync 75Hz, VESA, 4Yr Advance Replacement Warranty, Black/Silver",
+    "category": "monitors",
+    "model_or_variant": null,
+    "price_usd": 280.85,
+    "product_text": "PHILIPS 322E1C 32\" Super-Curved Frameless Monitor, Full HD VA, 104% sRGB, Adaptive-Sync 75Hz, VESA, 4Yr Advance Replacement Warranty, Black/Silver Philips E-Line 32\" (31. 5 viewable) LED monitor with Full HD 1920x1080 Curved (1500R) VA panel for wide-viewing angles and accurate color reproduction (102% sRGB) with immersive viewing experience 4ms response time, 75Hz refresh rate and Adaptive-Sync technology provides fluid, artifact-free gaming performance HDMI, DisplayPort, VGA, and audio out connectivity + Wall mountable (VESA compatible) Peace of mind: Philips monitors come with 4-Year Advance Replacement in the United States, minimizing downtime Philips 322E1C 32\" Curved frameless monitor (E Line) . Simply immersive. The 32\" curved E line display offers a truly immersive experience in a stylish design. Experience crisp Full HD visuals, and smooth action with Adaptive-Sync technology. Curved design inspired by the world around us: 1500R Super-Curved display design for more immersive experience. Superb Picture Quality: VA display delivers awesome images with wide viewing angles . 16: 9 Full HD display for crisp detailed images . Effortlessly smooth gameplay with 75Hz refresh rate and Adaptive-Sync support. SmartImage game mode optimizes display for gamers. Features designed for y",
+    "citations": [
+     {
+      "citation_id": "d12223e13c284c06",
+      "claim": "This review supports the following need: BenQ design monitor purchase, BenQ PD3205U, 32 inch, 4K UHD, 65 W USB-C",
+      "quote": "  I have several other 4K monitors - a Samsung 28\" and a Monoprice 28\".",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B07VLJPZDR"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "7d5e94531e124c7d",
+    "title": "INNOCN 27 Inch 4K Monitor Computer UHD 3840 x 2160 LCD IPS Display, HDR400, USB Type C DP HDMI PC Monitor, 1.07B+ Colors, Built-in Speakers, Pivot/Height Adjustable Stand, Black",
+    "category": "monitors",
+    "model_or_variant": null,
+    "price_usd": 279.99,
+    "product_text": "INNOCN 27 Inch 4K Monitor Computer UHD 3840 x 2160 LCD IPS Display, HDR400, USB Type C DP HDMI PC Monitor, 1.07B+ Colors, Built-in Speakers, Pivot/Height Adjustable Stand, Black 【27 Inch 4K Computer Monitor & Stunning Color Performance】INNOCN 27\" 4K UHD 3840*2160p monitor provide you top picture/video qulaity viewing experience, it delivers advanced IPS panel with LED Backlit Technology, 178° wide viewing angle and a frameless design, (Max)400nits brightness,1000:1 contrast ratio,1.07B(8bits+FRC)colors, 60hz refresh rate, ∆E＜2 【Powerful USB C, DP and HDMI Ports】27C1U-D USB computer monitor have richful interfaces: 1 x DP, 1 x USB C, 1 x HDMI, 1 x 3.5MM Audio Jack. We take away the traditional DVI/VGA ports and adopt much powerful USB Type C and DP interface, you can directly connect your USB C devices such as laptop, Mac, Phones, Tablets and more, It's much more convenient 【HDR 400 】INNOCN computer monitor adopt high dynamic range (HDR) technology with professional color gamut delivers contrast and color performance that meets the Display HDR 400, bring smooth images and video viewing experience 【Swivel & Height & Pivot Adjustment】INNOCN 27C1U-D 4K UHD computer monitor come with pivot adjustable stand: left/right: 45°, up/down±5\",Forward: 5°, Backward: 20°, Pivot: ±90°, Ergonomic",
+    "citations": [
+     {
+      "citation_id": "39cd03f878394f9e",
+      "claim": "This review supports the following need: BenQ design monitor purchase, BenQ PD3205U, 32 inch, 4K UHD, 65 W USB-C",
+      "quote": " Have not used USB-C feature yet.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B09XTN21GL"
+     },
+     {
+      "citation_id": "5e9b10119ff245c9",
+      "claim": "This review supports the following need: BenQ design monitor purchase, BenQ PD3205U, 32 inch, 4K UHD, 65 W USB-C",
+      "quote": "good image, good mount, HDMI and DPort.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B09XTN21GL"
+     }
+    ],
+    "attributes": {}
+   }
+  ]
+ },
+ {
+  "case_id": "Q26",
+  "request": "I run calls from borrowed meeting rooms. I'd like a portable Bluetooth speakerphone that works with a PC and a mobile phone for under $135.",
+  "query": {
+   "category": "speakers",
+   "budget_usd": 135,
+   "budget_op": "lt",
+   "scenario": "portable conference calls",
+   "must": [],
+   "preferences": [
+    "portable Bluetooth speakerphone",
+    "PC and mobile support"
+   ]
+  },
+  "cards": [
+   {
+    "card_id": "14b6d6ec31a74311",
+    "title": "Altec Lansing Mini H2O - Waterproof Bluetooth Speaker, IP67 Certified & Floats in Water, Compact & Portable Speaker for Hiking, Camping, Pool, and Beach",
+    "category": "speakers",
+    "model_or_variant": null,
+    "price_usd": 25.35,
+    "product_text": "Altec Lansing Mini H2O - Waterproof Bluetooth Speaker, IP67 Certified & Floats in Water, Compact & Portable Speaker for Hiking, Camping, Pool, and Beach COMPACT & LOUD: Our compact and portable bluetooth speakers are designed to deliver clear and loud audio with just the right highs and lows, making them the perfect companion for all your outdoor trips, travels, and adventures. WATERPROOF & FLOATS: This outdoor speaker is IP67 waterproof certified and floats to provide just the right fit for the beach, pool, boat, camping, tailgating, and any other outdoor activities you have in mind. READY FOR TRAVEL: Thanks to the lightweight and sturdy build coupled with the compact design, you can easily carry this outdoor bluetooth speaker with you anywhere you go. It’s designed with a carabiner clip so you can play music while keeping keep your hands empty when traveling. 6 HOURS OF PLAYTIME: These portable bluetooth speakers are USB rechargeable (cable included) and provide up to 6 hours of use on a full charge. The waterproof speaker maintains a stable connection for up to 30 feet for indoor and outdoor entertainment. SUITABLE FOR MOST DEVICES: Our waterproof bluetooth speakers are compatible with iPhone, iPod, tablets, Samsung Galaxy, and many other devices. They can easily be carried in",
+    "citations": [
+     {
+      "citation_id": "b490bf49df9c4c91",
+      "claim": "This review supports the following need: portable conference calls, portable Bluetooth speakerphone, PC and mobile support",
+      "quote": "Love love the size of this portable Bluetooth speaker.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B013XJLCGU"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "8ebae5b545e741ee",
+    "title": "INSMY Retro Bluetooth Speaker, 20W Portable Wood Home Audio Super Bass Stereo with Subwoofer, Bluetooth 5.0 24H Playtime Support TF Card Aux Wireless Bookshelf Speaker for Party (Beige)",
+    "category": "speakers",
+    "model_or_variant": null,
+    "price_usd": 65.99,
+    "product_text": "INSMY Retro Bluetooth Speaker, 20W Portable Wood Home Audio Super Bass Stereo with Subwoofer, Bluetooth 5.0 24H Playtime Support TF Card Aux Wireless Bookshelf Speaker for Party (Beige) 【SUPERIOR SOUND POWERFUL BASS】INSMY mini home audio 20W output 2 drives 1 passive radiator to bring you stereo impressive Hi-Fi quality. Dive into super bass sound when party time or movie. Full the massive room without question. 【UP TO 24 HOURS BATTERY LIFE PER CHARGE】Built-in 4400mAh rechargeable battery supports up to 24 hours of playtime playing at 50% volume under a full charge. Recharge in 4 hours with the Type C cable. 【BLUETOOTH 5.0 QUICK TO PAIR & Built-in MIC】Bluetooth 5.0 version brings you faster and stabler signal transmission in 2X speed than the 4.2 version. Connection range about 100ft. The INSMY wireless speaker has a built-in microphone for use as a speakerphone. You can answer your calls by pressing the PLAY button when your phone is paired. 【STEREO SOUND WITH TWO SPEAKERS】Get more epic stereo sound? Pair 2 INSMY M10S Bluetooth speakers to bring 40W Hi-fi sound surround the party. Use a pair as rear home theater surrounds. 【BRILLIANT SOUND FOR EVERY ROOM】INSMY portable Bluetooth speaker is crafted with a bamboo face and Rewind Fabric. The compact design fits just about any space",
+    "citations": [
+     {
+      "citation_id": "086f2374cd554387",
+      "claim": "This review supports the following need: portable conference calls, portable Bluetooth speakerphone, PC and mobile support",
+      "quote": " Bluetooth pairing was simple,.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B088B7BD6Z"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "84699ea174134c23",
+    "title": "DOSS Bluetooth Speaker, SoundBox Pro+ Wireless Bluetooth Speaker with 24W Impressive Sound, Booming Bass, IPX6 Waterproof, 15Hrs Playtime, Wireless Stereo Pairing, Mixed Colors Lights, 66 FT- Green",
+    "category": "speakers",
+    "model_or_variant": null,
+    "price_usd": 89.99,
+    "product_text": "DOSS Bluetooth Speaker, SoundBox Pro+ Wireless Bluetooth Speaker with 24W Impressive Sound, Booming Bass, IPX6 Waterproof, 15Hrs Playtime, Wireless Stereo Pairing, Mixed Colors Lights, 66 FT- Green Brilliant Sound: Two full-range drivers and dual passive radiators produce 24W incredible sound with booming bass, tight mids, and crystal clear highs without distortion at any volume. Overwhelming Bass: Make the bass richer and volume louder via a single press of a button. Feel the deep low ends to hit every note. Wireless Stereo Pairing: Connect 2 SoundBox Pro+ wireless speakers via a single device for expansive stereo sound and double the volume. Boom your backyard, barbeque, or patio parties to exhilarating. Beat-Driven Party Lights: The mixed colors flashing lights that sync to the beat including line lights and a speaker light to create a pulsing light show for any song. Turn up the party vibe with led lighting. Extended playtime: Built-in a rechargeable lithium-ion battery, this portable bluetooth speaker plays seamless music up to 15 hours at 50% volume without light.(battery life will vary with use, settings, and environmental conditions) Be Entertained More: With the built-in microphone, take conference calls or friend group chats from the Bluetooth speaker. Compatible with m",
+    "citations": [
+     {
+      "citation_id": "0457e08c48034bbd",
+      "claim": "This review supports the following need: portable conference calls, portable Bluetooth speakerphone, PC and mobile support",
+      "quote": "  I would recommend this portable Bluetooth speaker.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B07W7442RZ"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "ad9ee28b13d14c56",
+    "title": "comiso Portable Bluetooth Speaker, Waterproof Small Wireless Shower Speaker IPX5, 360 HD Loud Sound, Stereo Pairing, 12H Playtime, Mini Pocket Size Built in Mic Support TF Card for Travel Outdoors",
+    "category": "speakers",
+    "model_or_variant": null,
+    "price_usd": 23.99,
+    "product_text": "comiso Portable Bluetooth Speaker, Waterproof Small Wireless Shower Speaker IPX5, 360 HD Loud Sound, Stereo Pairing, 12H Playtime, Mini Pocket Size Built in Mic Support TF Card for Travel Outdoors OMNIDIRECTIONAL SOUND IN A SMALL PACKAGE: x26m small speakers are designed to deliver balanced, detailed sound in a 360° radius. A built-in amplifier powers the speaker for full sound. It offers a rich sound and an enhanced bass that goes far beyond its size. SMALL ULRTRA-PORTABLE DESIGN : This portable mini speaker is under 6 ounces, 3 inches tall, 2 inches diameter with a cylindrically design. Get powerful bass audio squeezed into something smaller than a coffee cup. Pockect handheld size and detachable hook is perfect for travel, hiking,even office desktop. PAIR TWO SPEAKERS FOR STEREO SOUND: For an immersive music and media experience, you can connect two x26m mini portable speakers to set up stereo sound. Easy click to operate without hassle. WEATHER RESISTANCE DUSTPROOF WATERPROOF(IPX5) : There is no need to worry about the weather or household mishaps. This waterproof speaker is protected by ipx5 rating. Great for outdoors sports, hiking backpack, golf cart and kids using. Or just listen worry-free in the bathroom and kitchen! WIRELESS BLUETOOTH STREAMING, TF CARD SUPPORT: Wirele",
+    "citations": [
+     {
+      "citation_id": "113303d76cec484f",
+      "claim": "This review supports the following need: portable conference calls, portable Bluetooth speakerphone, PC and mobile support",
+      "quote": "Love This Bluetooth Speaker, Small Package with BIG Sound",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B08CC3D4NS"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "5cbc0ce9cba54340",
+    "title": "LENRUE Portable Wireless Bluetooth Speaker with Built-in-Mic,Handsfree Call,AUX Line,TF Card for iPhone Ipad Android Smartphone and More (Grey)",
+    "category": "speakers",
+    "model_or_variant": null,
+    "price_usd": 17.99,
+    "product_text": "LENRUE Portable Wireless Bluetooth Speaker with Built-in-Mic,Handsfree Call,AUX Line,TF Card for iPhone Ipad Android Smartphone and More (Grey) 【INCREDIBLE BATTERY LIFE】 :5 hour / 60-song playtime powered by a built-in high capacity Li-ion battery and Lenrue's industry-leading power management technology. 【Various Output Mode】: The bluetooth speaker supports bluetooth connection,3.5mm AUX cable and high capacity TF card.You can enjoy music for multiple connection ways. 【Volume Control】: Long press the \"+\" button to make the volume up. Lone press the \"-\" button to make the volume down. 【Portable and Wide Range Support】 :Small size and lightweight,2.7*2.7*1.8 Inch,200g;33 ft Wireless Range Support.You can enjoy music with this small wireless bluetooth speaker outdoor. 【BLUETOOTH 4.1 TECHNOLOGY】: Compatible with all Bluetooth-enabled devices, echo dot. Instantly connect to your smartphone or tablet from up to 33 feet away. SoundCore reconnects automatically to the last device used. Built-in mic for hands-free calls. Brand: LENRUE Item model number: A2 Manufacturer: LENRUE Model Name: A2",
+    "citations": [
+     {
+      "citation_id": "285875e2e8b74a0c",
+      "claim": "This review supports the following need: portable conference calls, portable Bluetooth speakerphone, PC and mobile support",
+      "quote": "It's a lovely purchase as I needed a speaker for all my devices that may use bluetooth.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B071WYXY6B"
+     }
+    ],
+    "attributes": {}
+   }
+  ]
+ },
+ {
+  "case_id": "Q29",
+  "request": "Find the white Pyle PDWR35WT waterproof 3.5-inch indoor/outdoor speaker pair. I'd spend at most $40.",
+  "query": {
+   "category": "speakers",
+   "budget_usd": 40,
+   "budget_op": "lte",
+   "scenario": "Pyle outdoor speaker purchase",
+   "must": [],
+   "preferences": [
+    "Pyle PDWR35WT",
+    "white",
+    "waterproof",
+    "3.5-inch speaker pair"
+   ]
+  },
+  "cards": [
+   {
+    "card_id": "01470e6de9c747ad",
+    "title": "Altec Lansing Mini H2O - Waterproof Bluetooth Speaker, IP67 Certified & Floats in Water, Compact & Portable Speaker for Hiking, Camping, Pool, and Beach",
+    "category": "speakers",
+    "model_or_variant": null,
+    "price_usd": 25.35,
+    "product_text": "Altec Lansing Mini H2O - Waterproof Bluetooth Speaker, IP67 Certified & Floats in Water, Compact & Portable Speaker for Hiking, Camping, Pool, and Beach COMPACT & LOUD: Our compact and portable bluetooth speakers are designed to deliver clear and loud audio with just the right highs and lows, making them the perfect companion for all your outdoor trips, travels, and adventures. WATERPROOF & FLOATS: This outdoor speaker is IP67 waterproof certified and floats to provide just the right fit for the beach, pool, boat, camping, tailgating, and any other outdoor activities you have in mind. READY FOR TRAVEL: Thanks to the lightweight and sturdy build coupled with the compact design, you can easily carry this outdoor bluetooth speaker with you anywhere you go. It’s designed with a carabiner clip so you can play music while keeping keep your hands empty when traveling. 6 HOURS OF PLAYTIME: These portable bluetooth speakers are USB rechargeable (cable included) and provide up to 6 hours of use on a full charge. The waterproof speaker maintains a stable connection for up to 30 feet for indoor and outdoor entertainment. SUITABLE FOR MOST DEVICES: Our waterproof bluetooth speakers are compatible with iPhone, iPod, tablets, Samsung Galaxy, and many other devices. They can easily be carried in",
+    "citations": [
+     {
+      "citation_id": "b5555c95a85e479c",
+      "claim": "This review supports the following need: Pyle outdoor speaker purchase, Pyle PDWR35WT, white, waterproof, 3.5-inch speaker pair",
+      "quote": " Outdoor use, maybe at quiet listening levels.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B013AOR34S"
+     },
+     {
+      "citation_id": "b7ce27d9f0bd4bd1",
+      "claim": "This review supports the following need: Pyle outdoor speaker purchase, Pyle PDWR35WT, white, waterproof, 3.5-inch speaker pair",
+      "quote": " They are still small speakers and will have poor quality.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B013AOCFHI"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "457dfa9820744b3c",
+    "title": "EDUPLINK Waterproof Portable Bluetooth Speaker - 20W Louder Wireless Speaker with 20 Hours Playtime, TWS Pairing, RGB Lights and TF Slot - Perfect for Beach and Pool (Black)",
+    "category": "speakers",
+    "model_or_variant": null,
+    "price_usd": 27.74,
+    "product_text": "EDUPLINK Waterproof Portable Bluetooth Speaker - 20W Louder Wireless Speaker with 20 Hours Playtime, TWS Pairing, RGB Lights and TF Slot - Perfect for Beach and Pool (Black) High-Fidelity Sound Quality: The EDUPLINK Waterproof Portable Bluetooth Speaker delivers 20 watts of high-definition audio output, allowing your music to be showcased with richer sound quality for a more immersive listening experience.(Note:Don't put this speaker on a rapid charger,.recommend: 5V1A or 5V2A charge adapter.) Waterproof Design: This speaker features an IPX7-rated waterproof design, making it safe for use at outdoor locations such as the beach or pool, offering you a convenient music experience. 20-Hour Playtime: The EDUPLINK Waterproof Portable Bluetooth Speaker features an efficient battery that can provide 20 hours of continuous playtime on a single charge, allowing you to enjoy music for extended periods of time.(At Mid volume and turn off the light) TWS Pairing: With TWS technology, you can connect two EDUPLINK Waterproof Portable Bluetooth Speakers together, achieving a stereo sound effect, enhancing the music experience. RGB Lights: This speaker has built-in multi-color light effects. When the volume is above 70%, the lights sync with the music, offering you a more exciting visual effect. ",
+    "citations": [
+     {
+      "citation_id": "3e9cb3bbf5da48b2",
+      "claim": "This review supports the following need: Pyle outdoor speaker purchase, Pyle PDWR35WT, white, waterproof, 3.5-inch speaker pair",
+      "quote": "Speaker sounds great & is easy to pair.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B088GVPJBB"
+     },
+     {
+      "citation_id": "d2d7dd08533e474c",
+      "claim": "This review supports the following need: Pyle outdoor speaker purchase, Pyle PDWR35WT, white, waterproof, 3.5-inch speaker pair",
+      "quote": "<br /><br />First of all it is IPX7 waterproof (safe to be immersed up to 1m for 30 minutes underwater) which is among the highest ratings I’ve found for this type of speaker.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B088WVQ2FP"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "6c3880119a174c49",
+    "title": "DOSS Bluetooth Speaker, Traveler Wireless Bluetooth Speaker with 20W Stereo Sound and Bold Bass, IPX6 Waterproof, Wireless Pairing, 12H Playtime, 5 Light Modes, Portable Speaker for Outdoor-Black",
+    "category": "speakers",
+    "model_or_variant": null,
+    "price_usd": 39.99,
+    "product_text": "DOSS Bluetooth Speaker, Traveler Wireless Bluetooth Speaker with 20W Stereo Sound and Bold Bass, IPX6 Waterproof, Wireless Pairing, 12H Playtime, 5 Light Modes, Portable Speaker for Outdoor-Black Premium Sound Quality: DOSS Traveler Bluetooth speaker delivers a crisp sound with intense bass by 2x10W drivers and dual passive radiators. Moreover, the Digital Signal Processing Technology ensures that sound in high clarity and less distortion even at high volumes. IPX6 Waterproof Shockproof Dustproof: Rated IP66 means that the speaker can withstand pressurized jets, waves of water, and dust. Perfect for climbing, hiking, traveling, beach, and more outdoor activities or wherever you like no matter how the weather like. Wireless Stereo Pairing: Pair two DOSS Traveler Speakers for a 40W bigger stereo sound and double volume. Moreover, Bluetooth 4.0 technology ensures an instant connection with Bluetooth devices. Highly Portable Speaker: Apart from playing awesome music at home, the speaker is also equipped with one short handle for carrying your soundtracks out. 12 hours of playtime and more than 48 hours of energy-efficient rechargeable flashlight ensure your journey never run out. Five Light Modes: Adjustable flashlight with 10 meters range for different usage. Short press to adjust 5",
+    "citations": [
+     {
+      "citation_id": "e0181865089b4e8c",
+      "claim": "This review supports the following need: Pyle outdoor speaker purchase, Pyle PDWR35WT, white, waterproof, 3.5-inch speaker pair",
+      "quote": " There is good base for a portable speaker.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B06XKZCBYM"
+     },
+     {
+      "citation_id": "2de2fc9e007840de",
+      "claim": "This review supports the following need: Pyle outdoor speaker purchase, Pyle PDWR35WT, white, waterproof, 3.5-inch speaker pair",
+      "quote": "I loved taking this speaker to outings until it died, 2 months after purchase.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B06XKZCBYM"
+     }
+    ],
+    "attributes": {}
+   }
+  ]
+ },
+ {
+  "case_id": "Q32",
+  "request": "I need to hand out separate copies of workshop files. Find a pack of at least five USB flash drives with 32 GB each for $20 or less.",
+  "query": {
+   "category": "storage",
+   "budget_usd": 20,
+   "budget_op": "lte",
+   "scenario": "workshop file handout",
+   "must": [],
+   "preferences": [
+    "USB flash drive multipack",
+    "at least five drives",
+    "32 GB each"
+   ]
+  },
+  "cards": [
+   {
+    "card_id": "22e95763ab2e4aa2",
+    "title": "MOSDART 32GB Metal USB 2.0 Flash Drive 2 Pack FAT32 Thumb Drive with Keychain 32 GB Wateproof Jump Drive 32G Memory Stick for Data Storage and Backup, Titan Gray",
+    "category": "storage",
+    "model_or_variant": null,
+    "price_usd": 10.99,
+    "product_text": "MOSDART 32GB Metal USB 2.0 Flash Drive 2 Pack FAT32 Thumb Drive with Keychain 32 GB Wateproof Jump Drive 32G Memory Stick for Data Storage and Backup, Titan Gray Waterproof And Durable: This 32gb flash drive is completely resistant to water, you can dry and use it without a problem if accidentally fall it in into the water. With high-quality metal casing for durability, provides you the reliability as the metal casing provides you protection against dust, water and temprature and shock resistant. Small and Key Chain Design: The thumb drive is so small and handy that you can put it in your pocket or purse, it's also great to have on hand when there is a need for a flash drive. With the built in key ring to help you to attach it to your backpack or wallet and no need to worry it will loose, carrying the data wherever you go. Plenty of Storage For You : You can use the 32gb zip dirve to back up your photos, record good memory videos，listen to music or books in your car, give power point presentations or projects, to make Windows recovery and general files back up...... Broad Compatibility : This 32gb jump drive supports almost all operating systems including Windows Windows 2000/7/8/8.1/10/Vista/XP/2000/ME, Linux and MacOs 10.3 and intel. Compatible with any device with a USB port. ",
+    "citations": [
+     {
+      "citation_id": "778714d923f24403",
+      "claim": "This review supports the following need: workshop file handout, USB flash drive multipack, at least five drives, 32 GB each",
+      "quote": "0 flash drives are amazing - smaller than usual, but they loads in a FLASH!",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B08BYFYP8R"
+     },
+     {
+      "citation_id": "e38678e8a0864e41",
+      "claim": "This review supports the following need: workshop file handout, USB flash drive multipack, at least five drives, 32 GB each",
+      "quote": "These 128 GB and 32 GB 3.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B08BYFYP8R"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "7aa193293e584031",
+    "title": "Vansuny 5 Pack 32GB Flash Drive Metal Waterproof USB Drive USB 2.0 High Speed Memory Stick, Portable Thumb Drive for PC/Tablets/Mac/Laptop",
+    "category": "storage",
+    "model_or_variant": null,
+    "price_usd": 15.99,
+    "product_text": "Vansuny 5 Pack 32GB Flash Drive Metal Waterproof USB Drive USB 2.0 High Speed Memory Stick, Portable Thumb Drive for PC/Tablets/Mac/Laptop 💧Powerful Storage & High Speed --- The 32GB oversize capacity allows you to store lots of videos, photos, music, games and other files without risk of loss. Equipped with a USB2.0 interface to help you transfer file data quickly with read speeds up to 12Mb/s and write speeds up to 4.5Mb/s. 💧Waterproof and Durable --- Due to the use of unique UDP packaging technology and metal housing, can stay use after dry if the u disk accidentally falls into the water. The USB flash drive has dust and impact protection, rugged and safely protect your file data. 💧Portable and Convenient Design --- The thumb drive is so small (size: 1.90*0.48*0.1inch ) and handy that you can put it in your pocket or purse.There is also a keyring on the USB drive, and help you to attach it to your backpack or wallet, carrying the data wherever you go. 💧Broad Compatibility --- Plug and Play, without software installation. The USB plug fits into a variety of devices( PC, Laptop, TV, Car, Audio and etc) and supports multiple systems( Windows 7/8/10 / Vista / XP / Unix / 2000 / ME / NT Linux and Mac OS). Help you with data transfer usage between multiple devices. 💧What you get ---",
+    "citations": [
+     {
+      "citation_id": "d22f5448f7d849d1",
+      "claim": "This review supports the following need: workshop file handout, USB flash drive multipack, at least five drives, 32 GB each",
+      "quote": "This is a 64GB Flash Drive USB 3.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B09WXPYSNG"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "75b86d55e445443f",
+    "title": "Bulk Thumb Drives 256MB Flash Drive Pack of 10 Jump Drives,Small Capacity 256 MB USB 2.0 Memory Stick Multipack Pendrives with Lanyards,Black Portable Swivel Pen Drive for Commercial Gift by FEBNISCTE",
+    "category": "storage",
+    "model_or_variant": null,
+    "price_usd": 19.66,
+    "product_text": "Bulk Thumb Drives 256MB Flash Drive Pack of 10 Jump Drives,Small Capacity 256 MB USB 2.0 Memory Stick Multipack Pendrives with Lanyards,Black Portable Swivel Pen Drive for Commercial Gift by FEBNISCTE Compatibility - Pendrive is USB 2.0 connector and compatible with Windows 7, Windows 8, Windows 10, Vista, XP, 2000, ME, NT Linux and Mac OS,etc. Also compatible to some digital device with a usb 2.0 port. Confidence - Focus quality. Data stick can offer secure, portable storage that you can trust.Store and share your photos, videos and music in a simple and reliable way. Keep your files safe and secure. Convenience - Take it all with you. 360 Degree Spinning Design.The integrated metal swivel cap offers additional protection for usb stick. Sleek and slim design for durability with key ring to prevent loss.Convenient Storage and Portability. Idealism - 10pcs 256MB flash drives. Allows you to segregate music, documents, movies, pictures ,etc. Good gifts for Mom, Dad, Child, friends on Mother's day, Father's Day, Children's day and Christmas Day. Fine choice for advertisement- allow to print LOGOs and advertisement. Note - 256MB usb flash drive is small capacity. They are suitable for storing small files instead of big files. Please confirm the free space you need before buying. Brand",
+    "citations": [
+     {
+      "citation_id": "66a56c463c4d4ed4",
+      "claim": "This review supports the following need: workshop file handout, USB flash drive multipack, at least five drives, 32 GB each",
+      "quote": " Bought them for my daughter for saving photos for her customers and she could save very little per flash drive.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B00JJIWLJ2"
+     },
+     {
+      "citation_id": "14c842c657344c05",
+      "claim": "This review supports the following need: workshop file handout, USB flash drive multipack, at least five drives, 32 GB each",
+      "quote": "  I inserted each drive directly into the Windows-10 computer (not the USB hub) and slid the PDF file across to the USB drive in the file directory.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B00JED5XII"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "cb3e400c43a54349",
+    "title": "DEEKOO Flash Drive 16GB Thumb Drives Memory Sticks Jump Drive 5Pack 16GB USB 2.0 Flash Drives Mixed Colors: Black Red Blue Purple Green",
+    "category": "storage",
+    "model_or_variant": null,
+    "price_usd": 14.99,
+    "product_text": "DEEKOO Flash Drive 16GB Thumb Drives Memory Sticks Jump Drive 5Pack 16GB USB 2.0 Flash Drives Mixed Colors: Black Red Blue Purple Green 【Colorful USB Sticks】: 5 pieces of USB flash drives in different colors are easy to distinguish and suitable for storing, organizing or sharing different files. perfect for classes, business meetings, promotions, anniversary events, etc.. 【Swivel Design】: The 360° rotating metal clip protects the USB interface from damage when not in use; Unlike plastic ones, this metal-capped thumb drive is more elegant and durable, and will not crack even after using for a long time. 【Portability】: The small ring is designed for key chains or lanyards. You can take your digital world anywhere, without worrying about losing the pen drive. 【Plug and Play】: No need to install any software, the zip drive is easy to be recognized by computer, laptop, notebook, PC, car audio, speaker, smart TV, etc. Compatible with Windows 7/8/10/Vista/2000/XP/ME/NT Linux y Mac OS, support USB 2.0 and 1.0. 【After-sales Service】: 12 month Warranty. Please contact us first for any problems with our jump drives. We will solve it as soon as possible. Brand: DEEKOO Storage Memory: 16GB Interface: High speed USB 2.0, Working Temperature: -30~70C Writing speed: 7mb/s-10mb/s Reading speed : ",
+    "citations": [
+     {
+      "citation_id": "ef2a8374520c4326",
+      "claim": "This review supports the following need: workshop file handout, USB flash drive multipack, at least five drives, 32 GB each",
+      "quote": "  a name brand USB 3 drive for 32 GB provides closer to 200 MB/sec read speed, about 10X faster).",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B092THG6TS"
+     }
+    ],
+    "attributes": {}
+   }
+  ]
+ },
+ {
+  "case_id": "Q35",
+  "request": "My spare laptop takes a short M.2 SATA drive. Please find the Gamerking 256 GB M.2 2242 SATA SSD for no more than $35.",
+  "query": {
+   "category": "storage",
+   "budget_usd": 35,
+   "budget_op": "lte",
+   "scenario": "short M.2 drive replacement",
+   "must": [],
+   "preferences": [
+    "Gamerking",
+    "256 GB",
+    "M.2 2242",
+    "SATA SSD"
+   ]
+  },
+  "cards": [
+   {
+    "card_id": "8d2952a62ef54ea1",
+    "title": "Kepmem 16GB Flash Drive Bulk 10 Pack Thumb Drive Swivel USB Drive Metal Memory Stick Portable 16 GB USB Stick 16 Giga Pendrive Blue Jump Drive High Speed Zip Drive for Office Data Storage",
+    "category": "storage",
+    "model_or_variant": null,
+    "price_usd": 26.99,
+    "product_text": "Kepmem 16GB Flash Drive Bulk 10 Pack Thumb Drive Swivel USB Drive Metal Memory Stick Portable 16 GB USB Stick 16 Giga Pendrive Blue Jump Drive High Speed Zip Drive for Office Data Storage 📢【Total 160GB Capacity】Including 10 pack blue thumb drives 16gb, total 160gb. With 10 pieces free lanyards so the usb drive can be carried conveniently. Different flash drives can help you to store different files. Easy to identify. 🔺Standard system is FAT32 system. Reformatting method: connect to the computer - click the right bottom and select format - click Start - done. Recommended format the drives as exFAT or NTFS when you transfer files larger than 4GB. 📢【Plug and Play, Storage Freedom】No need to install any software. Plug into the USB port of computer or other devices, then use it! Portable 16 Giga USB stick is suitable for storing, transferring and sharing digital data for work, school, business, daily usage or traveling. Such as music, photos, personal and documents, movies, pictures, books, programs, presentations, designs etc. Upload files efficiently in office, in family, in events, to clients, to friends, and between machines. 📢【Reliable Universal Drives with LED Indicator】Kepmem swivel USB 16 GB flash drive support Windows 7/8/10/Vista/XP/Unix/2000/98/ME/NT Linux/Mac OS, etc. Comp",
+    "citations": [
+     {
+      "citation_id": "03f464fd6bff483d",
+      "claim": "This review supports the following need: short M.2 drive replacement, Gamerking, 256 GB, M.2 2242, SATA SSD",
+      "quote": " 10 32GB drives, wow!",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B07HCH26MC"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "ee8239f0ec4b4ec9",
+    "title": "Transformer USB Flash Memory Drive 16GB",
+    "category": "storage",
+    "model_or_variant": null,
+    "price_usd": 8.99,
+    "product_text": "Transformer USB Flash Memory Drive 16GB Premium true capacity 16GB drive; Built in flash drive in a transformer body Supports USB 2.0 and compatible with USB 1.1 Not the original, but exquisitely re-produced transformer 16 GB flash drive. It transforms from flash drive to leopard in seconds. See picture for the incredible display. This is a premium drive features true capacity and reliable storage. Customer's satisfaction is assured with 14 days return money back guarantee and a one year replacement warranty. We are dedicated to fast shipping and customer service. Brand: SEA TECH Color: Black Item model number: 4328527482 Manufacturer: HWD",
+    "citations": [
+     {
+      "citation_id": "46dc886cb9e0476f",
+      "claim": "This review supports the following need: short M.2 drive replacement, Gamerking, 256 GB, M.2 2242, SATA SSD",
+      "quote": "&#34; It's just a thumb drive, does what thumb drives do...",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B0057XCUXK"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "a17db9f8cede4ff8",
+    "title": "MOSDART 32GB Metal USB 2.0 Flash Drive 2 Pack FAT32 Thumb Drive with Keychain 32 GB Wateproof Jump Drive 32G Memory Stick for Data Storage and Backup, Titan Gray",
+    "category": "storage",
+    "model_or_variant": null,
+    "price_usd": 10.99,
+    "product_text": "MOSDART 32GB Metal USB 2.0 Flash Drive 2 Pack FAT32 Thumb Drive with Keychain 32 GB Wateproof Jump Drive 32G Memory Stick for Data Storage and Backup, Titan Gray Waterproof And Durable: This 32gb flash drive is completely resistant to water, you can dry and use it without a problem if accidentally fall it in into the water. With high-quality metal casing for durability, provides you the reliability as the metal casing provides you protection against dust, water and temprature and shock resistant. Small and Key Chain Design: The thumb drive is so small and handy that you can put it in your pocket or purse, it's also great to have on hand when there is a need for a flash drive. With the built in key ring to help you to attach it to your backpack or wallet and no need to worry it will loose, carrying the data wherever you go. Plenty of Storage For You : You can use the 32gb zip dirve to back up your photos, record good memory videos，listen to music or books in your car, give power point presentations or projects, to make Windows recovery and general files back up...... Broad Compatibility : This 32gb jump drive supports almost all operating systems including Windows Windows 2000/7/8/8.1/10/Vista/XP/2000/ME, Linux and MacOs 10.3 and intel. Compatible with any device with a USB port. ",
+    "citations": [
+     {
+      "citation_id": "01cf72bac99044f8",
+      "claim": "This review supports the following need: short M.2 drive replacement, Gamerking, 256 GB, M.2 2242, SATA SSD",
+      "quote": "These 128 GB and 32 GB 3.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B08BYFYP8R"
+     },
+     {
+      "citation_id": "67cd9aaa39714b57",
+      "claim": "This review supports the following need: short M.2 drive replacement, Gamerking, 256 GB, M.2 2242, SATA SSD",
+      "quote": " The size of this drive is a bit of overkill for that but for the price, you just can't beat the build quality.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B097BVLJGH"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "010266039cac441b",
+    "title": "Bulk Thumb Drives 256MB Flash Drive Pack of 10 Jump Drives,Small Capacity 256 MB USB 2.0 Memory Stick Multipack Pendrives with Lanyards,Black Portable Swivel Pen Drive for Commercial Gift by FEBNISCTE",
+    "category": "storage",
+    "model_or_variant": null,
+    "price_usd": 19.66,
+    "product_text": "Bulk Thumb Drives 256MB Flash Drive Pack of 10 Jump Drives,Small Capacity 256 MB USB 2.0 Memory Stick Multipack Pendrives with Lanyards,Black Portable Swivel Pen Drive for Commercial Gift by FEBNISCTE Compatibility - Pendrive is USB 2.0 connector and compatible with Windows 7, Windows 8, Windows 10, Vista, XP, 2000, ME, NT Linux and Mac OS,etc. Also compatible to some digital device with a usb 2.0 port. Confidence - Focus quality. Data stick can offer secure, portable storage that you can trust.Store and share your photos, videos and music in a simple and reliable way. Keep your files safe and secure. Convenience - Take it all with you. 360 Degree Spinning Design.The integrated metal swivel cap offers additional protection for usb stick. Sleek and slim design for durability with key ring to prevent loss.Convenient Storage and Portability. Idealism - 10pcs 256MB flash drives. Allows you to segregate music, documents, movies, pictures ,etc. Good gifts for Mom, Dad, Child, friends on Mother's day, Father's Day, Children's day and Christmas Day. Fine choice for advertisement- allow to print LOGOs and advertisement. Note - 256MB usb flash drive is small capacity. They are suitable for storing small files instead of big files. Please confirm the free space you need before buying. Brand",
+    "citations": [
+     {
+      "citation_id": "53fdd6d3beaf4236",
+      "claim": "This review supports the following need: short M.2 drive replacement, Gamerking, 256 GB, M.2 2242, SATA SSD",
+      "quote": "0 Flash Drive Bulk Pack of 10 - Small Capacity Data Storage Memory Stick Thumb Drives - 128MB - Swivel Pendrive Zip Drive Black Jump Drives by FEB [Personal Computers]",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B00JED5XII"
+     },
+     {
+      "citation_id": "d386359ad62440bf",
+      "claim": "This review supports the following need: short M.2 drive replacement, Gamerking, 256 GB, M.2 2242, SATA SSD",
+      "quote": "These are great drives.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B00JJIWLK6"
+     }
+    ],
+    "attributes": {}
+   }
+  ]
+ },
+ {
+  "case_id": "Q38",
+  "request": "I travel between short-term rentals and need a portable router that also offers access point and WISP modes. Keep it at $25 or less.",
+  "query": {
+   "category": "networking",
+   "budget_usd": 25,
+   "budget_op": "lte",
+   "scenario": "rental travel networking",
+   "must": [],
+   "preferences": [
+    "portable router",
+    "access point mode",
+    "WISP mode"
+   ]
+  },
+  "cards": [
+   {
+    "card_id": "4c1f82d290ce40a2",
+    "title": "TP-Link N150 Wireless 3G/4G Portable Router with Access Point/WISP/Router Modes (TL-MR3020)",
+    "category": "networking",
+    "model_or_variant": "B00634PLTW",
+    "price_usd": 24.99,
+    "product_text": "TP-Link N150 Wireless 3G/4G Portable Router with Access Point/WISP/Router Modes (TL-MR3020) Interface: 1 10/100Mbps WAN/LAN Port, USB 2.0 Port for 3G modem, a mini USB Port for power supply Button: Quick Setup Security Button, Reset Button, Mode Switch External Power Supply: 5VDC/1.0A Wireless Standards: IEEE 802.11n, IEEE 802.11g, IEEE 802.11b Ships in Certified Frustration Free Packaging Compatible with Select ATT/Verizon/Sprint/T Mobile USB Modems Industry leading 2 year warranty and unlimited technical support; Technical Support: +1 866 225 8139; Hotline en Français: +1 855 987 5465 Interface: 1 10/100Mbps WAN/LAN Port, USB 2.0 Port for 3G modem, a mini USB Port for power supply Button: Quick Setup Security Button, Reset Button, Mode Switch External Power Supply: 5VDC/1.0A Wireless Standards: IEEE 802.11n, IEEE 802.11g, IEEE 802.11b Ships in Certified Frustration Free Packaging Compatible with Select ATT/Verizon/Sprint/T Mobile USB Modems Product Description Share the freedom of 3G! Powered by a laptop or power adapter, the TL MR3020 allows user to easily share a 3G/3.75G mobile connection with family and friends on the train, while camping, at the hotel, nearly anywhere within 3G/ 3.75G coverage. By connecting a 3G USB modem to the router, a 3G Wi Fi hotspot is instantly est",
+    "citations": [
+     {
+      "citation_id": "dc1b3a72ba3a46ce",
+      "claim": "This review supports the following need: rental travel networking, portable router, access point mode, WISP mode",
+      "quote": "  It worked out of the box in WiSP mode.",
+      "claim_scope": "displayed_variant",
+      "displayed_variant": "B00634PLTW",
+      "cited_variant": "B00634PLTW"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "1b00b10b600d4121",
+    "title": "CableCreation USB to Ethernet Adapter with 3-Port USB 3.0 Hub, RJ45 10/100/1000 Mbps Gigabit Ethernet Adapter Compatible with Windows PC, Laptop, MacBook Pro, USB Flash Drives etc, Aluminum Black",
+    "category": "networking",
+    "model_or_variant": null,
+    "price_usd": 20.99,
+    "product_text": "CableCreation USB to Ethernet Adapter with 3-Port USB 3.0 Hub, RJ45 10/100/1000 Mbps Gigabit Ethernet Adapter Compatible with Windows PC, Laptop, MacBook Pro, USB Flash Drives etc, Aluminum Black 👍Expand your USB 3.0 port into 3, and connect more devices like laptops, PC towers, flash drives, keyboards, mice, card readers, cellphones, printers, cameras, and more via USB. 🚀Transfer movies, music, and files at lightning-fast speeds with the Realtek chip and 3 USB 3.0 ports that provide a data transfer rate of up to 5 Gbps, which is 10 times faster than USB 2.0. 💪Connect to a wired Ethernet connection with the 1 gigabit Ethernet LAN Network port that provides access to superfast network speeds of 10/100/1000Mbps, making it possible for computers without an Ethernet port to connect. 👍Compatible with a wide range of devices, including laptops with USB 3.0 ports like MacBook, ChromeBook, Surface Pro, and XPS laptops, as well as Windows 10/8.1/8/7/Vista/XP, Mac OSX 10.6/10.7/10.8/10.9/10.10/10.13, Linux kernel 3.x/2.6, and Chrome OS. ⚠️Please note that this USB 3.0 hub is designed for data transfer and is not recommended for charging. The USB 3.0 port is backward compatible with USB 2.0/1.1. Wireless devices may not be stable due to possible USB 3.0 radio frequency interference. Brand: ",
+    "citations": [
+     {
+      "citation_id": "885415cfd0ac4a32",
+      "claim": "This review supports the following need: rental travel networking, portable router, access point mode, WISP mode",
+      "quote": " and used this for our wireless mouse and keyboard.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B01FJQGFK8"
+     },
+     {
+      "citation_id": "a9662c36a5d34c6c",
+      "claim": "This review supports the following need: rental travel networking, portable router, access point mode, WISP mode",
+      "quote": "5\" portable drive, flash drive and keyboard work great...",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B01FJQGB0M"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "9254634456df4e46",
+    "title": "DHMXDC Wireless-N 300Mbps WiFi Range Extender Wireless Router/Repeater/AP/WPS Mini Dual External Antennas Wireless Booster Signal Wireless Access Point",
+    "category": "networking",
+    "model_or_variant": null,
+    "price_usd": 19.99,
+    "product_text": "DHMXDC Wireless-N 300Mbps WiFi Range Extender Wireless Router/Repeater/AP/WPS Mini Dual External Antennas Wireless Booster Signal Wireless Access Point Easy to Install and Set, High Quality Network Boosts your existing Wi-Fi coverage to deliver fast and reliable wired and wireless connectivity, extend WiFi up to 300Mbps External antennas for better performance, Access Point mode creates a WiFi hotspot using a wired Ethernet connection Ethernet port allows the Extender to function as a wireless adapter to connect wired devices, Compatible with other 802.11n/g/b products Multiple Modes:Router,Repeater,AP,Wireless ISP operation modes,which is suitable for different network demands Note: 1.Plug this router on your wall socket,search for the 'Wireless-N' wifi signal,then click on 'Connect' 2.Open your web browser and type the address ' http://192.168.10.253 ' , then you can login and start to setup. 300Mbps wifi AP/Router  Wireless-N router works well as an ideal solution to access to Wi-Fi and enhance the signal for your study or work 5 optional working modes  1.Wireless Router Mode: Create an instant private wireless network and share Internet to multiple Wi-Fi devices. 2.Repeater Mode: Receives and broadcasts your existing wireless signal to extend wireless range. 3.Access Point Mo",
+    "citations": [
+     {
+      "citation_id": "18914bc47f82473b",
+      "claim": "This review supports the following need: rental travel networking, portable router, access point mode, WISP mode",
+      "quote": "It works great!",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B01JOFIBV6"
+     }
+    ],
+    "attributes": {}
+   }
+  ]
+ },
+ {
+  "case_id": "Q41",
+  "request": "I want the Meshforce M3s whole-home mesh Wi-Fi kit in Midnight Black, specifically the three-pack. Is there one below $95?",
+  "query": {
+   "category": "networking",
+   "budget_usd": 95,
+   "budget_op": "lt",
+   "scenario": "Meshforce kit purchase",
+   "must": [],
+   "preferences": [
+    "Meshforce M3s",
+    "Midnight Black",
+    "mesh Wi-Fi three-pack"
+   ]
+  },
+  "cards": [
+   {
+    "card_id": "ef6f88c4fbd44d46",
+    "title": "Meshforce M3s Mesh WiFi System (Midnight Black), Mesh Router for Wireless Internet Coverage, Replaces WiFi Router and Extender, Covers 6+ Bedrooms and 60+ Devices (3-Pack) (3-Pack)",
+    "category": "networking",
+    "model_or_variant": null,
+    "price_usd": 91.99,
+    "product_text": "Meshforce M3s Mesh WiFi System (Midnight Black), Mesh Router for Wireless Internet Coverage, Replaces WiFi Router and Extender, Covers 6+ Bedrooms and 60+ Devices (3-Pack) (3-Pack) Whole Home Mesh WiFi - Whether you're in the basement, the garden or the living room, you want all your WiFi devices to work smoothly. The M3s mesh WiFi system uses multiple mesh points to deliver a reliable and secure signal to every corner of your home. Fast and Stable Online Experience - M3s supports Gigabit Ethernet ports, maximizes your available internet speeds. You can browse the web, stream, and download anywhere in your home. Easy to Setup - Meshforce M3s is an easy-to-use solution to create a mesh Wi-Fi network in your home. With just a few easy steps, you'll have whole home coverage up and running. Simple Management - You can manage your home network at any time using the My Mesh app, enabling you to check the status of your home network even when you're out. Easy management at your fingertips: Simple but smart app helps you to see connected devices, creates guest WiFi zone, manage your kids' Internet access by device and period. Brand: Meshforce Color: 3-Pack Compatible Devices: Personal Computer Item model number: M3s-B Manufacturer: Meshforce",
+    "citations": [
+     {
+      "citation_id": "212cd42ab4604556",
+      "claim": "This review supports the following need: Meshforce kit purchase, Meshforce M3s, Midnight Black, mesh Wi-Fi three-pack",
+      "quote": "  I added these mesh units and now I get the speed I pay for in every room of my house.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B08V8YDCQ6"
+     },
+     {
+      "citation_id": "ea4a56335a8e49b0",
+      "claim": "This review supports the following need: Meshforce kit purchase, Meshforce M3s, Midnight Black, mesh Wi-Fi three-pack",
+      "quote": "  These mesh units were super easy to set up.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B08V8YDCQ6"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "958d1a7d719b4f7c",
+    "title": "TP-Link Archer T2U 11AC USB WiFi Adapter - Dual Band 2.4G/5G AC600 Wireless Network Card, WiFi Dongle, Mini size, Supports Windows (XP/7/8/8.1/10), Mac OS (10.7~10.14)",
+    "category": "networking",
+    "model_or_variant": null,
+    "price_usd": 28.95,
+    "product_text": "TP-Link Archer T2U 11AC USB WiFi Adapter - Dual Band 2.4G/5G AC600 Wireless Network Card, WiFi Dongle, Mini size, Supports Windows (XP/7/8/8.1/10), Mac OS (10.7~10.14) Dual Band USB WiFi Adapter: 600Mbps Wi-Fi speeds with simultaneous 5GHz (433Mbps) and 2.4GHz (150Mbps) bands; Selectable Dual Band connections for lag-free HD video streaming and gaming MiNi Design: A tiny way to get speedy next generation Wi-Fi connections World's #1 provider of consumer Wifi for 7 consecutive years - According to IDC Q2 2018 Report; Industry Leading Support: 2-YEAR WARRANTY AND FREE 24/7 TECHNICAL SUPPORT Hotspot: Easily establish a high speed Wi-Fi hotspot with just a few clicks Compatibility: Windows (XP/7/8/8.1/10) and Mac OS (10.7 to 10.14) Maximum wireless transmission rates are the physical rates derived from IEEE Standard 802.11 specifications. Range and coverage specifications are based upon test results under normal usage conditions. Actual wireless transmission rate and wireless coverage are not guaranteed, and will vary as a result of 1) environmental factors, including building materials, physical objects and obstacles, 2) network conditions, including local interference, volume and density of traffic, product location, network complexity, and network overhead and 3) client limitation",
+    "citations": [
+     {
+      "citation_id": "ba2935ea99a440d2",
+      "claim": "This review supports the following need: Meshforce kit purchase, Meshforce M3s, Midnight Black, mesh Wi-Fi three-pack",
+      "quote": "4 GHz bands for the latest standard and backward compatibility to existing Wi-Fi network.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B00TLEXZ8K"
+     },
+     {
+      "citation_id": "98e2627e89d84056",
+      "claim": "This review supports the following need: Meshforce kit purchase, Meshforce M3s, Midnight Black, mesh Wi-Fi three-pack",
+      "quote": "4GHz 150Mbps Wi-Fi for average use such as web surfing.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B00TLEXZ8K"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "951317489e5a461e",
+    "title": "WAVLINK AC600 Outdoor Weatherproof Wi-Fi Range Extender-Dual Band 2.4 & 5GHz Long Range Wireless Internet Signal Extender Booster&Router/AP/Repeater/WISP Mode with POE,No WiFi Dead Zones for Home",
+    "category": "networking",
+    "model_or_variant": null,
+    "price_usd": 69.99,
+    "product_text": "WAVLINK AC600 Outdoor Weatherproof Wi-Fi Range Extender-Dual Band 2.4 & 5GHz Long Range Wireless Internet Signal Extender Booster&Router/AP/Repeater/WISP Mode with POE,No WiFi Dead Zones for Home ✅【Withstand Harsh Outdoor Climates】- IP65-rated weatherproof housing that ensures continued operation in harsh outdoor environments or in climates of extreme cold, heat or continuous moisture; Robust weatherproof case withstands harsh outdoor conditions; Withstanding broad ranges of humidity and temperature (-30°C~70°C) (-22°F~158°F); 15KV ESD, 4KV lightning protection, ensure stable connection in harsh outdoor conditions ✅【Dual Band Outdoor Wi-Fi Extender】- This WiFi Signal Booster comes with next generation 802.11AC Wi-Fi technology, dual band external antennas provides up to 2.4GHz 150Mbps and 5GHz 433Mbps. Resolve the problem with a weak signal in an excellent manner, help to boost WiFi signal strength.The WAN port support 100Mbps. ✅【Multi Operation Modes】- The Outdoor Wi-Fi Access Point has integrated Power over Ethernet (PoE) support, allowing it to be installed in areas where power outlets are not readily available by combing your power and network data connection into a single RJ-45 cable. It supports wireless Repeater, Router, and Access Point (AP) mode.You can switch between th",
+    "citations": [
+     {
+      "citation_id": "78b153dc75d344c9",
+      "claim": "This review supports the following need: Meshforce kit purchase, Meshforce M3s, Midnight Black, mesh Wi-Fi three-pack",
+      "quote": " I will say I walked all around my block & still received Wi-Fi, though speeds were fairly slow, it just shows the reach is crazy long.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B07V7MBFJ8"
+     }
+    ],
+    "attributes": {}
+   }
+  ]
+ },
+ {
+  "case_id": "Q44",
+  "request": "There's no outlet by my back gate. Can you find a battery-powered outdoor Wi-Fi security camera with night vision for $50 or less?",
+  "query": {
+   "category": "cameras",
+   "budget_usd": 50,
+   "budget_op": "lte",
+   "scenario": "outdoor gate monitoring",
+   "must": [],
+   "preferences": [
+    "battery powered",
+    "outdoor Wi-Fi camera",
+    "night vision"
+   ]
+  },
+  "cards": [
+   {
+    "card_id": "45adcfcf9082462c",
+    "title": "ZUMIMALL Outdoor Security Cameras, 2K FHD Battery Powered Wireless Indoor Surveillance Camera with Siren, Night Vision, PIR Motion Detection, Free Cloud Storage, IP66 Waterproof, 2.4G WiFi (No 5G)",
+    "category": "cameras",
+    "model_or_variant": null,
+    "price_usd": 42.47,
+    "product_text": "ZUMIMALL Outdoor Security Cameras, 2K FHD Battery Powered Wireless Indoor Surveillance Camera with Siren, Night Vision, PIR Motion Detection, Free Cloud Storage, IP66 Waterproof, 2.4G WiFi (No 5G) [2023 Updated 2K FHD Camera] Applying 2K 3MP lens, this wireless security camera has 4 times higher clarity than other 1080P outdoor cameras. Advanced infrared lights enable you to view stunning vision even at night. [AI Detection & Customized Areas] This outdoor security sends instant alerts to app when motion is detected. Support free AI detection to recognize person/pet/vehicle/packages. Also support customizing detection areas you want to receive notifications from. Siren can be activated automatically or manually to scare away intruders in 1 second! [No Wire, No Frequent Charge] With high-capacity battery, ZUMIMALL F5B security camera can standby 2-4 months after one full charge. Can be mounted everywhere without the restriction of power cord.(Note: Not support 24/7 recording.) [Free Cloud Storage & Live View] The camera supports lifetime 7-day cloud loop recording for 6s with no subscription.(The longest among the market) Also support max 128GB Micro SD card(Not included). You can know what happens around your house anytime through live stream. The security camera can be shared to",
+    "citations": [
+     {
+      "citation_id": "62b661c8825a44b7",
+      "claim": "This review supports the following need: outdoor gate monitoring, battery powered, outdoor Wi-Fi camera, night vision",
+      "quote": " The night vision is good.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B07PM2NBGT"
+     },
+     {
+      "citation_id": "c6cfb90bc9f0444b",
+      "claim": "This review supports the following need: outdoor gate monitoring, battery powered, outdoor Wi-Fi camera, night vision",
+      "quote": "<br />After a long search, I found this camera, equipped with night vision and advanced PIR motion detection are great advantage,<br />Two-Way Talk Speaker MIC is really helpful in case it is used as a baby monitor<br /> It comes up with IP65 Weatherproof Certified, so rain or shine I can leave it outdoor.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B07PM2NBGT"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "f117e1f53d8b439a",
+    "title": "SV3C WiFi Camera Outdoor, 1080P ONVIF Conformance Two-Way Audio Security Camera, Motion Detection IP Cameras, Night Vision Surveillance Alarm Cam for Indoor Outdoor, Support Max 128GB SD Card Record",
+    "category": "cameras",
+    "model_or_variant": null,
+    "price_usd": 41.99,
+    "product_text": "SV3C WiFi Camera Outdoor, 1080P ONVIF Conformance Two-Way Audio Security Camera, Motion Detection IP Cameras, Night Vision Surveillance Alarm Cam for Indoor Outdoor, Support Max 128GB SD Card Record 【Two-way Audio & HiP2P PC Software】: This 1080P outdoor security camera was updated with Microphone and Speaker, supports two-way audio. This outdoor camera allows you to communicate with people in the monitoring area when you’re away or busy. You also can connect and view this 1080P WiFi IP camera on SV3C HiP2P PC software. This 1080P wifi camera DOESN'T SUPPORT COLOR night vision! 【Motion Detection & Storage】: SV3C outdoor wifi camera will alert you through phone app or send one snapshot to email when motion is detected. Also, the wifi security camera supports multiple storage methods: FTP Storage, Micro SD Card(not included in the camera) Storage Up To 128GB, Local Disk and NVR. The SD card slot is on the IP camera body, remove the black cover, you will see the speaker and the card slot, see the left picture. 【Solid Structure & Waterproof】: The 1080P WiFi IP camera with sturdy metal housing, the waterproof level is up to ip66, which means the outdoor security camera is strong enough to withstand rough weather and Vandal Resistant, even in the storm and snowy weather. The direction ",
+    "citations": [
+     {
+      "citation_id": "1991e092e7b5495d",
+      "claim": "This review supports the following need: outdoor gate monitoring, battery powered, outdoor Wi-Fi camera, night vision",
+      "quote": "  In the past I generally didn't reccomend wireless systems because the technology just wasn't perfected yet, but these wifi cameras changed all that.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B07789DM4R"
+     },
+     {
+      "citation_id": "c8dafbae4a584d06",
+      "claim": "This review supports the following need: outdoor gate monitoring, battery powered, outdoor Wi-Fi camera, night vision",
+      "quote": "  Plus it has night vision!!!!",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B07789DM4R"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "4329236245e64e63",
+    "title": "6W Solar Panel for Outdoor Security Camera,Compatible with Rechargeable Battery Powered Surveillance Camera, Micro USB Solar Panel for Wyze cam Outdoor,Adjustable Mounting Bracket (1 Pack)",
+    "category": "cameras",
+    "model_or_variant": null,
+    "price_usd": 22.99,
+    "product_text": "6W Solar Panel for Outdoor Security Camera,Compatible with Rechargeable Battery Powered Surveillance Camera, Micro USB Solar Panel for Wyze cam Outdoor,Adjustable Mounting Bracket (1 Pack) 【Compatible Micro Port Camera】: This 6W solar panel is best compatible with wyze camera outdoor and is specially designed for wireless cameras for home security with micro ports and wireless doorbell camera ,also suit for other 5V rechargeable battery powered security cameras with micro USB interface. But pay attention to waterproof protection at the interface. note：this solar panel cannot be used with Arlo Pro 2 series cameras 【Continuous Solar Supply】:The micro usb Solar panel is equipped with 6W power output, which provides continuous solar energy for your rechargeable security camera during the day. This solar panel is time-saving and high-efficient,No need to spend effort charging the wireless camera frequently. It can provide continuous solar energy for your outdoor battery camera during the day, charging the battery which can work normally at night. 【360°Adjustable Bracket & 3M Power Cable】: 360°Adjustable mounting bracket gives you the freedom to position the solar panel to any angle and maximize the sun exposure. 3M power cable offers you flexibility when charging your camera indoor or",
+    "citations": [
+     {
+      "citation_id": "72df9817ee244d92",
+      "claim": "This review supports the following need: outdoor gate monitoring, battery powered, outdoor Wi-Fi camera, night vision",
+      "quote": "I’m running a few Wyze cam outdoor V2 cameras.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B0B97BV6W6"
+     }
+    ],
+    "attributes": {}
+   }
+  ]
+ },
+ {
+  "case_id": "Q47",
+  "request": "Can you locate the certified-refurbished Nikon D3200 bundle that includes both the 18–55 mm and 55–200 mm lenses for under $510?",
+  "query": {
+   "category": "cameras",
+   "budget_usd": 510,
+   "budget_op": "lt",
+   "scenario": "two-lens DSLR kit purchase",
+   "must": [],
+   "preferences": [
+    "Nikon D3200",
+    "certified refurbished",
+    "18–55 mm and 55–200 mm lenses"
+   ]
+  },
+  "cards": [
+   {
+    "card_id": "e5833fe4d1fc4ca7",
+    "title": "LaView 4MP 2K Cameras for Home Security Indoor,Baby Cam Starlight Sensor Color Night Vision,WiFi Camera for Baby/Elder/Pet/Dog with Phone app,US Cloud Service,Works with Alexa,iOS&Android&Web Access",
+    "category": "cameras",
+    "model_or_variant": null,
+    "price_usd": 69.99,
+    "product_text": "LaView 4MP 2K Cameras for Home Security Indoor,Baby Cam Starlight Sensor Color Night Vision,WiFi Camera for Baby/Elder/Pet/Dog with Phone app,US Cloud Service,Works with Alexa,iOS&Android&Web Access Ultra 4MP 2K Resolution & Starlight Color Night Vision:The security camera can support 2K HD(2304X1296P) and 12×digital zoom，much clearer than 1080P, The Built-In Powerful Starlight Sensor Which Can Provide A Full-Color Night View, 40X Darker Than Traditional Video Cameras And The New F/1.4 Aperture Captures 2.5X More Light, Enabling You With A High-Quality View Even At Night Don't worry about the sudden light on and startle your sleeping baby. Stay Connected to your home with phone and PC: Download LaView app from Google Store and APP Store and view 24/7 live stream on your mobile phone anytime, anywhere. Live stream access through web browser for your camera. 9 live feeds maximum simultaneously on one page. 24/7 Real-Time Motion Alert & & Two-way audio: The baby camera supports motion detection and push alert to monitor your baby/pet/elder. When your baby is climbing out of the cribs or your pet is scratching the sofa, LaView baby camera monitor will send alert message on your phone to let you know. Listen and talk to family or children with built-in noise-cancellation mic and speak",
+    "citations": [
+     {
+      "citation_id": "4ffb59959f004eec",
+      "claim": "This review supports the following need: two-lens DSLR kit purchase, Nikon D3200, certified refurbished, 18–55 mm and 55–200 mm lenses",
+      "quote": "These cameras are bussin!",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B08735GJ82"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "862b974146664fe4",
+    "title": "Nikon Coolpix L330 Digital Camera (Black)",
+    "category": "cameras",
+    "model_or_variant": null,
+    "price_usd": 169.99,
+    "product_text": "Nikon Coolpix L330 Digital Camera (Black) NIKKOR lens with 26x optical zoom; 4.0-104.0 mm (35mm [135] format equivalent: 22.5-585 mm), f/3.1-5.9 Digital zoom magnification Up to 4x (35mm [135] format equivalent: Approx. 2340 mm) Storage media \tSD/SDHC/SDXC memory cards Includes Four LR6/L40 (AA-size) alkaline batteries, UC-E16 USB Cable, Camera Strap, LC-CP25 Lens Cap (with cord), ViewNX 2 CD Power sources AA-size batteries 26X Zoom 35MM. Full HD 720PNote: This camera is powered by AA batteries readily available almost anywhere. Brand: Nikon Color: Black Form Factor: Compact Model Name: Nikon Coolpix L330",
+    "citations": [
+     {
+      "citation_id": "c12053af7ec54f9c",
+      "claim": "This review supports the following need: two-lens DSLR kit purchase, Nikon D3200, certified refurbished, 18–55 mm and 55–200 mm lenses",
+      "quote": " Next time, I will step up another $200 to satisfy my lenticular desire.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B00HQDBLDO"
+     },
+     {
+      "citation_id": "dbe396ad33bb411b",
+      "claim": "This review supports the following need: two-lens DSLR kit purchase, Nikon D3200, certified refurbished, 18–55 mm and 55–200 mm lenses",
+      "quote": "This camera is a million times better than the one with the lens that has to come out and go back in every time you turn it on and off.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B00HQDBLDO"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "36f292020b9948b4",
+    "title": "Nikon D3200 24.2 MP CMOS Digital SLR Camera with 18-55mm and 55-200mm VR DX NIKKOR Dual Zoom Lens Bundle (Certified Refurbished)",
+    "category": "cameras",
+    "model_or_variant": null,
+    "price_usd": 499.0,
+    "product_text": "Nikon D3200 24.2 MP CMOS Digital SLR Camera with 18-55mm and 55-200mm VR DX NIKKOR Dual Zoom Lens Bundle (Certified Refurbished) Item Package Quantity - 1 Product Type - CAMERA DIGITAL Still Resolution - 24.2 Mega Pixels Special Feature - Expandable This pre-owned or refurbished product has been professionally inspected and tested to work and look like new. How a product becomes part of Amazon Renewed, your destination for pre-owned, refurbished products: A customer buys a new product and returns it or trades it in for a newer or different model. That product is inspected and tested to work and look like new by Amazon-qualified suppliers. Then, the product is sold as an Amazon Renewed product on Amazon. If not satisfied with the purchase, renewed products are eligible for replacement or refund under the Amazon Renewed Guarantee. Brand: Nikon Color: Black Form Factor: DSLR Model Name: D3200",
+    "citations": [
+     {
+      "citation_id": "5a7b20cea7ce4a0a",
+      "claim": "This review supports the following need: two-lens DSLR kit purchase, Nikon D3200, certified refurbished, 18–55 mm and 55–200 mm lenses",
+      "quote": " The D3200 kit comes with a 18-55MM VR DX lens but no lens hood, so I elected to buy the Nikon HB-45 Replacement Lens Hood for 18-55mm VR Lens.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B007VGGFZU"
+     },
+     {
+      "citation_id": "5cfd50364be945ea",
+      "claim": "This review supports the following need: two-lens DSLR kit purchase, Nikon D3200, certified refurbished, 18–55 mm and 55–200 mm lenses",
+      "quote": "  You would be wiser to buy the camera body and then choose the lenses.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B007VGGHW6"
+     }
+    ],
+    "attributes": {}
+   },
+   {
+    "card_id": "406b75d9b6734db8",
+    "title": "Canon EOS Rebel SL1 Digital SLR with EF-S 18-55mm is STM Lens (White)",
+    "category": "cameras",
+    "model_or_variant": null,
+    "price_usd": 325.99,
+    "product_text": "Canon EOS Rebel SL1 Digital SLR with EF-S 18-55mm is STM Lens (White) 18 MP APS-C CMOS sensor 4 FPS continuous shooting 9 point AF system, center AF point is cross-type ISO 100-12800 (expandable to 25600) 1080 (30, 25, 24 fps) and 720 (60, 50 fps) HD video (29min limit, H.264 format) 3\" touch panel LCD screen with 1,040,000 dots Movie Servo AF for continuous focus tracking of moving subjects Special scene modes for shooting kids, food, by candlelight, and creative filters GPS compatible with the GP-E2 (sold separately) The EOS Rebel SL1 DSLR Camera from Canon is a lightweight APS-C format digital SLR camera with an 18MP CMOS sensor and the DIGIC 5 image processor. It provides sharp details, accurate colors and low-noise imaging in compact form factor with an easy to use interface. A 9-point autofocus system provides fast focusing when shooting with the viewfinder and Hybrid CMOS AF II increases autofocus speed and accuracy when shooting in Live View. The Rebel SL1 can continuously shoot up to 4 fps, and its wide ISO range of 100-12800 (expandable to 25600) allows for confident shooting in bright and low light situations. Brand: Canon Color: White Form Factor: Compact SLR Model Name: SL1",
+    "citations": [
+     {
+      "citation_id": "79ceb01db0a14b45",
+      "claim": "This review supports the following need: two-lens DSLR kit purchase, Nikon D3200, certified refurbished, 18–55 mm and 55–200 mm lenses",
+      "quote": " I came from a Nikon D3200 and felt unsatisfied.",
+      "claim_scope": "parent_product_only",
+      "displayed_variant": null,
+      "cited_variant": "B00K893ZVE"
+     }
+    ],
+    "attributes": {}
+   }
+  ]
+ }
+]

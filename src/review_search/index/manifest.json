@@ -1,0 +1,12 @@
+{
+  "release": "217eb2412793da59aba68d8a0e4a7dbd9c1fd845495daf03127b4cd8c2c05775",
+  "evidence": "fec87b211824600e3b9061adde728efb2c57f2f61995e5a8c695d48187d6ae33",
+  "model_manifest": "910fc192af0990f384aa9a797d887aed0769d2cb3b59615a5e07dea57b9c31a4",
+  "index_code": "6675fa1b1a75caa894c513c9196704e9a57652dc601ef1f16eda0cbb72186cc3",
+  "encoder_code": "53cdfdc58d2c2de4b2b095b8abc27a99c8f7a80e0092b9dee9ba144e95d4057f",
+  "shape": [
+    112990,
+    384
+  ],
+  "vectors": "4d2c7a47b6e82ce4c5f8c2950ed9f0c0061fd65b405ec6993b5bf890d8a1628e"
+}

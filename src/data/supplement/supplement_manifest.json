@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0",
+  "supplement_id": "a-supplement-20261209-v3",
+  "base_release_id": "a-electronics-20261209-v2",
+  "base_catalog_manifest_sha256": "3115cb0efd50e9cbb1bd054e9cfa54c1bf27075823441054e5cf9e2669945087",
+  "category_mapping_version": "electronics-v2",
+  "created_at": "2026-12-10T02:38:07.573065+00:00",
+  "files": [
+    {
+      "path": "audit/budget_cases.json",
+      "sha256": "4d4d1abf3836b0b54fd71b8d1bdc86cffed2edc62c1f924da254679d93a4760f",
+      "bytes": 346877
+    },
+    {
+      "path": "audit/category_changes.json",
+      "sha256": "39f75e180476f260363caa91dff96faa124f2c5f11480b45e621fb6aec99f12a",
+      "bytes": 9197
+    },
+    {
+      "path": "audit/classification_review.json",
+      "sha256": "8a35f29a7c748aeb9a1f39e04a505a57a162d72529524c532830c5395a0a7484",
+      "bytes": 3099465
+    },
+    {
+      "path": "audit/demo_acceptance.json",
+      "sha256": "44fbf441214808c4187d3fbb8f40411897847a5fce5b827b085baebcd19205fc",
+      "bytes": 325
+    },
+    {
+      "path": "audit/demo_gaps.json",
+      "sha256": "ab338f906afbda28d2b7faf0a0134685dd6edc4e18232ac72453c5bde5402717",
+      "bytes": 474
+    },
+    {
+      "path": "audit/demo_items.json",
+      "sha256": "86ba78862b6432ad2b962b561ad03520a7d976d4cd89f072f57dfaa9aa9b7fa3",
+      "bytes": 10486
+    },
+    {
+      "path": "audit/execution.json",
+      "sha256": "1c17466c7f9f9bb79303e92ec335e6e8c39b78459af8e9fa04352d49dd5199bc",
+      "bytes": 467
+    },
+    {
+      "path": "audit/external_checks.json",
+      "sha256": "d4388722b97273d87d5b1c1c37f078791b39f24523caafd3cac26a35dc445c0b",
+      "bytes": 10398
+    },
+    {
+      "path": "audit/input_check.json",
+      "sha256": "80934144469fff175839e146da4fce0b76d2fbcd7c13d4ff1e8a67ead3ba16de",
+      "bytes": 1655
+    },
+    {
+      "path": "audit/integration_cases.json",
+      "sha256": "89c8c40f3e9b66d45c138dd2223e9bf15f4280f9ce875fd9ed1a3f1be6a74c5b",
+      "bytes": 8822
+    },
+    {
+      "path": "audit/joint_coverage.csv",
+      "sha256": "60985c24ead323142f959ed20af65fe754bd2909ca9e551b65981ba7b15d45b2",
+      "bytes": 815
+    },
+    {
+      "path": "audit/model_resolution.json",
+      "sha256": "6f3da2774ce2ad531851b0634520463f8a29934f97b69bd201aaa402e365eba3",
+      "bytes": 13583
+    },
+    {
+      "path": "audit/product_audit.json",
+      "sha256": "69afb31f22b56a23270b54496f4ecd0d17c2cb8e690cd3d96462ed5fb6dbe283",
+      "bytes": 10821018
+    },
+    {
+      "path": "audit/status_mapping.json",
+      "sha256": "460aeb01c5bb861842089e6464e743e57e9844d16a2e014e3e5394b5f6c48f5c",
+      "bytes": 1870
+    },
+    {
+      "path": "audit/verification_status.json",
+      "sha256": "83a090c8d96b8985c920bb605e66c4c8540d408d3010426b113c66a4f3bd258a",
+      "bytes": 13296756
+    },
+    {
+      "path": "code/data_pipeline/__init__.py",
+      "sha256": "d584b8adc0a4cc032f219be16815dcc519356a1b2efc7672a0ded629cc70d837",
+      "bytes": 158
+    },
+    {
+      "path": "code/data_pipeline/build.py",
+      "sha256": "1d41e87feed393f56d89ce092a1f0d52033c412c456aa2b05e851e2d7d89e0fe",
+      "bytes": 15611
+    },
+    {
+      "path": "code/data_pipeline/supplement.py",
+      "sha256": "dca1dd65836a74e1fa81d0fa9929411c2bfed48c55995307b630c58a8a1bc75a",
+      "bytes": 19530
+    },
+    {
+      "path": "code/data_pipeline/taxonomy.py",
+      "sha256": "9eafd43280518783626946902f88407542c110f15ba7d1b312ea4c38cb279400",
+      "bytes": 2578
+    },
+    {
+      "path": "code/data_pipeline/transform.py",
+      "sha256": "fb8750f190d05f82bb5f8cd15b3acd660f99a43598e9def694551fb5bd75aa72",
+      "bytes": 10593
+    },
+    {
+      "path": "code/data_pipeline/validate_supplement.py",
+      "sha256": "bcd8e34f1e3f5cc1ebda2556c33a4f66d0494c0fdb47530ead1595d838c416bb",
+      "bytes": 5467
+    },
+    {
+      "path": "code/tests/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "code/tests/test_supplement.py",
+      "sha256": "72baf28ebf4a162aa082a4152ac0ea49775974b86da88abb55bbf5ed2cdbbbe5",
+      "bytes": 1209
+    },
+    {
+      "path": "说明.md",
+      "sha256": "db388ff78b02a84f053de4659c3da8e9e87274cf1bee3cf88b15e91a049c87b3",
+      "bytes": 2554
+    }
+  ],
+  "validation_status": "awaiting_independent_validation",
+  "unfinished": [
+    "B_and_C_receipts"
+  ],
+  "limitations": [
+    "Unknown price observation dates remain null",
+    "Price scope is parent_product, not live or child-specific",
+    "New image checks are source attribution, not visual inspection"
+  ]
+}

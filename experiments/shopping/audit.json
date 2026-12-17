@@ -1,0 +1,30 @@
+{
+  "unique_labels": 227,
+  "prior_overlap": 99,
+  "qualified_agree": 95,
+  "prior_rankings_matched": 96,
+  "scenario_count": 24,
+  "exact_count": 16,
+  "empty_count": 8,
+  "ties_hit_range": [
+    5,
+    10
+  ],
+  "ties_mean_qhit3": 0.28833333333333333,
+  "ranking_calls": 576,
+  "hashes": {
+    "coverage.csv": "7c8be2440333c246d73b54a943673bbd5294378703fcf0c5ed75e22db95ce58b",
+    "labels.csv": "fe9bf12a6f6f51479ce1b52a189eff86079f1233c65cac15bedaff8e8258e5ad",
+    "label_check.csv": "e16d0009dcb5c060df83863c428cdabcf9a1de97b8e11569f6736fff9275207d",
+    "main.csv": "131cf216587b467a0c9e31b8fd1af71dc67e9d01eac3f7db4e94dcbf0fb50a07",
+    "masked_pool.json": "22b0404acd66bd13a5c864aedcda44673777e2abb7d36ed97bba05ea003438c0",
+    "paired.csv": "d1acf9fce3b47b680b8c33a35560d6b05436d4a14dcb9e41517a08fdb50d0e1b",
+    "per_request.csv": "6548e5df8211d31eddd65212ed2c6d3d50cfd6248bd1f8864c4fc74e3a13dcf8",
+    "protocol.json": "dc309413c85c9703302fd5ab0967112a538d401ef73c0f4dd5da01913cf0079f",
+    "rankings.csv": "3f993b4f25e95d3ec32fae5022ff9f56e961d17a87e2f088be08b26645128131",
+    "reference_check.csv": "813bcc99c885e4e75a590bfcc2f302e221ddfb7ff8e35b302f6fc74ea6bcdded",
+    "replay.json": "6272cc47e165719b0a84954657b82a9dad451a3b8b61afbc0f11a249de95d65d",
+    "ties.csv": "43ba365911e64cf91c7dbf0db218a419fc31152cd07f99b8ca1c964dce361b6e",
+    "timing.csv": "e8797cafc2bf111788a2fe67200dbfbe6da86767f104397e2d3590e6ce6b03a5"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "synthetic": false,
+  "applicable_users": 926,
+  "metrics": [
+    {
+      "method": "anonymous",
+      "episodes": 953,
+      "unique_users": 926,
+      "aggregation": "user_macro_over_category_episodes",
+      "recall_at_10": 0.24967002639788818,
+      "ndcg_at_10": 0.13704893306684998,
+      "episode_mean_recall_at_10": 0.2521860790486184,
+      "episode_mean_ndcg_at_10": 0.1394300083864879
+    },
+    {
+      "method": "correct",
+      "episodes": 953,
+      "unique_users": 926,
+      "aggregation": "user_macro_over_category_episodes",
+      "recall_at_10": 0.10943124550035997,
+      "ndcg_at_10": 0.05025551618548985,
+      "episode_mean_recall_at_10": 0.11227701993704092,
+      "episode_mean_ndcg_at_10": 0.05137477153933805
+    },
+    {
+      "method": "mismatched",
+      "episodes": 953,
+      "unique_users": 926,
+      "aggregation": "user_macro_over_category_episodes",
+      "recall_at_10": 0.10907127429805616,
+      "ndcg_at_10": 0.04665027961040673,
+      "episode_mean_recall_at_10": 0.11017838405036726,
+      "episode_mean_ndcg_at_10": 0.046819073593540345
+    }
+  ],
+  "excluded_episodes_no_donor": 1000,
+  "note": "Deranged within target category and five-interaction history bins; original user targets and pool retained."
+}

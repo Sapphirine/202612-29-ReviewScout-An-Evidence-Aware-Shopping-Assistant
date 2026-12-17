@@ -1,0 +1,10 @@
+{
+  "changes": [
+    "Restored original review retrieval and made modes cumulative before final smoke run.",
+    "First full run exposed sigmoid compression of negative uncalibrated reranker logits. Replaced score-scale mixing with the already specified .85/.15 rank-based relevance fusion; no weight search.",
+    "Pre-fix query results retained for audit; no human relevance labels or blind-task results used.",
+    "C module repeat-import fixed; legacy UI tests run with mock placeholder and hard HTTP guard."
+  ],
+  "pre_fix_results": "development_before_scale_fix/",
+  "all_query_results_development_only": true
+}

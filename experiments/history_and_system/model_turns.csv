@@ -1,0 +1,49 @@
+﻿case,turn,category,text,model,preserved,budget,expected_status,status,passed,ids
+Q04,1,headphones,Can you locate the black JBL E30 wired on-ear headphones for $25 or less? The E30 and the black finish are both required.,JBL E30,1,25,ok,ok,1,B00N315ZLM
+Q04,2,headphones,Make it under $1,JBL E30,1,1.0,no_matches,no_matches,1,
+Q04,3,headphones,Make it under $2000,JBL E30,1,2000.0,ok,ok,1,B00N315ZLM
+Q05,1,headphones,Find the blue JVC HASR185A fold-flat on-ear headphones with a microphone. My limit is under $18.,HASR185A,1,18,ok,ok,1,B07DD79G31
+Q05,2,headphones,Make it under $1,HASR185A,1,1.0,no_matches,no_matches,1,
+Q05,3,headphones,Make it under $2000,HASR185A,1,2000.0,ok,ok,1,B07DD79G31
+Q10,1,earbuds,"I'm after the black KZ ZS10 Pro in-ear monitors, 2-pin detachable cable, no mic version. Can you find them below $50?",KZ ZS10 Pro,1,50,ok,ok,1,B07QKX28XR|B08S7D289N
+Q10,2,earbuds,Make it under $1,KZ ZS10 Pro,1,1.0,no_matches,no_matches,1,
+Q10,3,earbuds,Make it under $2000,KZ ZS10 Pro,1,2000.0,ok,ok,1,B07QKX28XR|B08S7D289N
+Q11,1,earbuds,"Please find Samsung Galaxy Buds Pro in Phantom Black, international version, with the wireless charging case included. Up to $140 is fine.",Galaxy Buds Pro,1,140,ok,ok,1,B0913F9PD5|B092MP13M6
+Q11,2,earbuds,Make it under $1,Galaxy Buds Pro,1,1.0,no_matches,no_matches,1,
+Q11,3,earbuds,Make it under $2000,Galaxy Buds Pro,1,2000.0,ok,ok,1,B0913F9PD5|B092MP13M6
+Q16,1,keyboard,I need the silver Keluowan full-size wireless keyboard with the 2.4 GHz USB receiver connection and numeric keypad. Can you keep it under $17?,Keluowan,1,17,ok,ok,1,B09KXMCQJW
+Q16,2,keyboard,Make it under $1,Keluowan,1,1.0,no_matches,no_matches,1,
+Q16,3,keyboard,Make it under $2000,Keluowan,1,2000.0,ok,ok,1,B09KXMCQJW
+Q17,1,keyboard,"Please find the SolidTek KBIN87KB mini keyboard with a touchpad, silicone construction, and an IP68 rating. I can pay at most $75.",KBIN87KB,1,75,ok,ok,1,B009KZJ27S
+Q17,2,keyboard,Make it under $1,KBIN87KB,1,1.0,no_matches,no_matches,1,
+Q17,3,keyboard,Make it under $2000,KBIN87KB,1,2000.0,ok,ok,1,B009KZJ27S
+Q22,1,monitors,"Find a renewed LG 38BN95C-W, the 38-inch curved ultrawide with Thunderbolt 3. I've capped the purchase at $950.",38BN95C-W,1,950,ok,ok,1,B08WTKY535
+Q22,2,monitors,Make it under $1,38BN95C-W,1,1.0,no_matches,no_matches,1,
+Q22,3,monitors,Make it under $2000,38BN95C-W,1,2000.0,ok,ok,1,B08WTKY535
+Q23,1,monitors,Can you find the BenQ PD3205U 32-inch 4K monitor with 65 W USB-C for under $700? I need that model for my desk.,PD3205U,1,700,ok,ok,1,B0BKTFD71R
+Q23,2,monitors,Make it under $1,PD3205U,1,1.0,no_matches,no_matches,1,
+Q23,3,monitors,Make it under $2000,PD3205U,1,2000.0,ok,ok,1,B0BKTFD71R
+Q28,1,speakers,"I want the black Dayton Audio SAT-BK two-way satellite speaker pair, with the 3-3/4-inch size listed. Look below $80.",SAT-BK,1,80,ok,ok,1,B000I7VWKC
+Q28,2,speakers,Make it under $1,SAT-BK,1,1.0,no_matches,no_matches,1,
+Q28,3,speakers,Make it under $2000,SAT-BK,1,2000.0,ok,ok,1,B000I7VWKC
+Q29,1,speakers,Find the white Pyle PDWR35WT waterproof 3.5-inch indoor/outdoor speaker pair. I'd spend at most $40.,PDWR35WT,1,40,ok,ok,1,B0C1QWKBT5
+Q29,2,speakers,Make it under $1,PDWR35WT,1,1.0,no_matches,no_matches,1,
+Q29,3,speakers,Make it under $2000,PDWR35WT,1,2000.0,ok,ok,1,B0C1QWKBT5
+Q34,1,storage,"Can you find WD My Passport for Mac model WDBP6A0040BBK-WESE, the 4 TB portable hard drive with USB-C and USB-A? My limit is under $205.",WDBP6A0040BBK-WESE,1,205,ok,ok,1,B0792GRZ2D
+Q34,2,storage,Make it under $1,WDBP6A0040BBK-WESE,1,1.0,no_matches,no_matches,1,
+Q34,3,storage,Make it under $2000,WDBP6A0040BBK-WESE,1,2000.0,ok,ok,1,B0792GRZ2D
+Q35,1,storage,My spare laptop takes a short M.2 SATA drive. Please find the Gamerking 256 GB M.2 2242 SATA SSD for no more than $35.,Gamerking,1,35,ok,ok,1,B0C2H3ZP4V
+Q35,2,storage,Make it under $1,Gamerking,1,1.0,no_matches,no_matches,1,
+Q35,3,storage,Make it under $2000,Gamerking,1,2000.0,ok,ok,1,B0C2H3ZP4V
+Q40,1,networking,I'm replacing a NETGEAR C3000-100NAS. Find that N300 Wi-Fi DOCSIS 3.0 cable modem router for no more than $145.,C3000-100NAS,1,145,ok,ok,1,B00IF0JAIU
+Q40,2,networking,Make it under $1,C3000-100NAS,1,1.0,no_matches,no_matches,1,
+Q40,3,networking,Make it under $2000,C3000-100NAS,1,2000.0,ok,ok,1,B00IF0JAIU
+Q41,1,networking,"I want the Meshforce M3s whole-home mesh Wi-Fi kit in Midnight Black, specifically the three-pack. Is there one below $95?",Meshforce M3s,1,95,ok,ok,1,B09BKX5YTW
+Q41,2,networking,Make it under $1,Meshforce M3s,1,1.0,no_matches,no_matches,1,
+Q41,3,networking,Make it under $2000,Meshforce M3s,1,2000.0,ok,ok,1,B09BKX5YTW
+Q46,1,cameras,"Find a Canon PowerShot D10 waterproof digital camera, the 12.1 MP model with 3x optical zoom. I'm willing to spend up to $150.",PowerShot D10,1,150,ok,ok,1,B001SER460
+Q46,2,cameras,Make it under $1,PowerShot D10,1,1.0,no_matches,no_matches,1,
+Q46,3,cameras,Make it under $2000,PowerShot D10,1,2000.0,ok,ok,1,B001SER460
+Q47,1,cameras,Can you locate the certified-refurbished Nikon D3200 bundle that includes both the 18–55 mm and 55–200 mm lenses for under $510?,Nikon D3200,1,510,ok,ok,1,B00PHRVHZS
+Q47,2,cameras,Make it under $1,Nikon D3200,1,1.0,no_matches,no_matches,1,
+Q47,3,cameras,Make it under $2000,Nikon D3200,1,2000.0,ok,ok,1,B00PHRVHZS

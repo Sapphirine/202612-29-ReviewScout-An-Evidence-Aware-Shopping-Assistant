@@ -1,0 +1,20 @@
+{
+  "required_conditions": [
+    "valid_price",
+    "confirmed_variant",
+    "confirmed_variant_evidence",
+    "price_scope_clear",
+    "image_verified",
+    "link_confirmed"
+  ],
+  "missing_condition_counts": {
+    "valid_price": 10388,
+    "confirmed_variant": 18318,
+    "confirmed_variant_evidence": 18318,
+    "price_scope_clear": 10388,
+    "image_verified": 18318,
+    "link_confirmed": 18318
+  },
+  "overlapping_counts": true,
+  "demo_ready": 11
+}

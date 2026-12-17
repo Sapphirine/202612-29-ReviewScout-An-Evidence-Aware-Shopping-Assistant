@@ -1,0 +1,63 @@
+{
+  "checked_on": "2026-12-08",
+  "method": "Compare pinned source model/color, observed review child ASIN, Amazon product-page model/title, and browser-rendered metadata MAIN image. Web pages may be cached; no live stock or price claim.",
+  "verified_variants": {
+    "B0BBDQRTWY": {
+      "detail_asin": "B017M4IX8W",
+      "expected_model": "99201",
+      "expected_color": "BLACK",
+      "expected_image_url": "https://m.media-amazon.com/images/I/719LFu+MawL._AC_SL1500_.jpg",
+      "basis": "Amazon child page identifies the 99201 black wired keyboard alone, matching the metadata model and title. Browser image shows a black Verbatim wired full-size keyboard with numeric pad, without mouse.",
+      "source_url": "https://www.amazon.com/dp/B017M4IX8W",
+      "link_status": "identity_confirmed_from_cached_product_page; live_stock_unverified",
+      "image_status": "visually_consistent_with_model_color_and_bundle",
+      "excluded_variant": "B017M4J1BU",
+      "excluded_reason": "The other child page is a keyboard-and-mouse bundle; do not reuse bundle-specific claims for the keyboard-only card."
+    },
+    "B003EGY6Y8": {
+      "detail_asin": "B003EGY6Y8",
+      "expected_model": "CD-1038",
+      "expected_color": "Yellow",
+      "expected_image_url": "https://m.media-amazon.com/images/I/51sDiQIdMHL._AC_.jpg",
+      "basis": "Amazon page identifies ERGOGUYS CD-1038 yellow-key keyboard, matching source model and color. The same ASIN occurs in source reviews. Browser image shows yellow keys with black legends and a numeric pad.",
+      "source_url": "https://www.amazon.com/dp/B003EGY6Y8",
+      "link_status": "identity_confirmed_from_cached_product_page; live_stock_unverified",
+      "image_status": "visually_consistent_with_model_color_and_bundle"
+    },
+    "B09KT4P3M1": {
+      "detail_asin": "B09JB8KPNW",
+      "expected_model": "JBLT130NCTWSBAM",
+      "expected_color": "Black",
+      "expected_image_url": "https://m.media-amazon.com/images/I/51RI5KppdXL._AC_SL1500_.jpg",
+      "basis": "Amazon page lists the same JBLT130NCTWSBAM model, black color and child ASIN. Browser metadata image shows black JBL in-ear buds and charging case; source reviews contain this child ASIN.",
+      "source_url": "https://www.amazon.com/dp/B09JB8KPNW",
+      "link_status": "identity_confirmed_from_cached_product_page; live_stock_unverified",
+      "image_status": "visually_consistent_with_model_color_and_bundle"
+    }
+  },
+  "rejected_link_candidates": [
+    {
+      "item_id": "B0C1KX2J75",
+      "candidate_asin": "B07Q85XJ6M",
+      "source_url": "https://www.amazon.com/dp/B07Q85XJ6M",
+      "status": "model_revision_mismatch",
+      "reason": "Pinned metadata is Q30 HD, Bluetooth 5.0 and IPX6; retrieved page describes Q30 HD+, Bluetooth 5.2 and IPX5. Keep detail link null."
+    },
+    {
+      "item_id": "B09DB8XK9Y",
+      "candidate_asin": "B09DLF7DQY",
+      "source_url": "https://www.amazon.com/dp/B09DLF7DQY",
+      "status": "color_mismatch",
+      "reason": "Source display record is black; the retrieved child page describes pink. Do not pair this link with the black card."
+    },
+    {
+      "item_id": "B0BWYJJLSF",
+      "candidate_asin": "B08PBVDQKG",
+      "source_url": "https://device.report/edjo/tm176g",
+      "status": "color_mismatch_secondary_source",
+      "reason": "Source display record is white; the child-ASIN specification is black. Not sufficient for a verified white-model link."
+    }
+  ],
+  "unavailable_lookup_candidates": ["B09NYNF64P", "B09XJ85GM6", "B09V2H78F5", "B09JB7PK6W", "B09JBG5JV3", "B08L9QWQ1Z", "B09DLCG8BQ", "B01N1MYPNF", "B01MRUAF3O", "B00DIOALWC"],
+  "unresolved_policy": "All other items retain null detail_asin/product_url. Record raw model/color and review variant counts; absence of corroboration is unknown, not verified or necessarily broken."
+}

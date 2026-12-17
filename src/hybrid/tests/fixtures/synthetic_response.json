@@ -1,0 +1,13 @@
+{
+  "items": [
+    {
+      "parent_asin": "call",
+      "price_usd": 79,
+      "evidence_ids": [
+        "e-call",
+        "e-noise"
+      ],
+      "evidence_status": "conflicting"
+    }
+  ]
+}

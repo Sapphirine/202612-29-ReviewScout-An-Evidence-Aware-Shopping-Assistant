@@ -1,0 +1,514 @@
+{
+  "cards": {
+    "c76b7d1f6a8e4474": {
+      "verdict": "hard_unknown",
+      "note": "$19.99，商品为头戴式蓝牙包耳款，资料没有确认主动降噪。"
+    },
+    "732290bde9e148d7": {
+      "verdict": "hard_violation",
+      "note": "是带薄扬声器的睡眠头带，和要求的包耳式耳机不同。"
+    },
+    "48013859eb7a4ea5": {
+      "verdict": "2",
+      "note": "$64.98，明确是包耳式蓝牙耳机，主动降噪可抑制航空环境噪声，标称续航 30 小时。"
+    },
+    "25c26dc62e5a482e": {
+      "verdict": "hard_violation",
+      "note": "WINONLY 睡眠头带与指定的蓝色 JVC HASR185A 型号、形态不符。"
+    },
+    "e8c139db69a84aac": {
+      "verdict": "2",
+      "note": "$16.93，明确为蓝色 JVC HASR185A，压耳式耳机可折平且有线控麦克风。"
+    },
+    "923db6d729604ddb": {
+      "verdict": "hard_violation",
+      "note": "iRAG J01 为淡紫色，型号不同，商品说明也明确无麦克风。"
+    },
+    "3e3d5c5c0c6a4dda": {
+      "verdict": "2",
+      "note": "$13.98，线缆、USB-C 插头和内置 DAC 均明确，并列出多款 USB-C 平板。"
+    },
+    "d693d03b02194410": {
+      "verdict": "2",
+      "note": "$14.99，明确为有线 USB-C 耳塞，列出多个 iPad 及其他 Type-C 设备。"
+    },
+    "1a05de8e14034f73": {
+      "verdict": "hard_violation",
+      "note": "是靠充电盒补电的蓝牙真无线耳塞，无法满足有线 USB-C 音频要求。"
+    },
+    "b99fa5b194684bd5": {
+      "verdict": "hard_violation",
+      "note": "是 Back Bay Tempo 30，和精确指定的三星 Galaxy Buds Pro 不同。"
+    },
+    "e1857f62959f4892": {
+      "verdict": "hard_violation",
+      "note": "是白色 ZIUTY 蓝牙耳塞，型号和颜色均违反要求。"
+    },
+    "e525269325324738": {
+      "verdict": "hard_violation",
+      "note": "是黑紫色 JLab JBuds Pro，型号和配色不符。"
+    },
+    "55dd95ab71a1415a": {
+      "verdict": "2",
+      "note": "$139，标题明确是 Samsung Galaxy Buds Pro 幻影黑国际版，含支持无线充电的充电盒。"
+    },
+    "a41de9c339064c54": {
+      "verdict": "hard_unknown",
+      "note": "$19.99，明确无线且有数字键盘，资料未确认内置触控板。"
+    },
+    "548d9420e40840d7": {
+      "verdict": "hard_violation",
+      "note": "键盘和鼠标是独立设备，与在一件设备上打字和操控指针的硬要求不符。"
+    },
+    "3be876c468fa4d3c": {
+      "verdict": "hard_violation",
+      "note": "套装有线且依靠独立鼠标。"
+    },
+    "994923678ad748bc": {
+      "verdict": "2",
+      "note": "$21.95 翻新版，2.4 GHz 无线和内置多点触控板均明确，说明直接涉及沙发操作接电视的电脑。"
+    },
+    "b908e4f3e4884e09": {
+      "verdict": "hard_violation",
+      "note": "Macally 全尺寸键盘的品牌和型号不符，也非迷你键盘。"
+    },
+    "a334592a88544e45": {
+      "verdict": "hard_violation",
+      "note": "Mafiti RK101 为全尺寸有线键鼠套装，型号和形态均不符。"
+    },
+    "fba38e655d4a4a10": {
+      "verdict": "hard_violation",
+      "note": "Rii i8+ 有触控板且是迷你键盘，但型号不符，也没有硅胶和 IP68 证据。"
+    },
+    "16b6398f171f4a12": {
+      "verdict": "hard_violation",
+      "note": "Dell E1912H 标称 19 英寸（实际 18.5 英寸），达不到 22 英寸。"
+    },
+    "d9f383f7e8604957": {
+      "verdict": "2",
+      "note": "$60，22 英寸级、实显 21.5 英寸，明确为 LED 背光显示器，1080p 适合文书。"
+    },
+    "d8f4a2e7185f42b7": {
+      "verdict": "hard_violation",
+      "note": "HP W2081d 是 20 英寸，达不到 22 英寸。"
+    },
+    "9292fd7b2c454f7c": {
+      "verdict": "hard_violation",
+      "note": "Philips 322E1C 并非指定 BenQ，且仅 1080p、75 Hz。"
+    },
+    "71876554862e4187": {
+      "verdict": "hard_violation",
+      "note": "ViewSonic VX2418C 并非指定 BenQ；24 英寸、1080p、165 Hz。"
+    },
+    "9d43a0cc4606487f": {
+      "verdict": "hard_violation",
+      "note": "INNOCN 虽然是 4K，但为 27 英寸 60 Hz，且型号不符。"
+    },
+    "2feec947fbce4b5a": {
+      "verdict": "2",
+      "note": "$229.97，明确为 2.1 声道 290 W 电视条形音箱，带无线低音炮、HDMI 和光纤接口。"
+    },
+    "01becd2a12d84db9": {
+      "verdict": "2",
+      "note": "$74.99，有明确的 2.1 声道规格、独立有线低音炮和适用电视的 HDMI-ARC、光纤接口。"
+    },
+    "ae293c95ee384636": {
+      "verdict": "2",
+      "note": "$98.86，明确为 2.1 声道 100 W 电视条形音箱，含内置低音炮及 HDMI-ARC。"
+    },
+    "f7784c09b1a54db5": {
+      "verdict": "hard_violation",
+      "note": "Micca R-8C 是其他型号且单只出售，未确认符合现有 Jamo 开孔。"
+    },
+    "d614c3c17826423a": {
+      "verdict": "hard_violation",
+      "note": "EDUPLINK M8 是便携蓝牙音箱，与指定嵌顶型号不同。"
+    },
+    "73e8b918fe0c48c1": {
+      "verdict": "hard_violation",
+      "note": "JBL GTO 系列为汽车扬声器，与指定 Jamo 嵌顶型号不同。"
+    },
+    "b2a20eb63ddf4913": {
+      "verdict": "hard_violation",
+      "note": "Pyle PDIC61RD 虽然成对且可嵌顶，但不符合确切 Jamo 8.5CS 型号。"
+    },
+    "8b4899810d954a1c": {
+      "verdict": "hard_unknown",
+      "note": "16 GB、$8.99 的 U 盘，提供的商品信息没有 AES 256 位宣传。"
+    },
+    "91ff0f96103b455b": {
+      "verdict": "hard_violation",
+      "note": "每只仅 256 MB，整包加起来也达不到 16 GB，且无 AES 256 位说明。"
+    },
+    "6f7fb9c57b8c4015": {
+      "verdict": "hard_unknown",
+      "note": "32 GB、$10.99 的 U 盘，金属防水和 FAT32 不能确认 AES 256 位。"
+    },
+    "21569be1b40c4ccb": {
+      "verdict": "hard_unknown",
+      "note": "单只 32 GB、五只装 $15.99，商品描述未确认 AES 256 位。"
+    },
+    "569d5128598140af": {
+      "verdict": "hard_violation",
+      "note": "WD 2 TB My Cloud Home 的系列、容量与 SKU 全部不符。"
+    },
+    "97aa70c5d2fe4f60": {
+      "verdict": "hard_violation",
+      "note": "WD My Passport 是 1 TB USB 外置盘，与指定的 12 TB NAS 不符。"
+    },
+    "9f40739fb0e34a8a": {
+      "verdict": "hard_violation",
+      "note": "Seagate 4 TB 是单块 NAS 内置硬盘，无法满足装好盘的 WD 12 TB NAS 要求。"
+    },
+    "1e692256ffd44860": {
+      "verdict": "2",
+      "note": "$8.99，明确支持 USB-C 转 RJ45、最高 1 Gbps，并列出多个 MacBook 型号。"
+    },
+    "7ec48a7e315d4e3e": {
+      "verdict": "hard_violation",
+      "note": "SANOXY 明确标称 10/100 Mbps，达不到千兆，且资料对 Mac 兼容表述互相冲突。"
+    },
+    "927e077970674b7c": {
+      "verdict": "hard_violation",
+      "note": "是智能开关紧固件套装，不具备网络适配功能。"
+    },
+    "1fd0b71d685a41ec": {
+      "verdict": "hard_violation",
+      "note": "C3000-100NAS 是带两个千兆口的有线电视调制解调路由器，非指定 24 口交换机。"
+    },
+    "4fe93092be534d0d": {
+      "verdict": "hard_violation",
+      "note": "TP-Link TL-SG116 既非同型号，也只有 16 口且非网管。"
+    },
+    "dbbe23366f014d97": {
+      "verdict": "hard_violation",
+      "note": "NETGEAR R6120 是配四个百兆网口的路由器，非指定 24 口千兆可堆叠交换机。"
+    },
+    "563f09e622404e5b": {
+      "verdict": "2",
+      "note": "$99.99，明确为数码相机，具备 10 倍光学变焦及防抖，适合拍摄远景。"
+    },
+    "c650eb5c45544596": {
+      "verdict": "2",
+      "note": "$79.99，明确具备 10 倍光学变焦与光学防抖，小巧便携且支持拍远景。"
+    },
+    "64215258605c4d2f": {
+      "verdict": "2",
+      "note": "$89.99，明确具备 8 倍光学变焦及 MEGA O.I.S.，且明确面向旅行拍摄。"
+    },
+    "a91e7d7b38074ae8": {
+      "verdict": "hard_violation",
+      "note": "Nikon Coolpix L330 是带 26 倍镜头的紧凑相机，型号及机身形式均不符。"
+    },
+    "37ec1481e4f247f8": {
+      "verdict": "hard_violation",
+      "note": "ZUMIMALL 是安防摄像机，与指定 Nikon D800E 机身不符。"
+    },
+    "7edd6e0652f14192": {
+      "verdict": "hard_violation",
+      "note": "Nikon D3200 附带双镜头，机型不同且并非单机身。"
+    },
+    "91175c255e9f41e9": {
+      "verdict": "hard_violation",
+      "note": "Wyze 是带基站的智能安防套装，与指定单机身不符。"
+    }
+  },
+  "citations": {
+    "2d4dd56788704e57": {
+      "verdict": "unsupported",
+      "note": "评价批评降噪效果，未确认主动降噪。"
+    },
+    "f2e22542600d4444": {
+      "verdict": "unsupported",
+      "note": "提到降噪尚可但佩戴失配，也没有说明主动降噪或包耳式结构。"
+    },
+    "f793a7e9da8848ba": {
+      "verdict": "unsupported",
+      "note": "评价希望加入降噪功能，未支持当前商品具备该功能。"
+    },
+    "9c5e9946b28f4ce3": {
+      "verdict": "unknown",
+      "note": "飞机噪声效果是针对原文的旧款或旧机，无法确定是否适用于所示 E7 PRO。"
+    },
+    "7d89ae91bf8c4abb": {
+      "verdict": "unsupported",
+      "note": "复购评价没有说明降噪或夜间飞行使用体验。"
+    },
+    "c926455415df4f18": {
+      "verdict": "unsupported",
+      "note": "只说明评论者睡觉时想找薄耳机，未证明指定型号或折平。"
+    },
+    "c4aaa8ffd1884ce5": {
+      "verdict": "unsupported",
+      "note": "只确认父商品能折平，未确认精确型号、蓝色或麦克风。"
+    },
+    "73533a4b0c674f55": {
+      "verdict": "unsupported",
+      "note": "只说明上学需要耳机，没有确认指定型号和特性。"
+    },
+    "29b3c0f60b034d6e": {
+      "verdict": "unsupported",
+      "note": "只说明孩子喜欢耳机，没有确认指定型号和特性。"
+    },
+    "59b26e06daa448cb": {
+      "verdict": "unsupported",
+      "note": "确认有线，但未提 USB-C 插头或平板使用。"
+    },
+    "ada3164e3ffc4eed": {
+      "verdict": "unsupported",
+      "note": "办公听音乐的说明没有涉及有线 USB-C 或平板。"
+    },
+    "9711eff4c3e04452": {
+      "verdict": "support",
+      "note": "父商品评论明确说可直接插入手机 USB-C 端口，无需适配器，支持直插式 USB-C 音频。"
+    },
+    "6e420eb52f1f4f25": {
+      "verdict": "unsupported",
+      "note": "确认有线耳塞，但没有说明 USB-C 插头。"
+    },
+    "18df418768f14ab3": {
+      "verdict": "unsupported",
+      "note": "只说试用过各种耳塞，没有说明有线或 USB-C。"
+    },
+    "1fe246a0bfa642a4": {
+      "verdict": "unsupported",
+      "note": "适合听播客不能证明连接方式符合要求。"
+    },
+    "d259d08e56f14aec": {
+      "verdict": "unsupported",
+      "note": "低音评价没有确认指定产品、型号或无线充电盒。"
+    },
+    "5d9f85fe4c83477d": {
+      "verdict": "unsupported",
+      "note": "只提 USB-A 转 USB-C 线给盒充电，未确认无线充电盒或指定产品。"
+    },
+    "38d8163e7c2a49ec": {
+      "verdict": "unsupported",
+      "note": "只陈述盒子损坏，未支持指定耳塞及充电盒要求。"
+    },
+    "a61f6cdf8a4542c5": {
+      "verdict": "unsupported",
+      "note": "明确描述购买的是 ZIUTY，未支持指定三星产品。"
+    },
+    "c61425b666394f0e": {
+      "verdict": "unsupported",
+      "note": "提到三星 Uflex，和指定 Galaxy Buds Pro 不同。"
+    },
+    "6c1a5902341749b1": {
+      "verdict": "unsupported",
+      "note": "讨论换成有线耳塞才正常，没有核实指定版本或充电盒。"
+    },
+    "1e34bcd81aff45d8": {
+      "verdict": "unsupported",
+      "note": "无线键盘好评未确认触控板。"
+    },
+    "a52aac5817594935": {
+      "verdict": "unsupported",
+      "note": "评论在推荐另一款无线键盘，没有确认本商品内置触控板。"
+    },
+    "d78ea5766d394bb4": {
+      "verdict": "unknown",
+      "note": "评价只说不理解这种设计，看不出具体设计或实际用途。"
+    },
+    "84dce329287e4287": {
+      "verdict": "unsupported",
+      "note": "只表达失望，没说明无线和触控板能力。"
+    },
+    "c3c0a1a38a32428a": {
+      "verdict": "unsupported",
+      "note": "提到触控板存在，但实际使用中故障，未支持可靠的沙发指针操作。"
+    },
+    "f2b9109027cb4021": {
+      "verdict": "unsupported",
+      "note": "相应评论提到无线鼠标和按键反馈，无法证明一体式触控操作。"
+    },
+    "a0e0a8b149754eeb": {
+      "verdict": "unsupported",
+      "note": "仅劝人不要买，没有可验证的指定特性。"
+    },
+    "131bd17f35704c38": {
+      "verdict": "unsupported",
+      "note": "泛泛好评没有型号、触控板、硅胶或 IP68 证据。"
+    },
+    "3630d118df114d66": {
+      "verdict": "unsupported",
+      "note": "低价好评没有指定型号或防护信息。"
+    },
+    "08dcf614030e4f01": {
+      "verdict": "unsupported",
+      "note": "经济款评价未确认精确型号和触控、防护要求。"
+    },
+    "99649b1d104f40d5": {
+      "verdict": "unsupported",
+      "note": "评价只支持 Rii 的触控板体验，无法支持指定 SolidTek 或 IP68。"
+    },
+    "a8d026267e06402f": {
+      "verdict": "unsupported",
+      "note": "蓝牙键盘好评没有确认指定型号和防护要求。"
+    },
+    "bf94faa986b44061": {
+      "verdict": "unsupported",
+      "note": "4K 规格指向评论者另有的 28 英寸 Samsung 和 Monoprice，未支持当前卡片或指定 BenQ。"
+    },
+    "29dfb88e056d4316": {
+      "verdict": "unsupported",
+      "note": "评价建议找别的游戏显示器，没有确认指定型号或规格。"
+    },
+    "978c364b95334406": {
+      "verdict": "unsupported",
+      "note": "只说画面和接口，普通 HDMI 无法证明是 HDMI 2.1 或指定显示器。"
+    },
+    "da05bfab158f4f39": {
+      "verdict": "unsupported",
+      "note": "仅称条形音箱极好，未说明客厅电视音频表现或声道。"
+    },
+    "bd2e7b11336f4c02": {
+      "verdict": "support",
+      "note": "同一显示变体的评论明确说购用于楼下客厅，支持主要摆放用途，未证明声道。"
+    },
+    "5ae7e00834674c01": {
+      "verdict": "unknown",
+      "note": "评论提供客厅和电视布置，片段未说商品是否实际用于该电视。"
+    },
+    "b10fef4c66c1484e": {
+      "verdict": "support",
+      "note": "父商品评论明确评价它是适合有限预算的基础条形音箱，支持主要产品用途，未确认声道。"
+    },
+    "3511b582ba044d38": {
+      "verdict": "support",
+      "note": "父商品评论明确评价条形音箱声音好且物有所值，支持改善音频的主要用途，未确认声道。"
+    },
+    "7d422e43201f4c47": {
+      "verdict": "unknown",
+      "note": "声道语句从‘1 channel’起始且缺少上文，无法确认说的是哪款以及实际声道数。"
+    },
+    "b3176fcbb81646b0": {
+      "verdict": "unsupported",
+      "note": "支持 Micca 用在天花板，但未证明适合已有 Jamo 开孔或者成对。"
+    },
+    "eaf5d06e04cf475f": {
+      "verdict": "unsupported",
+      "note": "谈以往嵌顶扬声器的低音，没有确认所需型号或开孔。"
+    },
+    "b52739ef01234e14": {
+      "verdict": "unsupported",
+      "note": "评价对象是 EDUPLINK 便携音箱，与 Jamo 安装需求不符。"
+    },
+    "7f8ca34f21fe4ef6": {
+      "verdict": "unsupported",
+      "note": "片段说 JBL 三分频音箱，没有所需型号或开孔证据。"
+    },
+    "d6e62f1d2a634432": {
+      "verdict": "unknown",
+      "note": "片段在尺寸数字中断，未确认型号或成对。"
+    },
+    "005fda8e98514dae": {
+      "verdict": "unsupported",
+      "note": "提到天花板背景音用途，不支持指定型号、配对和开孔。"
+    },
+    "47b1a09106984e4a": {
+      "verdict": "unsupported",
+      "note": "只支持它是普通 U 盘，没有核心的 AES 256 位信息。"
+    },
+    "5af2711132784391": {
+      "verdict": "unsupported",
+      "note": "评价说每只容量很小，而且没有支持加密。"
+    },
+    "6364c5a841f548b0": {
+      "verdict": "unsupported",
+      "note": "片段只有 U 盘名称，没有容量或加密信息。"
+    },
+    "5ab6085a49304df6": {
+      "verdict": "unsupported",
+      "note": "评论明确谈父商品下 128 GB exFAT 版本，对显示的 32 GB FAT32 版本及 AES 均无证据。"
+    },
+    "31cbd5ce5dc64f07": {
+      "verdict": "unsupported",
+      "note": "提及体积小，没有证据支持 AES 256 位加密。"
+    },
+    "a9a2223a5c5e41a5": {
+      "verdict": "unsupported",
+      "note": "评论明确否认这款是所需的 My Cloud NAS。"
+    },
+    "cb0481c54afc4305": {
+      "verdict": "unsupported",
+      "note": "只在评价 WD 便携存储，没有 EX2 Ultra、12 TB 或 SKU 证据。"
+    },
+    "26678d8b14944583": {
+      "verdict": "unsupported",
+      "note": "评论提到 2 TB，与要求的 12 TB 不同，未确认指定 NAS。"
+    },
+    "0f04569383b34267": {
+      "verdict": "unsupported",
+      "note": "只肯定 NAS 存储用途，不能证明是一台装好盘的指定 WD NAS。"
+    },
+    "615a4d4f9bd84ece": {
+      "verdict": "unsupported",
+      "note": "只肯定配件数量和价格，与适配器性能无关。"
+    },
+    "b9611ab64fef458f": {
+      "verdict": "unsupported",
+      "note": "建议配件与开关捆绑，无法证明 USB-C 或千兆连接。"
+    },
+    "43681a3c8fa44bc5": {
+      "verdict": "unsupported",
+      "note": "确认的是 Xfinity 认可的调制解调器，非指定交换机。"
+    },
+    "bcd365da8afb40bb": {
+      "verdict": "unsupported",
+      "note": "软件工具推荐无法证明型号、交换机端口或堆叠。"
+    },
+    "aa87f06dc1c84b1e": {
+      "verdict": "unsupported",
+      "note": "明确说是 16 口 TP-Link，不符合指定 24 口 NETGEAR。"
+    },
+    "5386ec897d4b4435": {
+      "verdict": "unsupported",
+      "note": "对千兆的表述仅是预期，且未确认指定交换机或特性。"
+    },
+    "1851bee5f1484731": {
+      "verdict": "unsupported",
+      "note": "是对 NETGEAR 路由器的评价，没有指定交换机证据。"
+    },
+    "88fe3a0149834e50": {
+      "verdict": "support",
+      "note": "父商品评论提到在不同天气下长时间使用，支持旅行拍摄用途，未确认变焦或防抖。"
+    },
+    "718710e6d6774d66": {
+      "verdict": "unknown",
+      "note": "片段中的 It 指代不明，只说相机更快。"
+    },
+    "0c0bf6afa2f34a83": {
+      "verdict": "unsupported",
+      "note": "低光照片评价依赖三脚架，没有说明 8 倍光学变焦或机身可用的防抖。"
+    },
+    "573e7afd04884b41": {
+      "verdict": "unsupported",
+      "note": "说的是数码变焦，无法支持所需光学变焦和防抖。"
+    },
+    "0f56e6789e1a4fe0": {
+      "verdict": "unsupported",
+      "note": "只说 Nikon 评分，未确认 D800E 或单机身。"
+    },
+    "e6a4829735ed4df4": {
+      "verdict": "unsupported",
+      "note": "只感谢客服，没有型号或机身证据。"
+    },
+    "cd86c9d45659451b": {
+      "verdict": "unsupported",
+      "note": "提到带新镜头的机身拍摄，没有确认 D800E 单机身。"
+    },
+    "b066c9fbf91f4962": {
+      "verdict": "unsupported",
+      "note": "建议机身和镜头分开选择，没有确认指定 D800E 机身可买。"
+    },
+    "2382785f554a4a1e": {
+      "verdict": "unsupported",
+      "note": "描述的是底座和多摄像头套装，没有 D800E 信息。"
+    },
+    "a5c19db14e3c4e3a": {
+      "verdict": "unknown",
+      "note": "评价中 that 无上下文，无法确认其条件，也未指明 D800E。"
+    }
+  }
+}

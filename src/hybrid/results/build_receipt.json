@@ -1,0 +1,39 @@
+{
+  "release_id": "b-hybrid-20261210-v1",
+  "train_rows": 552218,
+  "positive_rows": 442196,
+  "sparse_positive_entries": 442196,
+  "train_max_timestamp_ms": 1600042662712,
+  "train_end_ms_exclusive": 1600042806133,
+  "cold_users_excluded": 28784,
+  "catalog_items": 18329,
+  "collaborative_target_items": 2977,
+  "seed_items": 40972,
+  "catalog_rating_items": 856,
+  "neighbor_edges": 65656,
+  "demo_profiles": 20,
+  "embeddings_shape": [
+    18329,
+    384
+  ],
+  "seconds": 189.093,
+  "source_catalog_manifest_sha256": "3115cb0efd50e9cbb1bd054e9cfa54c1bf27075823441054e5cf9e2669945087",
+  "source_training_manifest_sha256": "7bd33b5a512caabf94332ec1f354f4f1617f683e2f89b93bb70dafdc74636c0b",
+  "source_ratings_sha256": "826dadfe4938647eb4d745e4585e7a80788b357c587b3448009733031ab579fc",
+  "models": [
+    {
+      "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "local_path": "encoder",
+      "license": "apache-2.0"
+    },
+    {
+      "model_id": "cross-encoder/ms-marco-MiniLM-L6-v2",
+      "revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+      "local_path": "reranker",
+      "license": "apache-2.0"
+    }
+  ],
+  "historical_price_not_live": true,
+  "human_relevance_evaluation": false
+}

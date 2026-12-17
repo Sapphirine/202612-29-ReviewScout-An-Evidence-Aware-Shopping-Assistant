@@ -1,0 +1,24 @@
+{
+  "catalog_s": 1.3726941999630071,
+  "backend_s": 10.943539900006726,
+  "python": "3.10.6 (tags/v3.10.6:9c7b4bd, Aug  1 2022, 21:53:49) [MSC v.1932 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "scope": "cloud demo route to cards, offline, no LLM. Cycle 0 excluded. Anonymous.",
+  "source_hashes": {
+    "app.py": "15cf71789139fba2ef251b317dd97e59eaa3d99f80c488f81429635e1b54f032",
+    "chat.py": "4dc45bfe35a12d9ca9c1a79058ebbd81555ac540ad8e972188933b76159a4efe",
+    "decisions.py": "8a02b7fe574c28fc409a53e8f069134d4464e7c04bd505ed2a531b0b7b1a7ec2",
+    "demo_query.py": "138b3031169fd72b4169b66cd7b88cdb35a7d48ae57737a5e31f681b5d9de83d",
+    "electronics.py": "64d245be563341aec91459c5851c5a3ea912bf38b9fcffd0d570028f5d604339",
+    "evaluation.py": "eb1d6efbd38b7abf6d56d1415bbe50a32d7d834c1a47968b8249f2cd23327aeb",
+    "golden.py": "d4be1cd01dc05e4f7bf75dc283f738cd05feacbf99ee23388e85702cbca16f49",
+    "model_filter.py": "289478d4cfc616931f814240e5aec062c9e0d8e7af9224b37e12958410875b20",
+    "ranking_adapter.py": "c727c4ea9689fc6e74ca57eecae9f64c3f97fb9afbac7ff2509214d29ad698b6",
+    "rank_explanation.py": "48bdc94a879376ea83756b78a25e73409f62bf6c41f3b5597dc29d0ccf50bb96",
+    "review_app.py": "727fcef645a8d1d011b9055495ae860856aaf34e957d48d2ab8f7ed7cc7c7bf3",
+    "router.py": "e16e834c5aedcdef2add25f5b74e4b3ee2af3ad33ace50a88d89efcb07242041",
+    "serving.py": "04e07ca1e7dd6e39b5e8c688421a3f26f7f558a13dec40d83027586c6ee0451e",
+    "spec_dialogue.py": "7c02787310f8f01dc347e3ea59d44756d78d5ca66669da81aa128e0e48140832",
+    "supporting_evidence.py": "88193a24ec0f44569c16166789b8e7f8f1693c8f782d389436452ed359785b07"
+  }
+}

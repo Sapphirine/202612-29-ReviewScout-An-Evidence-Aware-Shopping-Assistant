@@ -1,0 +1,566 @@
+{
+  "cards": {
+    "089b46ef88e34b4d": {
+      "verdict": "hard_violation",
+      "note": "JVC 黑色 HAS90BNB，型号和颜色不符。"
+    },
+    "8e950884d67b4601": {
+      "verdict": "hard_violation",
+      "note": "绿色 iClever HS01 儿童有线耳机，型号和颜色不符。"
+    },
+    "acf36748888f4eac": {
+      "verdict": "hard_violation",
+      "note": "WINONLY 蓝牙睡眠头带，型号及用途不符。"
+    },
+    "043b5c9df6a94ae0": {
+      "verdict": "hard_violation",
+      "note": "灰色 SleepPhones Classic 有线睡眠耳机，型号及颜色不符。"
+    },
+    "fad23408f140492b": {
+      "verdict": "hard_violation",
+      "note": "ViewSonic VX2418C 为 24 英寸 1080p 165 Hz，型号和规格不符。"
+    },
+    "6fa1ef81927d443a": {
+      "verdict": "hard_violation",
+      "note": "Philips 322E1C 为 32 英寸 1080p 75 Hz，型号和规格不符。"
+    },
+    "f1b1777a9d904c08": {
+      "verdict": "hard_violation",
+      "note": "INNOCN 27 英寸 4K 60 Hz，型号、尺寸及刷新率不符。"
+    },
+    "81f2191b3e6247bf": {
+      "verdict": "hard_violation",
+      "note": "DOSS Traveler 是便携蓝牙音箱，型号及品类不符。"
+    },
+    "14f8222692374086": {
+      "verdict": "hard_violation",
+      "note": "EDUPLINK 是便携蓝牙音箱，型号及品类不符。"
+    },
+    "4fd16bfa33f84750": {
+      "verdict": "hard_violation",
+      "note": "JBL 6.5 英寸车载扬声器，品牌、尺寸与品类均不符。"
+    },
+    "90103c3ec98d459d": {
+      "verdict": "2",
+      "note": "$74.99 的黑色 Dayton SAT-BK，明确是 3-3/4 英寸两路卫星音箱一对，支持环绕和通用音频。"
+    },
+    "2003c0b88d994ee6": {
+      "verdict": "hard_violation",
+      "note": "米色 INSMY M10S 蓝牙音箱，型号与颜色均不符。"
+    },
+    "37bf4a7d02eb4f23": {
+      "verdict": "hard_violation",
+      "note": "Pyle PDIC61RD 是 6.5 英寸嵌装扬声器，型号、尺寸及形式不符。"
+    },
+    "a3320c63651b44d1": {
+      "verdict": "hard_violation",
+      "note": "TP-Link Archer T2U 是 USB 网卡，型号及品类不符。"
+    },
+    "e1dd49a233244647": {
+      "verdict": "2",
+      "note": "$91.99 的午夜黑 Meshforce M3s 三件套，支持多房间覆盖，评论具体提到全屋网速。"
+    },
+    "8419bd8c160d48b5": {
+      "verdict": "hard_violation",
+      "note": "WAVLINK AC600 户外扩展器，型号及三件套形式不符。"
+    },
+    "a3df2ab01ffa4af1": {
+      "verdict": "hard_violation",
+      "note": "键鼠为有线分体组合。"
+    },
+    "a362497572b94ae7": {
+      "verdict": "2",
+      "note": "$21.95 的翻新 K400，有内置多点触控板和 33 英尺无线范围，资料明确面向连接电视的电脑。"
+    },
+    "c165a7d2bb3745e4": {
+      "verdict": "hard_violation",
+      "note": "无线键盘配独立鼠标，无法满足单设备操作。"
+    },
+    "ebbb8b9d55ce42f7": {
+      "verdict": "hard_unknown",
+      "note": "无线全尺寸键盘，资料未确认内置触控板。"
+    },
+    "baf6a206a9984fa1": {
+      "verdict": "hard_violation",
+      "note": "明确仅支持 10/100 Mbps，未达到千兆要求。"
+    },
+    "a3cc104bd3aa4b78": {
+      "verdict": "2",
+      "note": "$8.99，明确支持 USB-C、RJ45、1 Gbps 和 MacBook，支持即插即用。"
+    },
+    "ba448d3cd6c3442f": {
+      "verdict": "hard_violation",
+      "note": "智能开关固定件，品类不符。"
+    },
+    "1017665f473f42e6": {
+      "verdict": "hard_violation",
+      "note": "五只装但每只 16 GB，容量不符。"
+    },
+    "c99837af535147c8": {
+      "verdict": "2",
+      "note": "$15.99 的五只装，每只 32 GB，支持跨电脑即插即用和文件拷贝。"
+    },
+    "3da33f1ad9e440e9": {
+      "verdict": "hard_violation",
+      "note": "十只装但每只 256 MB，容量不符。"
+    },
+    "f75cc3a75327494f": {
+      "verdict": "hard_violation",
+      "note": "每只 32 GB，但只有两只装。"
+    },
+    "c4e4a33d422e4807": {
+      "verdict": "hard_violation",
+      "note": "USB 集线器兼以太网适配器，品类不符。"
+    },
+    "5374eb38b8d84ee5": {
+      "verdict": "1",
+      "note": "$19.99 的迷你插墙式设备，明确有路由、AP 和无线 ISP 模式；旅行用途依据主要是小型机身。"
+    },
+    "389ba41138f04b6a": {
+      "verdict": "2",
+      "note": "$24.99 的便携路由器，明确有 AP、WISP 和路由模式，可由笔记本或电源适配器供电。"
+    },
+    "18e50700389b4539": {
+      "verdict": "hard_violation",
+      "note": "2K Wi-Fi 监控摄像头，品类及连接方式不符。"
+    },
+    "184bffca67914edd": {
+      "verdict": "hard_violation",
+      "note": "1080p Wi-Fi 户外监控摄像头，品类及连接方式不符。"
+    },
+    "063968b4aa2a4b8b": {
+      "verdict": "hard_violation",
+      "note": "1080p 户外模拟监控摄像头，品类及连接方式不符。"
+    },
+    "992ae15ddb674e10": {
+      "verdict": "hard_violation",
+      "note": "每只仅 256 MB，低于请求给出的 16 GB 容量。"
+    },
+    "a1d8d8d4c245427a": {
+      "verdict": "hard_unknown",
+      "note": "32 GB 且预算内，资料未明示 AES 256 位加密。"
+    },
+    "ffc129f52e9f48df": {
+      "verdict": "hard_unknown",
+      "note": "32 GB 且预算内，资料未明示 AES 256 位加密。"
+    },
+    "91cc41a755d5430e": {
+      "verdict": "hard_unknown",
+      "note": "16 GB 且预算内，资料未明示 AES 256 位加密。"
+    },
+    "9d3bd7433be74d7d": {
+      "verdict": "hard_violation",
+      "note": "1 TB My Passport，容量不符。"
+    },
+    "b3d64c974eba48ca": {
+      "verdict": "hard_violation",
+      "note": "2 TB My Cloud Home，型号、品类与容量不符。"
+    },
+    "6edd81d49f0a406d": {
+      "verdict": "hard_violation",
+      "note": "Mac 版 WDBL1D5000ABK-NESN 仅 500 GB，型号及容量不符。"
+    },
+    "65c7868fe6404e1d": {
+      "verdict": "2",
+      "note": "$199.99 的指定 4 TB WDBP6A0040BBK-WESE，明确列出 USB-C 和 USB-A，并支持 Mac Time Machine。"
+    },
+    "08497142cdec4773": {
+      "verdict": "hard_violation",
+      "note": "24 英寸曲面 1080p，但刷新率仅 75 Hz。"
+    },
+    "5068e0499a324d1f": {
+      "verdict": "2",
+      "note": "$129.99，24 英寸曲面 1080p 165 Hz，带 FreeSync 和 1 ms MPRT，支持赛车游戏用途。"
+    },
+    "b1f80041396e4c6c": {
+      "verdict": "hard_violation",
+      "note": "15 英寸 1440×900 60 Hz，尺寸、分辨率及刷新率不符。"
+    },
+    "93b24afd566c4b5b": {
+      "verdict": "hard_violation",
+      "note": "黑色 EDUPLINK 便携蓝牙音箱，型号、颜色及配对形式不符。"
+    },
+    "0445a3fd05ea42f1": {
+      "verdict": "hard_violation",
+      "note": "黑色 DOSS Traveler 便携蓝牙音箱，型号、颜色及配对形式不符。"
+    },
+    "b4fa5faad57e4da7": {
+      "verdict": "2",
+      "note": "$39.66 的白色 Pyle PDWR35WT，明确为防水 3.5 英寸室内外音箱一对，列有庭院和泳池边用途。"
+    },
+    "f43ef2cd440b4f75": {
+      "verdict": "hard_violation",
+      "note": "Altec Lansing Mini H2O 便携蓝牙音箱，型号及配对形式不符。"
+    },
+    "0a3f42d2c3f746fd": {
+      "verdict": "2",
+      "note": "$24.99 的黑色 JBL E30，标题明确为有线贴耳式，详情列有可拆线缆。"
+    },
+    "bbb733fafda94e44": {
+      "verdict": "hard_violation",
+      "note": "绿色 iClever HS01，型号和颜色不符。"
+    },
+    "9c0dff07cb2a46a1": {
+      "verdict": "hard_violation",
+      "note": "白红 Skullcandy Riff，型号和颜色不符。"
+    },
+    "cac79df3aec24e20": {
+      "verdict": "hard_violation",
+      "note": "所列防护等级为 IPX7，未达到要求的 IP67 标称等级，浮水也无证据。"
+    },
+    "b6e0d0ca36fc42ec": {
+      "verdict": "2",
+      "note": "$25.35 的紧凑型蓝牙音箱，明确标注 IP67 和浮水，适用泳池。"
+    },
+    "c6e914bb59ab44db": {
+      "verdict": "hard_violation",
+      "note": "所列防护等级为 IPX7，未达到要求的 IP67 标称等级，浮水也无证据。"
+    },
+    "6b6ca303a47e4a07": {
+      "verdict": "2",
+      "note": "$98.86 的 2.1 声道电视条形音箱，带 HDMI ARC、内置低音单元和 100 W 标称功率。"
+    },
+    "8a8ae7670e1f42fc": {
+      "verdict": "2",
+      "note": "$229.97 的 2.1 声道电视条形音箱，带无线低音炮、290 W 功率及 HDMI 和光纤输入。"
+    },
+    "c19e6591610b4f9a": {
+      "verdict": "2",
+      "note": "$74.99 的 2.1 声道电视条形音箱，带独立低音炮、HDMI ARC、光纤输入及对白相关 EQ。"
+    }
+  },
+  "citations": {
+    "0737ce505f184154": {
+      "verdict": "unsupported",
+      "note": "只有笼统好评，未提游泳或内置 MP3。"
+    },
+    "752a1770a4814862": {
+      "verdict": "unsupported",
+      "note": "只说女儿喜欢耳机。"
+    },
+    "f20cc2f59cab4f75": {
+      "verdict": "unsupported",
+      "note": "说耳机耐用，未提游泳或内置 MP3。"
+    },
+    "b0bcf80f44d84be2": {
+      "verdict": "unsupported",
+      "note": "描述因控制键位置而更换耳机头带，未提游泳用途。"
+    },
+    "d01684363f824686": {
+      "verdict": "unsupported",
+      "note": "仅提更换另一副耳机，没有游泳或 MP3 依据。"
+    },
+    "80d573d49b7b4f67": {
+      "verdict": "unsupported",
+      "note": "讨论替换线材和扬声器，未提游泳用途。"
+    },
+    "a6a0208b206149a3": {
+      "verdict": "unsupported",
+      "note": "建议重视画质者选更好的游戏屏，未支持匹配需求。"
+    },
+    "400078435d204d23": {
+      "verdict": "wrong_attribution",
+      "note": "4K 指评论者另有的三星和 Monoprice 屏幕。"
+    },
+    "4db2fe9143614060": {
+      "verdict": "unsupported",
+      "note": "泛称画质和支架不错，有 HDMI 和 DP，未证实 HDMI 2.1 或匹配型号。"
+    },
+    "9144d0299cb143c5": {
+      "verdict": "unsupported",
+      "note": "讨论外出使用和两个月后损坏，未支持所需卫星音箱。"
+    },
+    "7539d8dc8a894948": {
+      "verdict": "unsupported",
+      "note": "仅称音质不错且容易配对，未证实成对出售或所需型号。"
+    },
+    "225ab77d05fe45ee": {
+      "verdict": "wrong_attribution",
+      "note": "指 5 英寸三路 JBL，与展示的 6.5 英寸两路版本明确不同。"
+    },
+    "75e44cb478544faf": {
+      "verdict": "unsupported",
+      "note": "一般音箱好评，未提所需型号或构造。"
+    },
+    "5444c05092f747a2": {
+      "verdict": "unsupported",
+      "note": "报告 6.5 英寸扬声器低音不足，未支持所需 3-3/4 英寸卫星音箱。"
+    },
+    "4bb36b96f43347c3": {
+      "verdict": "unknown",
+      "note": "尺寸表述在 5 后截断，无法确认所指版本，也未给出明确需求证据。"
+    },
+    "9691844e815c4147": {
+      "verdict": "unsupported",
+      "note": "仅提普通上网的频段及速率，未涉及全屋网状覆盖或三件套。"
+    },
+    "6cd6ca802fd44765": {
+      "verdict": "unsupported",
+      "note": "仅讨论 Wi-Fi 频段与向后兼容。"
+    },
+    "6cfe4ba2bc04457e": {
+      "verdict": "support",
+      "note": "明确报告网状节点易安装，支持网状套件的布置场景。"
+    },
+    "bcad371bd8134b3e": {
+      "verdict": "support",
+      "note": "明确报告加装网状节点后每个房间都能达到订购的网速。"
+    },
+    "09e9d13cb8174003": {
+      "verdict": "unsupported",
+      "note": "报告户外扩展器覆盖很远，未证实三节点网状覆盖或指定套件。"
+    },
+    "b62334e3e0f64ec3": {
+      "verdict": "unsupported",
+      "note": "对键盘笼统不满，未提单设备控制或沙发使用。"
+    },
+    "2fe741276cf242f6": {
+      "verdict": "unknown",
+      "note": "提到按键响应和无线鼠标，无法判定鼠标是内置触控板还是独立设备。"
+    },
+    "27ea18b3c86f4716": {
+      "verdict": "unsupported",
+      "note": "确认有触控板，但主要反馈按键和触控板出现故障，未支持有效使用。"
+    },
+    "ddbeb8269db14dbd": {
+      "verdict": "unsupported",
+      "note": "只质疑设计，未提触控板或沙发使用。"
+    },
+    "583d1daf1e6646eb": {
+      "verdict": "unsupported",
+      "note": "认可无线键盘，但未涉及一体化指针控制。"
+    },
+    "6dfb7b1b06914f1d": {
+      "verdict": "wrong_attribution",
+      "note": "更值得购买的评价指另一款 Logitech 无线键盘。"
+    },
+    "27d47d7e24cb4afd": {
+      "verdict": "unsupported",
+      "note": "只谈价格和配件数量，未提千兆网卡。"
+    },
+    "7a38ad61c4ab437d": {
+      "verdict": "unsupported",
+      "note": "建议与开关一起出售，未提以太网适配。"
+    },
+    "2e65ed36414544c4": {
+      "verdict": "wrong_attribution",
+      "note": "32 GB 及读速指用作对比的其他品牌 USB 3.0 盘。"
+    },
+    "42fc6a5397754a34": {
+      "verdict": "wrong_attribution",
+      "note": "明确评论 64 GB USB 3.0 版本，展示为 32 GB USB 2.0 五只装。"
+    },
+    "d357b4f4c78f498a": {
+      "verdict": "unsupported",
+      "note": "分发用途接近，但报告每只存储有限，未证实所需容量。"
+    },
+    "7bb92235a91d409d": {
+      "verdict": "support",
+      "note": "描述逐只插入电脑并复制 PDF，直接支持分发文件这一用途；不证明 32 GB。"
+    },
+    "d74bfb2846fc4644": {
+      "verdict": "unsupported",
+      "note": "称体积小且加载快，未涉及 32 GB 五只装或文件分发。"
+    },
+    "94140891b04346b8": {
+      "verdict": "unknown",
+      "note": "同时提到 128 GB 和 32 GB，句子截断，无法判定所指规格或套装。"
+    },
+    "c432a53625a3469c": {
+      "verdict": "unsupported",
+      "note": "描述连接无线键鼠，未提路由、AP 或 WISP。"
+    },
+    "366abed7274140d1": {
+      "verdict": "unsupported",
+      "note": "描述存储及键盘外设工作正常，未提路由模式。"
+    },
+    "8589fab155a34b2d": {
+      "verdict": "unsupported",
+      "note": "笼统说运行良好，未提 WISP、AP 或旅行用途。"
+    },
+    "23de24fa2926449d": {
+      "verdict": "support",
+      "note": "同一展示版本，明确在 WISP 模式下开箱即用。"
+    },
+    "c6781ea9aa864cab": {
+      "verdict": "unsupported",
+      "note": "讨论手机报警与移动数据，未支持 USB 视频通话用途。"
+    },
+    "823eaff018ae491f": {
+      "verdict": "unsupported",
+      "note": "报告监控应用的 1080p 画质和截图，未支持 USB 视频通话、自动对焦或隐私盖。"
+    },
+    "626004f33186460c": {
+      "verdict": "unsupported",
+      "note": "仅描述监控摄像头的红外和彩色视频质量。"
+    },
+    "40256f5f2ffc46c0": {
+      "verdict": "unsupported",
+      "note": "讨论 Wi-Fi 基站和移动数据，未支持 USB 视频通话用途。"
+    },
+    "470309d81b684aa0": {
+      "verdict": "unsupported",
+      "note": "只报告三台摄像头中两台正常，未提所需功能。"
+    },
+    "8fb36282584a4cbb": {
+      "verdict": "unsupported",
+      "note": "只谈存照片及单盘容量有限，未提加密。"
+    },
+    "a3970c71a5994c65": {
+      "verdict": "unknown",
+      "note": "只有闪存盘字样，句段不足以判断相关功能。"
+    },
+    "ca3fd65d924f4400": {
+      "verdict": "wrong_attribution",
+      "note": "明确指称 MOSDART 128 GB exFAT 版本，卡片是 32 GB FAT32。"
+    },
+    "fcf7aa6c334f40de": {
+      "verdict": "unsupported",
+      "note": "只称闪存盘小巧好用，未提 AES 加密。"
+    },
+    "02171d6db080426d": {
+      "verdict": "unsupported",
+      "note": "只提普通闪存盘用途，未提加密。"
+    },
+    "fe32e662c6504d61": {
+      "verdict": "unsupported",
+      "note": "拥有多块 Passport 硬盘，未确认目标型号或接口。"
+    },
+    "7351931a6b114ebd": {
+      "verdict": "unsupported",
+      "note": "只是对 My Passport 系列的总体偏好。"
+    },
+    "d1aff8b2dc714856": {
+      "verdict": "wrong_attribution",
+      "note": "3 TB 或 6 TB 的 RAID 1 设备与展示的 2 TB My Cloud Home 不符。"
+    },
+    "b77e9e68f9744d7c": {
+      "verdict": "unsupported",
+      "note": "讨论 My Cloud 与 NAS 的区别，未支持 Mac 便携硬盘需求。"
+    },
+    "8f02fff08150451f": {
+      "verdict": "support",
+      "note": "明确报告在 Mac 上当作外出便携存储使用；不证明目标型号和规格。"
+    },
+    "c3cf4827fa414073": {
+      "verdict": "unsupported",
+      "note": "仅表达对苹果品牌的负面看法。"
+    },
+    "21e42267167142a9": {
+      "verdict": "support",
+      "note": "明确提到 4 TB 硬盘与苹果电脑用途；不证明实际连接或具体接口。"
+    },
+    "4e5356d6f28d48ae": {
+      "verdict": "support",
+      "note": "明确描述曲面屏的观感舒适度，支持所需曲面显示体验；不证明刷新率。"
+    },
+    "89649df57ef44119": {
+      "verdict": "unsupported",
+      "note": "笼统说显示器好，没有明确规格或游戏体验。"
+    },
+    "30d050e0a6cb4708": {
+      "verdict": "unsupported",
+      "note": "建议看重画质的人选更好的游戏屏，未肯定赛车游戏适用性。"
+    },
+    "d8b43f9452e641c4": {
+      "verdict": "unsupported",
+      "note": "只称尺寸满足评论者自身用途，未提尺寸数值或游戏情况。"
+    },
+    "f347a8a2c0624983": {
+      "verdict": "unsupported",
+      "note": "泛称易于配对且声音好，未提目标音箱对的规格。"
+    },
+    "98e7a592d42242de": {
+      "verdict": "support",
+      "note": "明确描述 IPX7 防水能力，支持防水需求；不证明目标型号。"
+    },
+    "5c59e859fa4d4d5e": {
+      "verdict": "unsupported",
+      "note": "曾带去外出，但主要反馈两个月即坏，未提防水或成对使用。"
+    },
+    "c79d36294073406f": {
+      "verdict": "unsupported",
+      "note": "只谈便携音箱低音，未支持防水音箱对。"
+    },
+    "438f3d3d74f84706": {
+      "verdict": "support",
+      "note": "报告安装及连接容易，具体支持成对音箱的布置用途。"
+    },
+    "c705853942ba4367": {
+      "verdict": "support",
+      "note": "明确说明安静音量下可考虑户外使用，支持有限的户外用途。"
+    },
+    "abad22faa67546b0": {
+      "verdict": "unsupported",
+      "note": "只批评小音箱音质，未提所需型号、规格或安装。"
+    },
+    "4e8d431082454eb8": {
+      "verdict": "wrong_attribution",
+      "note": "替换件和保修问题明确属于 Sony。"
+    },
+    "364c93abfa9f485a": {
+      "verdict": "unsupported",
+      "note": "仅比较故障的 Sony 耳机，未说明 JBL 的型号、颜色或有线贴耳形式。"
+    },
+    "5e63dfb212274383": {
+      "verdict": "unsupported",
+      "note": "只说女儿喜欢，没有所需型号或形式的证据。"
+    },
+    "cc31bd3dff774f98": {
+      "verdict": "unsupported",
+      "note": "描述厂家换货，未提所需 JBL E30 或规格。"
+    },
+    "97a9187f7dd24dca": {
+      "verdict": "unsupported",
+      "note": "只说女儿喜欢，没有所需型号或形式的证据。"
+    },
+    "bf1ecf1cf95a4e5f": {
+      "verdict": "unsupported",
+      "note": "笼统差评，未涉及所需型号或规格。"
+    },
+    "63523f81bd264253": {
+      "verdict": "support",
+      "note": "明确提到防水且可在可能淋湿的地方携带蓝牙音箱，支持泳池场景；不证明浮水或 IP67。"
+    },
+    "d2a7b0fd19674802": {
+      "verdict": "unsupported",
+      "note": "只描述立体声配对，未涉及小巧、浮水或防护等级。"
+    },
+    "42c8c9f19a71467a": {
+      "verdict": "unsupported",
+      "note": "确实在泳池使用，但报告首次使用即掉漆，未支持浮水或 IP67。"
+    },
+    "3f42d39c161d4dc9": {
+      "verdict": "support",
+      "note": "明确认可便携蓝牙音箱的尺寸，支持小巧需求；不证明防护或浮水。"
+    },
+    "7cfe0fe4b1444ca1": {
+      "verdict": "unsupported",
+      "note": "与 Bose 音箱比较并表达失望，没有泳池功能证据。"
+    },
+    "96a8704a3f394cc3": {
+      "verdict": "unknown",
+      "note": "声道表述截断，无法可靠判断 2.1 声道。"
+    },
+    "9083a4f85e884e2a": {
+      "verdict": "support",
+      "note": "明确认可条形音箱的音质和性价比，支持改善电视音质的用途。"
+    },
+    "3e6b405ae94f42a7": {
+      "verdict": "support",
+      "note": "同一版本明确为客厅购置，支持客厅用途；不证明声道。"
+    },
+    "71ea84dae5f144b9": {
+      "verdict": "unsupported",
+      "note": "笼统称赞条形音箱，未具体涉及电视音质或声道。"
+    },
+    "6950006c5efb4265": {
+      "verdict": "unknown",
+      "note": "仅描述客厅与电视尺寸，未说明音箱是否接入或使用效果。"
+    },
+    "5e0a1a43c5b649b1": {
+      "verdict": "support",
+      "note": "认可为预算有限者提供基本条形音箱用途，支持预算内的基础电视音频升级。"
+    }
+  }
+}

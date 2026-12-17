@@ -1,0 +1,41 @@
+{
+  "release": {
+    "release_id": "b-reviewed-20261210-v1",
+    "schema_version": "1.0",
+    "version_kind": "archive",
+    "commit": "2f178c7c3cd9ea0234eb1c565b854f28255b92db63e83c73a9bdc84f78779183",
+    "packages": {
+      "catalog": {
+        "package_id": "a-electronics-20261209-v2-catalog",
+        "manifest": "catalog/manifest.json",
+        "sha256": "3115cb0efd50e9cbb1bd054e9cfa54c1bf27075823441054e5cf9e2669945087"
+      },
+      "training": {
+        "package_id": "a-electronics-20261209-v2-training",
+        "manifest": "training/manifest.json",
+        "sha256": "7bd33b5a512caabf94332ec1f354f4f1617f683e2f89b93bb70dafdc74636c0b"
+      },
+      "serving": {
+        "package_id": "b-reviewed-20261210-v1-serving",
+        "manifest": "serving/manifest.json",
+        "sha256": "65ff94dd40e6e20ed604a22510b91fe29f706ebaff9e9ae448bbf19adc6e9590"
+      }
+    },
+    "catalog_package_id": "a-electronics-20261209-v2-catalog",
+    "training_package_id": "a-electronics-20261209-v2-training",
+    "upstream_data_release_id": "a-electronics-20261209-v2",
+    "serving_package_id": "b-reviewed-20261210-v1-serving",
+    "supplement": {
+      "supplement_id": "a-supplement-20261209-v3",
+      "manifest": "supplement/supplement_manifest.json",
+      "sha256": "94fe39a1308145610da94d86c12c744a3d279a5d1f5d9f409373ac9459c3b949"
+    }
+  },
+  "serving_manifest_sha256": "65ff94dd40e6e20ed604a22510b91fe29f706ebaff9e9ae448bbf19adc6e9590",
+  "tasks_sha256": null,
+  "split": "historical",
+  "synthetic": false,
+  "evaluation_source_sha256": "f100a79a21b3b5a53361ca1e2976de33689df97aa491b31b9e0d9e2ee8663113",
+  "cold_protocol": "pretest_feedback_global_test_targets_v2",
+  "metric_aggregation": "user_macro_over_category_episodes"
+}

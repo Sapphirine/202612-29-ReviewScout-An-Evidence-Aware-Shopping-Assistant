@@ -1,0 +1,1537 @@
+[
+  {
+    "case_id": "Q42",
+    "request": "I need to replace a NETGEAR ProSafe GS724TS with the same 24-port gigabit stackable smart switch. Do any matching units fit a $185 maximum?",
+    "query": {
+      "category": "networking",
+      "budget_usd": 185,
+      "budget_op": "lte",
+      "scenario": "rack switch replacement",
+      "must": [],
+      "preferences": [
+        "NETGEAR ProSafe GS724TS",
+        "24-port gigabit stackable smart switch"
+      ]
+    },
+    "cards": [
+      {
+        "card_id": "aad1193d0bbc4571",
+        "title": "NETGEAR C3000-100NAS N300 (8x4) WiFi DOCSIS 3.0 Cable Modem Router (C3000) Certified for Xfinity from Comcast, Spectrum, Cox, Cablevision & More",
+        "category": "networking",
+        "price_usd": 139.38,
+        "model_or_variant": "B00IF0JAIU",
+        "attributes": {},
+        "product_text": "NETGEAR C3000-100NAS N300 (8x4) WiFi DOCSIS 3.0 Cable Modem Router (C3000) Certified for Xfinity from Comcast, Spectrum, Cox, Cablevision & More Compatible with Xfinity from Comcast, Spectrum, Cox, CableONE & more; Double firewall protection (SPI and NAT firewall) Three in one DOCSIS 3.0 Cable Modem + N300 WiFi Router+ 2 Gigabit Wired Switch. ELIMINTE MONTHLY CABLE MODEM RENTAL FEES Up to $156 per year DOCSIS 3.0 unleashes 8x faster download speeds than DOCSIS 2.0 NETGEAR Genie App Content filtering Parental Controls allow you to manage your network from anywhere Note check your cable internet service provider web site for data speed tier compatibility. Ieee 802.11 b/g/n 2.4 GHz. Not compatible with cable bundled voice services N300 WiFi DOCSIS 3.0 Cable Modem Router. IPv6 next generation Internet addressing support. Number of Ethernet Ports : Two (2) 10/100/1000 LAN Gigabit Ethernet ports with auto sensing technology Brand: NETGEAR Color: Black Compatible Devices: Personal Computer Item model number: C3000-100NAS Manufacturer: Netgear Model Name: C3000",
+        "citations": [
+          {
+            "citation_id": "d0e4268faafc4e69",
+            "claim": "This review supports the following need: rack switch replacement, NETGEAR ProSafe GS724TS, 24-port gigabit stackable smart switch",
+            "quote": " I always use NETGEAR products and this is on the list of &quot;approved&quot; Xfinity modems so it was like a no brainer for me.",
+            "claim_scope": "displayed_variant",
+            "displayed_variant": "B00IF0JAIU",
+            "cited_variant": "B00IF0JAIU"
+          },
+          {
+            "citation_id": "c8a4bddbc501488a",
+            "claim": "This review supports the following need: rack switch replacement, NETGEAR ProSafe GS724TS, 24-port gigabit stackable smart switch",
+            "quote": " Also, download the &quot;NETGEAR genie&quot; from NETGEAR, you'll really like this handy tool.",
+            "claim_scope": "displayed_variant",
+            "displayed_variant": "B00IF0JAIU",
+            "cited_variant": "B00IF0JAIU"
+          }
+        ]
+      },
+      {
+        "card_id": "e15605693c3c4ba5",
+        "title": "NETGEAR WiFi Router (R6120) - AC1200 Dual Band Wireless Speed (up to 1200 Mbps) | Up to 1200 sq ft Coverage & 20 Devices | 4 x 10/100 Fast Ethernet and 1 x 2.0 USB ports",
+        "category": "networking",
+        "price_usd": 44.97,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "NETGEAR WiFi Router (R6120) - AC1200 Dual Band Wireless Speed (up to 1200 Mbps) | Up to 1200 sq ft Coverage & 20 Devices | 4 x 10/100 Fast Ethernet and 1 x 2.0 USB ports Maximum Range : 1200 Sq Ft FAST WiFi PERFORMANCE: Get up to 1200 sq ft wireless coverage with AC1200 speed (Dual band up to 300 + 900 Mbps). RECOMMENDED FOR UP TO 20 DEVICES: Reliably stream videos, play games, surf the internet, and connect smart home devices. WIRED ETHERNET PORTS: Plug in computers, game consoles, streaming players, and other nearby wired devices with 4 x 10/100 Fast Ethernet ports. USB CONNECTIONS: Share a storage drive or printer with any network connected device using the 1 x 2.0 USB port. SAFE & SECURE: Supports WPA2 wireless security protocols. Includes Guest WiFi access, DoS, Firewall, VPN, and more. The NETGEAR AC1200 Dual Band WiFi Router delivers WiFi speeds up to 300+900Mbps. It allows you to upgrade your WiFi to support new AC devices. Nighthawk app lets you easily set up your router and get the most out of your WiFi. It’s ideal for coverage throughout large homes. Brand: NETGEAR Compatible Devices: Laptop, Gaming Console, Smartphone Item model number: R6120-100NAS Manufacturer: NETGEAR Model Name: R6120-100NAS",
+        "citations": [
+          {
+            "citation_id": "e6377d68e8bc45aa",
+            "claim": "This review supports the following need: rack switch replacement, NETGEAR ProSafe GS724TS, 24-port gigabit stackable smart switch",
+            "quote": "I am absolutely impressed by this new Netgear router versus our old one!",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B082N5N3R1"
+          },
+          {
+            "citation_id": "6c7feedb71b24b24",
+            "claim": "This review supports the following need: rack switch replacement, NETGEAR ProSafe GS724TS, 24-port gigabit stackable smart switch",
+            "quote": " Supposed to have gigabit Ethernet...",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B072Z68KJ4"
+          }
+        ]
+      },
+      {
+        "card_id": "1c0267e755aa4db7",
+        "title": "TP-Link 16 Port Gigabit Ethernet Network Switch, Desktop/ Wall-Mount, Fanless, Sturdy Metal w/ Shielded Ports, Traffic Optimization, Unmanaged, Limited Lifetime Protection (TL-SG116) Black",
+        "category": "networking",
+        "price_usd": 66.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "TP-Link 16 Port Gigabit Ethernet Network Switch, Desktop/ Wall-Mount, Fanless, Sturdy Metal w/ Shielded Ports, Traffic Optimization, Unmanaged, Limited Lifetime Protection (TL-SG116) Black One Switch Made to Expand Network-16× 10/100/1000Mbps RJ45 Ports supporting Auto Negotiation and Auto MDI/MDIX Gigabit that Saves Energy-Latest innovative energy-efficient technology greatly expands your network capacity with much less power consumption and helps save money Reliable and Quiet-IEEE 802.3X flow control provides reliable data transfer and Fanless design ensures quiet operation Plug and Play-Easy setup with no software installation or configuration needed Advanced Software Features-Prioritize your traffic and guarantee high quality of video or voice data transmission with Port-based 802.1p/DSCP QoS and IGMP Snooping Study Metal Case-Fanless Quiet Design, Desktop or Wall-mounting Design. Operating Temperature: 0 degree Celsius -40 degree Celsius (32 degree Fahrenheit -104 degree Fahrenheit) Limited Lifetime Protection-Industry leading limited lifetime protection and free 24/7 technical support The TP-LINK 16-port 10/100/1000Mbps desktop switch provides you an easy way to make the transition to Gigabit Ethernet. Increase the speed of your network server and backbone connections, or m",
+        "citations": [
+          {
+            "citation_id": "ab4da3c731734b7d",
+            "claim": "This review supports the following need: rack switch replacement, NETGEAR ProSafe GS724TS, 24-port gigabit stackable smart switch",
+            "quote": " Other than that, this 16 port TP-Link switch switch is great.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B07GR9S6FN"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "Q47",
+    "request": "Can you locate the certified-refurbished Nikon D3200 bundle that includes both the 18–55 mm and 55–200 mm lenses for under $510?",
+    "query": {
+      "category": "cameras",
+      "budget_usd": 510,
+      "budget_op": "lt",
+      "scenario": "two-lens DSLR kit purchase",
+      "must": [],
+      "preferences": [
+        "Nikon D3200",
+        "certified refurbished",
+        "18–55 mm and 55–200 mm lenses"
+      ]
+    },
+    "cards": [
+      {
+        "card_id": "fbef9cc26a814af0",
+        "title": "Nikon D3200 24.2 MP CMOS Digital SLR Camera with 18-55mm and 55-200mm VR DX NIKKOR Dual Zoom Lens Bundle (Certified Refurbished)",
+        "category": "cameras",
+        "price_usd": 499.0,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Nikon D3200 24.2 MP CMOS Digital SLR Camera with 18-55mm and 55-200mm VR DX NIKKOR Dual Zoom Lens Bundle (Certified Refurbished) Item Package Quantity - 1 Product Type - CAMERA DIGITAL Still Resolution - 24.2 Mega Pixels Special Feature - Expandable This pre-owned or refurbished product has been professionally inspected and tested to work and look like new. How a product becomes part of Amazon Renewed, your destination for pre-owned, refurbished products: A customer buys a new product and returns it or trades it in for a newer or different model. That product is inspected and tested to work and look like new by Amazon-qualified suppliers. Then, the product is sold as an Amazon Renewed product on Amazon. If not satisfied with the purchase, renewed products are eligible for replacement or refund under the Amazon Renewed Guarantee. Brand: Nikon Color: Black Form Factor: DSLR Model Name: D3200",
+        "citations": [
+          {
+            "citation_id": "f160e0b1f5f04c52",
+            "claim": "This review supports the following need: two-lens DSLR kit purchase, Nikon D3200, certified refurbished, 18–55 mm and 55–200 mm lenses",
+            "quote": "  You would be wiser to buy the camera body and then choose the lenses.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B007VGGHW6"
+          },
+          {
+            "citation_id": "93aaac9a44ee4f71",
+            "claim": "This review supports the following need: two-lens DSLR kit purchase, Nikon D3200, certified refurbished, 18–55 mm and 55–200 mm lenses",
+            "quote": " The D3200 kit comes with a 18-55MM VR DX lens but no lens hood, so I elected to buy the Nikon HB-45 Replacement Lens Hood for 18-55mm VR Lens.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B007VGGFZU"
+          }
+        ]
+      },
+      {
+        "card_id": "a8b348a051aa4c35",
+        "title": "LaView 4MP 2K Cameras for Home Security Indoor,Baby Cam Starlight Sensor Color Night Vision,WiFi Camera for Baby/Elder/Pet/Dog with Phone app,US Cloud Service,Works with Alexa,iOS&Android&Web Access",
+        "category": "cameras",
+        "price_usd": 69.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "LaView 4MP 2K Cameras for Home Security Indoor,Baby Cam Starlight Sensor Color Night Vision,WiFi Camera for Baby/Elder/Pet/Dog with Phone app,US Cloud Service,Works with Alexa,iOS&Android&Web Access Ultra 4MP 2K Resolution & Starlight Color Night Vision:The security camera can support 2K HD(2304X1296P) and 12×digital zoom，much clearer than 1080P, The Built-In Powerful Starlight Sensor Which Can Provide A Full-Color Night View, 40X Darker Than Traditional Video Cameras And The New F/1.4 Aperture Captures 2.5X More Light, Enabling You With A High-Quality View Even At Night Don't worry about the sudden light on and startle your sleeping baby. Stay Connected to your home with phone and PC: Download LaView app from Google Store and APP Store and view 24/7 live stream on your mobile phone anytime, anywhere. Live stream access through web browser for your camera. 9 live feeds maximum simultaneously on one page. 24/7 Real-Time Motion Alert & & Two-way audio: The baby camera supports motion detection and push alert to monitor your baby/pet/elder. When your baby is climbing out of the cribs or your pet is scratching the sofa, LaView baby camera monitor will send alert message on your phone to let you know. Listen and talk to family or children with built-in noise-cancellation mic and speak",
+        "citations": [
+          {
+            "citation_id": "004c530fc74b4f5c",
+            "claim": "This review supports the following need: two-lens DSLR kit purchase, Nikon D3200, certified refurbished, 18–55 mm and 55–200 mm lenses",
+            "quote": "These cameras are bussin!",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B08735GJ82"
+          }
+        ]
+      },
+      {
+        "card_id": "720d75901d75467f",
+        "title": "Canon EOS Rebel SL1 Digital SLR with EF-S 18-55mm is STM Lens (White)",
+        "category": "cameras",
+        "price_usd": 325.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Canon EOS Rebel SL1 Digital SLR with EF-S 18-55mm is STM Lens (White) 18 MP APS-C CMOS sensor 4 FPS continuous shooting 9 point AF system, center AF point is cross-type ISO 100-12800 (expandable to 25600) 1080 (30, 25, 24 fps) and 720 (60, 50 fps) HD video (29min limit, H.264 format) 3\" touch panel LCD screen with 1,040,000 dots Movie Servo AF for continuous focus tracking of moving subjects Special scene modes for shooting kids, food, by candlelight, and creative filters GPS compatible with the GP-E2 (sold separately) The EOS Rebel SL1 DSLR Camera from Canon is a lightweight APS-C format digital SLR camera with an 18MP CMOS sensor and the DIGIC 5 image processor. It provides sharp details, accurate colors and low-noise imaging in compact form factor with an easy to use interface. A 9-point autofocus system provides fast focusing when shooting with the viewfinder and Hybrid CMOS AF II increases autofocus speed and accuracy when shooting in Live View. The Rebel SL1 can continuously shoot up to 4 fps, and its wide ISO range of 100-12800 (expandable to 25600) allows for confident shooting in bright and low light situations. Brand: Canon Color: White Form Factor: Compact SLR Model Name: SL1",
+        "citations": [
+          {
+            "citation_id": "d7cfd809a3fe4e34",
+            "claim": "This review supports the following need: two-lens DSLR kit purchase, Nikon D3200, certified refurbished, 18–55 mm and 55–200 mm lenses",
+            "quote": " I came from a Nikon D3200 and felt unsatisfied.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B00K893ZVE"
+          }
+        ]
+      },
+      {
+        "card_id": "5ab4fa779f75408d",
+        "title": "Nikon Coolpix L330 Digital Camera (Black)",
+        "category": "cameras",
+        "price_usd": 169.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Nikon Coolpix L330 Digital Camera (Black) NIKKOR lens with 26x optical zoom; 4.0-104.0 mm (35mm [135] format equivalent: 22.5-585 mm), f/3.1-5.9 Digital zoom magnification Up to 4x (35mm [135] format equivalent: Approx. 2340 mm) Storage media \tSD/SDHC/SDXC memory cards Includes Four LR6/L40 (AA-size) alkaline batteries, UC-E16 USB Cable, Camera Strap, LC-CP25 Lens Cap (with cord), ViewNX 2 CD Power sources AA-size batteries 26X Zoom 35MM. Full HD 720PNote: This camera is powered by AA batteries readily available almost anywhere. Brand: Nikon Color: Black Form Factor: Compact Model Name: Nikon Coolpix L330",
+        "citations": [
+          {
+            "citation_id": "6959bf2d3e8c4ea4",
+            "claim": "This review supports the following need: two-lens DSLR kit purchase, Nikon D3200, certified refurbished, 18–55 mm and 55–200 mm lenses",
+            "quote": " Next time, I will step up another $200 to satisfy my lenticular desire.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B00HQDBLDO"
+          },
+          {
+            "citation_id": "4ae42d9876d84c1c",
+            "claim": "This review supports the following need: two-lens DSLR kit purchase, Nikon D3200, certified refurbished, 18–55 mm and 55–200 mm lenses",
+            "quote": "This camera is a million times better than the one with the lens that has to come out and go back in every time you turn it on and off.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B00HQDBLDO"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "Q36",
+    "request": "I'm looking for a populated WD 12 TB My Cloud EX2 Ultra NAS, SKU WDBVBZ0120JCH-NESN. Can you find that SKU below $475?",
+    "query": {
+      "category": "storage",
+      "budget_usd": 475,
+      "budget_op": "lt",
+      "scenario": "populated NAS purchase",
+      "must": [],
+      "preferences": [
+        "WD My Cloud EX2 Ultra",
+        "12 TB",
+        "WDBVBZ0120JCH-NESN"
+      ]
+    },
+    "cards": [
+      {
+        "card_id": "81ff20d2855f426d",
+        "title": "WD My Passport 1TB Portable External Hard Drive Storage USB 3.0 Black",
+        "category": "storage",
+        "price_usd": 119.53,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "WD My Passport 1TB Portable External Hard Drive Storage USB 3.0 Black Sleek compact design with plenty of storage Ultra-fast data transfers with USB 3.0 interface Data Transfer Rate on USB up to 5 Gbps Automatic backup software Password protection and hardware encryption 2-Year Limited Warranty Sleek, compact design Automatic backup software Password protection and hardware encryption Data Transfer Rate on USB up to 5 Gbps 2-Year Limited Warranty Product Description My Passport offers up to 1 TB capacity in an amazingly small enclosure. It features ultra-fast USB 3.0 connectivity; compatibility with USB 2.0; automatic, backup software; and password protection and hardware encryption to help protect your files from unauthorized use. From the Manufacturer My Passport Portable Hard Drive – Mini drive. Mega capacity. Multi colors. My Passport offers high capacity in a sleek portable drive. It features ultra-fast USB 3.0 connectivity; automatic, backup software; and password protection and hardware encryption to help protect your files from unauthorized use with plenty of room to store all your files. Automatic backup WD's automatic, continuous backup software works quietly in the background to help protect your data using minimal PC resources. Whenever you add or change a file, it's ",
+        "citations": [
+          {
+            "citation_id": "99303d6ad9604331",
+            "claim": "This review supports the following need: populated NAS purchase, WD My Cloud EX2 Ultra, 12 TB, WDBVBZ0120JCH-NESN",
+            "quote": "  2 TB is such an enormous size compared to anything  I've had before, it holds a stupendous amount of data.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B005HMKKH4"
+          },
+          {
+            "citation_id": "9ef280347ce9488a",
+            "claim": "This review supports the following need: populated NAS purchase, WD My Cloud EX2 Ultra, 12 TB, WDBVBZ0120JCH-NESN",
+            "quote": " WD is my preference on portable storage for years now and it always meets my expectations.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B005HMKKH4"
+          }
+        ]
+      },
+      {
+        "card_id": "ec67409a42734e1e",
+        "title": "Seagate IronWolf Pro 4TB NAS Internal Hard Drive HDD – 3.5 Inch SATA 6Gb/s 7200 RPM 128MB Cache for RAID Network Attached Storage, Data Recovery Service – Frustration Free Packaging (ST4000NEZ01)",
+        "category": "storage",
+        "price_usd": 122.93,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Seagate IronWolf Pro 4TB NAS Internal Hard Drive HDD – 3.5 Inch SATA 6Gb/s 7200 RPM 128MB Cache for RAID Network Attached Storage, Data Recovery Service – Frustration Free Packaging (ST4000NEZ01) IronWolf internal hard drives are the ideal solution for up to 24-bay, multi-user NAS server environments that demand powerhouse performance Store more and work faster with a NAS hard drive that provides 4TB and speeds up to 214MB/s Specifically built for less wear and tear, little to no noise/vibration, no lags or down time, increased file-sharing performance, lower power consumption, and extra data protection—even in the event of power loss Easily monitor NAS drive health using the integrated IronWolf Health Management system, and enjoy long-term reliability with 1. 2M hours MTBF Five-year limited product warranty protection plan and three year Rescue Data Recovery Services included Harness the power of IronWolf Pro HDDs, built with NAS-optimized AgileArray firmware for exceptional RAID reliability and NAS compatibility during the heaviest of workloads. Built-in rotational vibration sensors provide consistent performance and reliable storage for NAS—with little lag or down time—while easily tackling heavy workloads in multi-user NAS environments. Built tough and always ready with a 300",
+        "citations": [
+          {
+            "citation_id": "477d4061ee634120",
+            "claim": "This review supports the following need: populated NAS purchase, WD My Cloud EX2 Ultra, 12 TB, WDBVBZ0120JCH-NESN",
+            "quote": "  A must for nas storage!",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B085Z4P89R"
+          }
+        ]
+      },
+      {
+        "card_id": "9293e0fa7d094964",
+        "title": "WD 2TB My Cloud Home Personal Cloud - WDBVXC0020HWT-NESN",
+        "category": "storage",
+        "price_usd": 199.0,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "WD 2TB My Cloud Home Personal Cloud - WDBVXC0020HWT-NESN Centralized storage for your favorite photos, videos and files from your devices and popular cloud accounts. Organize and easily find your content with the intuitive My Cloud Home app. Access your content from anywhere you have internet. Invite family and friends to share and collaborate on content. Stream music and movies with Sonos, Google Chromecast, Plex Media server and more. ( Services may be changed, terminated or interrupted at any time and may vary by country.) My Cloud Home is an easy-to-use personal storage device that plugs directly into your Wi-Fi router at home so you can save all your digital content in one central place. You can automatically back up the photos and videos on your phone, and wirelessly back up and sync all your PC and Mac computers and cloud accounts. Use the USB port to quickly import photos, videos and documents from other devices, like USB flash drives and external hard drives. Access, upload and share those photos and videos from anywhere with an internet connection using My Cloud Home apps for mobile, desktop and web. Use these simple apps for a smooth streaming experience of your personal videos to any device, anywhere. Brand: Western Digital Color: White Compatible Devices: iPhone, PC,",
+        "citations": [
+          {
+            "citation_id": "92d6bc90b7a14f98",
+            "claim": "This review supports the following need: populated NAS purchase, WD My Cloud EX2 Ultra, 12 TB, WDBVBZ0120JCH-NESN",
+            "quote": "This is NOT a WD My Cloud network attached storage (NAS) device.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B076DMHFF5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "Q07",
+    "request": "My earbuds keep falling out during intervals. Show me wireless earbuds with over-ear hooks and advertised water protection for less than $40.",
+    "query": {
+      "category": "earbuds",
+      "budget_usd": 40,
+      "budget_op": "lt",
+      "scenario": "running workouts",
+      "must": [],
+      "preferences": [
+        "wireless earbuds",
+        "over-ear hooks",
+        "water protection"
+      ]
+    },
+    "cards": [
+      {
+        "card_id": "9cb1aed7067b49a2",
+        "title": "ZIUTY Wireless Earbuds, Bluetooth 5.3 Headphones 50H Playtime with LED Digital Display Charging Case, IPX5 Waterproof Earphones with Mic for Android iOS Cell Phone Computer Laptop Sports (White)",
+        "category": "earbuds",
+        "price_usd": 19.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "ZIUTY Wireless Earbuds, Bluetooth 5.3 Headphones 50H Playtime with LED Digital Display Charging Case, IPX5 Waterproof Earphones with Mic for Android iOS Cell Phone Computer Laptop Sports (White) LED Digital Display & 50H Play Time - The digital LED power display on the outside of the case facilitates easily manage of power, and the 400mAh battery capacity of the charging case provides five full charges for both 40mAh earbuds, each lasting play to five hours on a single charge. hence by taking turns, ZIUTY wireless ear buds can keep up with your rhythm for 50 hours long. Leading Bluetooth Technology - Featuring advanced Bluetooth V5.3 technology, headphones greatly improves transmission speed and reduces sound signal loss, providing you with a stable and low latency listening experience within 15 meters range. Immersive Sound and Clear Calls - True wireless headphones offer superior full-bodied sound quality. immersing yourself in a concert-like three-dimensional soundstage effect whether you're at the gym, office, bus, or home. Each earbud has a built-in microphone for phone calls. IPX5 Waterproof - Made of carefully selected premium nano-materials to prevent the wireless earbuds from being damaged by sweat. IPX5 waterproof wireless earbuds enable you easily control the pace whil",
+        "citations": [
+          {
+            "citation_id": "b5a6cbf0d3b7472f",
+            "claim": "This review supports the following need: running workouts, wireless earbuds, over-ear hooks, water protection",
+            "quote": "ZIUTY Wireless Earbuds is ordered.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B0B9RJ68BV"
+          }
+        ]
+      },
+      {
+        "card_id": "39f4f7097bb3498c",
+        "title": "Wireless Earbud, Bluetooth 5.3 Headphones Sport Wireless Bluetooth Earphones in Ear Noise Cancelling Earbud with Mic Deep Bass, Earhooks Ear Buds IP7 Waterproof 48H Headset for Running Gym[2022 New]",
+        "category": "earbuds",
+        "price_usd": 35.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Wireless Earbud, Bluetooth 5.3 Headphones Sport Wireless Bluetooth Earphones in Ear Noise Cancelling Earbud with Mic Deep Bass, Earhooks Ear Buds IP7 Waterproof 48H Headset for Running Gym[2022 New] Hi-Fi Stereo Deep Bass and CVC8.0 Noise Cancelling: Equipped with advanced chip with AAC audio codex and premium 14.2mm dynamic driver, wireless earbud deliver professionally-tuned immersive crystal-clear sound with a silky treble, smooth mid and punchy bass. Bluetooth headphones are also combined with CVC8.0 noise reduction design and high quality microphone which can filter out outside noise, allowing you to fully enjoy crystal clear calls and immerse yourself in the wonderful world of music. Bluetooth 5.3 Technology [2022 New] and One-Step Auto Pairing: Wireless headphones adopt advanced Bluetooth 5.3, which offers you an unparalleled audio experience with faster transmission speed, stronger connection stability, and longer range of bluetooth with no signal loss. Taken from the charging case, bluetooth earbud will be paired with each other automatically, and just select i21 on bluetooth list on your device to connect. In a matter of seconds, you are in euphonic music world. Ultra-lightweight Earhook Original Designed for Sport: Adjustable, soft and secure fit silicone ear hooks ens",
+        "citations": [
+          {
+            "citation_id": "329a74d1382d4aa6",
+            "claim": "This review supports the following need: running workouts, wireless earbuds, over-ear hooks, water protection",
+            "quote": "  (Buds without earhooks may stay on, but I feel more secure with the hooks.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B09BYJLZ16"
+          }
+        ]
+      },
+      {
+        "card_id": "8336ad5edb5b4246",
+        "title": "Eumspo Wireless Earbuds Bluetooth V5.1 Earbuds 35H Playtime Stereo Sound in-Ear Bluetooth Headphones Waterproof Touch Control Wireless Headphones with LED Charging Case for Sports Running Workout",
+        "category": "earbuds",
+        "price_usd": 19.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Eumspo Wireless Earbuds Bluetooth V5.1 Earbuds 35H Playtime Stereo Sound in-Ear Bluetooth Headphones Waterproof Touch Control Wireless Headphones with LED Charging Case for Sports Running Workout Immersive Sound & Clear Call --- Enjoy the high quality of hansfree calls and music while driving, sporting or runnning with this earbuds wireless blutooth.Built-in high resolution decoder and AAC audio coding technology,combined with dual built-in professional HD microphones technology.This wireless bluetooth headphones will provide you articulate treble and moving bass with control and clarity making you feel like in the centre of the stage. Bluetooth V5.1 Earbuds Technology --- Adopting the new Bluetooth 5.1 smart chip, the battery life and connection stability of the headphones wireless bluetooth are much improved.It maintains a good balance between sound quality, low latency and connection stability. Also, the earbuds bluetooth can pairing automatically to your smart phone or other bluetooth device when you open the charging case thus greatly saving waiting time. 35Hrs Playtime & Power Display--- Our bluetoth earphones euipped with a 400mAh LED charging case, The power LED display can shows the battery level of the charging case,also can easy to know the charge status of your headph",
+        "citations": [
+          {
+            "citation_id": "068cf310fd044296",
+            "claim": "This review supports the following need: running workouts, wireless earbuds, over-ear hooks, water protection",
+            "quote": " I had the ear buds in for over 3 hours while I was cleaning inside and doing yard work outside.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B09WH73PV2"
+          },
+          {
+            "citation_id": "f6f05d68a7ac457d",
+            "claim": "This review supports the following need: running workouts, wireless earbuds, over-ear hooks, water protection",
+            "quote": "  I often have a tough time keeping most ear buds in or they are uncomfortable and this was not the case.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B09WH73PV2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "Q10",
+    "request": "I'm after the black KZ ZS10 Pro in-ear monitors, 2-pin detachable cable, no mic version. Can you find them below $50?",
+    "query": {
+      "category": "earbuds",
+      "budget_usd": 50,
+      "budget_op": "lt",
+      "scenario": "KZ ZS10 Pro purchase",
+      "must": [],
+      "preferences": [
+        "KZ ZS10 Pro",
+        "black",
+        "2-pin detachable cable",
+        "without mic"
+      ]
+    },
+    "cards": [
+      {
+        "card_id": "0effe1843fec4e99",
+        "title": "Linsoul 7Hz Salnotes Zero HiFi 10mm Dynamic Driver in-Ear Earphone IEM with Metal Composite Diaphragm Stainless Steel Faceplate Detachable 2Pin OFC Cable (Blue, with Mic, Type C)",
+        "category": "earbuds",
+        "price_usd": 25.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Linsoul 7Hz Salnotes Zero HiFi 10mm Dynamic Driver in-Ear Earphone IEM with Metal Composite Diaphragm Stainless Steel Faceplate Detachable 2Pin OFC Cable (Blue, with Mic, Type C) 【𝐑𝐞𝐯𝐨𝐥𝐮𝐭𝐢𝐨𝐧𝐚𝐫𝐲 𝟏𝟎𝐦𝐦 𝐃𝐲𝐧𝐚𝐦𝐢𝐜 𝐃𝐫𝐢𝐯𝐞𝐫 𝐈𝐄𝐌】The 7Hz Salnotes Zero is a revolutionary earphone to be fitted with a 10mm dynamic driver with metal composite diaphragm. The metallic composite diaphragm used by 7Hz Zero is made of high quality materials, making it easier to resonate or vibrate along with sound waves. It was constructed with ease of use in mind as each part has been designed with precision accuracy so that they will not hinder audio transmission. 【𝐄𝐫𝐠𝐨𝐧𝐨𝐦𝐢𝐜 𝐒𝐡𝐚𝐩𝐞&𝐌𝐞𝐭𝐚𝐥 𝐇𝐨𝐮𝐬𝐢𝐧𝐠】7Hz Salnotes Zero is housed in an environment-friendly plastic chassis with a stainless steel faceplate. High precision and precision measurements based on ergonomics were taken to help create an earphone that offers excellent acoustic performance, as well as safety, comfort, and durability. 【𝐃𝐞𝐭𝐚𝐜𝐡𝐚𝐛𝐥𝐞 𝐇𝐢𝐠𝐡 𝐏𝐮𝐫𝐢𝐭𝐲 𝐎𝐅𝐂 𝐂𝐚𝐛𝐥𝐞】The earphones include a detachable cable with gold plated 0.78mm 2Pin connectors. The cable is made of 4 core high purity Oxygen Free Copper in a parallel structure while each core is made of 19*0.08 wires+250D to maximally avoid signal loss and ensure a high fidelity transmission 【𝐍𝟓𝟐 𝐌𝐚𝐠𝐧𝐞𝐭, 𝐅𝐢𝐧𝐞 𝐓𝐮𝐧𝐢𝐧",
+        "citations": [
+          {
+            "citation_id": "a7f925f44f524323",
+            "claim": "This review supports the following need: KZ ZS10 Pro purchase, KZ ZS10 Pro, black, 2-pin detachable cable, without mic",
+            "quote": " If you really need a microphone, these are still unbeatable with another $10-15 for a cable with one.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B0B76S5Z8B"
+          }
+        ]
+      },
+      {
+        "card_id": "24d487575ec44927",
+        "title": "KZ ZS10 Pro Earbuds Headphone, KZ in Ear Monitor IEM HiFi Earphone with 5 Driver 4BA 1DD with Detachable 0.75mm 2 Pin Cable for Singer Musician Drummer (Purple No Mic)…",
+        "category": "earbuds",
+        "price_usd": 49.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "KZ ZS10 Pro Earbuds Headphone, KZ in Ear Monitor IEM HiFi Earphone with 5 Driver 4BA 1DD with Detachable 0.75mm 2 Pin Cable for Singer Musician Drummer (Purple No Mic)… 5 Drivers KZ ZS10 Pro Upgrade Version of ZS10: The KZ ZS10 Pro has 4 balanced armature drivers and 1 piece Second Generation 10mm double magnetic dynamic driver, the bass range has improved much compared with former ZS10 model. Mid range 50060 balanced armature and 30095 high frequency armature driver bring much brighter definition on music. Upgrade Detachable 2Pin Cable Design of KZ ZS10 Pro: Newest protective 2 pin design on this KZ earphone, effectively protect the insertion pin from breaking and prolong the using time. 0.75mm 6N OFC cable with gold plated standard 3.5mm jack design, provides better sound quality signal transmission. Separate PCB Frequency Crossover Board: Separate electric frequency crossover board and acoustic structure on this KZ ZS10 Pro headphone, let the sound of this earphone become clearer and smooth, fully showed the advantage of each driver. Durable 304 Stainless Steel Penal: KZ ZS10 pro monitor headphone uses the 304 stainless steel shell and resin as the major structure material, provide this KZ IEM Headset more durability feature and fashionable appearance. Brand: Kinboofi Color: P",
+        "citations": [
+          {
+            "citation_id": "3df99de3c73e46e6",
+            "claim": "This review supports the following need: KZ ZS10 Pro purchase, KZ ZS10 Pro, black, 2-pin detachable cable, without mic",
+            "quote": " After replacing the cable for $20 and new Comply Comfort tips for about $16, now the KZ's sound great!",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B07QNJ6PZH"
+          },
+          {
+            "citation_id": "57812c4a8dc848c1",
+            "claim": "This review supports the following need: KZ ZS10 Pro purchase, KZ ZS10 Pro, black, 2-pin detachable cable, without mic",
+            "quote": " I was on my second set when they started to go out, so instead of buying a third set I bought these KZ after hearing some good reviews from band mates.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B07QNJ6PZH"
+          }
+        ]
+      },
+      {
+        "card_id": "f91ae50212ac411a",
+        "title": "KZ ZS10 Pro, Linsoul 4BA+1DD 5 Driver in Ear Monitor, HiFi Metal Earphones, with Stainless Steel Faceplate, 2 Pin Detachable Cable (Without Mic, Black)",
+        "category": "earbuds",
+        "price_usd": 49.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "KZ ZS10 Pro, Linsoul 4BA+1DD 5 Driver in Ear Monitor, HiFi Metal Earphones, with Stainless Steel Faceplate, 2 Pin Detachable Cable (Without Mic, Black) Upgraded 4BA+1DD Hybrid Earphones&Magnetic Dynamic Unit. As an upgraded version of KZ ZS10, the Pro features self-customized balanced armatures which includes two 30095 drivers for highs, two 50060 drivers for mids. With this configuration, the sound is transient, dynamic and bright in all respects. While maintaining the previous performance, the highs of this model is extended to beyond 40kHz. It also adopts the second generation Tesla double magnetic dynamic unit Exquisite Craft. The faceplate is made of 304 stainless steel while the cavity is made from imported resin. The two different material not only presents an elegant look and shimmer but also be practical and durable. The detachable gold-plated 2 pin cable offers fully upgradability and the limit slot protection design greatly avoids the pin from breaking and prolongs the service life of the interface PCB Dividing Board. The PCB board is added to give full play of all the drivers, displaying a smooth, sensible, detailed music experience. The ZS10 Pro overall has dynamic lows and bright resolution. It fully reflects the cohesion of balanced armatures Ergonomic Design&Noise",
+        "citations": [
+          {
+            "citation_id": "33d50166ecd04b93",
+            "claim": "This review supports the following need: KZ ZS10 Pro purchase, KZ ZS10 Pro, black, 2-pin detachable cable, without mic",
+            "quote": " So, I got some Radians Custom Molded Earplugs and made custom fitted molds for the ZS10 Pros.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B07QKYTGH9"
+          },
+          {
+            "citation_id": "cb017e577372443b",
+            "claim": "This review supports the following need: KZ ZS10 Pro purchase, KZ ZS10 Pro, black, 2-pin detachable cable, without mic",
+            "quote": " I got these as an upgrade from the KZ AS10s.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B07QKYTGH9"
+          }
+        ]
+      },
+      {
+        "card_id": "162c8fc9c7de4139",
+        "title": "JLab Audio JBuds Pro Bluetooth Wireless Signature Earbuds | Titanium 10mm Drivers | 6-Hour Battery Life | Music Controls | Noise Isolation | Bluetooth 4.1 Extra Gel Tips and Cush Fins | Black/Purple",
+        "category": "earbuds",
+        "price_usd": 19.87,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "JLab Audio JBuds Pro Bluetooth Wireless Signature Earbuds | Titanium 10mm Drivers | 6-Hour Battery Life | Music Controls | Noise Isolation | Bluetooth 4.1 Extra Gel Tips and Cush Fins | Black/Purple PREMIUM SOUND QUALITY: These earbuds use 10 mm sound drivers to deliver full range audio with deep bass all in a compact size. The design of the JBuds Pro helps block out ambient sounds so that you can listen to your music/video’s comfortability in public places such as trains and buses. 6-HOUR PLAYTIME: Keep your music hassle-free by wirelessly linking your Bluetooth enabled device and streaming from up to 30 feet away. With up to 6 hours Bluetooth playtime of mind-blowing sound that’ll leave you with good vibes all day long. COMFORTABLE FIT: The earbuds fit perfectly in your ears and provide a comfortable listening experience you can use all day. 3 soft silicone gel tips provide a super comfortable, noise-reducing fit and 2 Cush Fins guarantee a perfect fit. TAKE CONTROL: The JBuds Pro are built with and in-line remote and microphone, so you can control the volume, skip tracks, activate Siri, Google Assistant and answering or hanging up calls all without taking out your phone. TWO YEAR WARRANTY/30 DAY GUARANTEE -We are so sure you’ll be happy with your purchase that we offer a “30-D",
+        "citations": [
+          {
+            "citation_id": "d0843b7df1884520",
+            "claim": "This review supports the following need: KZ ZS10 Pro purchase, KZ ZS10 Pro, black, 2-pin detachable cable, without mic",
+            "quote": " Very complicated for simple earbuds.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B071F1MPQF"
+          },
+          {
+            "citation_id": "ac3bae474a304183",
+            "claim": "This review supports the following need: KZ ZS10 Pro purchase, KZ ZS10 Pro, black, 2-pin detachable cable, without mic",
+            "quote": " 😅 I'm planning to return these for a different model of Jlab earbuds that have no wire.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B072BL4P3X"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "Q22",
+    "request": "Find a renewed LG 38BN95C-W, the 38-inch curved ultrawide with Thunderbolt 3. I've capped the purchase at $950.",
+    "query": {
+      "category": "monitors",
+      "budget_usd": 950,
+      "budget_op": "lte",
+      "scenario": "LG ultrawide purchase",
+      "must": [],
+      "preferences": [
+        "LG 38BN95C-W",
+        "renewed",
+        "38-inch curved ultrawide",
+        "Thunderbolt 3"
+      ]
+    },
+    "cards": [
+      {
+        "card_id": "5e537fe778304a21",
+        "title": "PHILIPS 322E1C 32\" Super-Curved Frameless Monitor, Full HD VA, 104% sRGB, Adaptive-Sync 75Hz, VESA, 4Yr Advance Replacement Warranty, Black/Silver",
+        "category": "monitors",
+        "price_usd": 280.85,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "PHILIPS 322E1C 32\" Super-Curved Frameless Monitor, Full HD VA, 104% sRGB, Adaptive-Sync 75Hz, VESA, 4Yr Advance Replacement Warranty, Black/Silver Philips E-Line 32\" (31. 5 viewable) LED monitor with Full HD 1920x1080 Curved (1500R) VA panel for wide-viewing angles and accurate color reproduction (102% sRGB) with immersive viewing experience 4ms response time, 75Hz refresh rate and Adaptive-Sync technology provides fluid, artifact-free gaming performance HDMI, DisplayPort, VGA, and audio out connectivity + Wall mountable (VESA compatible) Peace of mind: Philips monitors come with 4-Year Advance Replacement in the United States, minimizing downtime Philips 322E1C 32\" Curved frameless monitor (E Line) . Simply immersive. The 32\" curved E line display offers a truly immersive experience in a stylish design. Experience crisp Full HD visuals, and smooth action with Adaptive-Sync technology. Curved design inspired by the world around us: 1500R Super-Curved display design for more immersive experience. Superb Picture Quality: VA display delivers awesome images with wide viewing angles . 16: 9 Full HD display for crisp detailed images . Effortlessly smooth gameplay with 75Hz refresh rate and Adaptive-Sync support. SmartImage game mode optimizes display for gamers. Features designed for y",
+        "citations": [
+          {
+            "citation_id": "4450ec61599a4556",
+            "claim": "This review supports the following need: LG ultrawide purchase, LG 38BN95C-W, renewed, 38-inch curved ultrawide, Thunderbolt 3",
+            "quote": "This is a beautiful monitor and competitively priced for a curved model.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B083FJ8TSJ"
+          },
+          {
+            "citation_id": "c0b1ac4b17574fa9",
+            "claim": "This review supports the following need: LG ultrawide purchase, LG 38BN95C-W, renewed, 38-inch curved ultrawide, Thunderbolt 3",
+            "quote": "  I have several other 4K monitors - a Samsung 28\" and a Monoprice 28\".",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B07VLJPZDR"
+          }
+        ]
+      },
+      {
+        "card_id": "c5fa11811ad6442a",
+        "title": "Sceptre Curved 24\" 75Hz Professional LED Monitor 1080p 98% sRGB HDMI VGA Build-in Speakers, Machine Black 2021",
+        "category": "monitors",
+        "price_usd": 99.97,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Sceptre Curved 24\" 75Hz Professional LED Monitor 1080p 98% sRGB HDMI VGA Build-in Speakers, Machine Black 2021 Anti-Flicker Provides a crisper picture by preventing the backlight from flickering periodically Multiple Ports Connect video and audio your way with HDMI and VGA Port, and Audio Jack inputs all available. Tilt With the ability to tilt 15 degrees backward and 5 degrees forward, the added tilt feature will provide multiple options for finding the optimum angle to view the screen so that work and browsing can be performed with ease. 75Hz Refresh Rate More than the standard refresh rate, 75Hz gives gamers an edge in visibility as frames transition instantly, leaving behind no blurred images Curve Monitor The curved display delivers a revolutionary visual experience with a leading 1800R screen curvature as the images appear to wrap around you for an in depth, immersive experience. 24\" Curved Full HD LED Monitor 1920 x 1080 FHD Resolution Up to 75Hz Refresh Rate Adaptive Sync Supported 1500R Curvature Built-In Speakers Brand: Sceptre Manufacturer: Sceptre",
+        "citations": [
+          {
+            "citation_id": "858cc2d41ca44383",
+            "claim": "This review supports the following need: LG ultrawide purchase, LG 38BN95C-W, renewed, 38-inch curved ultrawide, Thunderbolt 3",
+            "quote": "Great monitor at a great price.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B07H8P9QX2"
+          },
+          {
+            "citation_id": "500a431deacf4bf9",
+            "claim": "This review supports the following need: LG ultrawide purchase, LG 38BN95C-W, renewed, 38-inch curved ultrawide, Thunderbolt 3",
+            "quote": "<br />The curved monitors have made it easier on my eyes.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B07H8P9QX2"
+          }
+        ]
+      },
+      {
+        "card_id": "96de1da3a8e94b24",
+        "title": "SAMSUNG 23.5” CF396 Curved Computer Monitor, AMD FreeSync for Advanced Gaming, 4ms Response Time, Wide Viewing Angle, Ultra Slim Design, LC24F396FHNXZA, Black",
+        "category": "monitors",
+        "price_usd": 158.0,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "SAMSUNG 23.5” CF396 Curved Computer Monitor, AMD FreeSync for Advanced Gaming, 4ms Response Time, Wide Viewing Angle, Ultra Slim Design, LC24F396FHNXZA, Black IMMERSIVE VIEWING EXPERIENCE: The 1800R curvature of the screen lets you enjoy big, bold and stunning panoramic views while you work or play at home or the office SUPER SLIM DESIGN: Make a stylish statement with its ultra-slim and sleek profile; Monitor measures less than 0.5 inch thick and the simple circular stand adds a modern look to your space ADVANCED GAMING w/ AMD FREESYNC: This technology allows users to enjoy smooth images, even during the fastest moving scenes; It minimizes input latency, dramatically reduces image tearing and stutter FAST 4ms RESPONSE TIME: With its 4ms response rate, you'll see the fastest on-screen motion clearly and smoothly with less blur, judder, and ghosting, allowing players to experience their games at the highest level EYE SAVER MODE: Optimize your viewing comfort by reducing blue light emissions and flickers at the touch of a button; Read documents, play games, watch movies and edit photos for longer periods without worrying about eye strain or fatigue BRILLIANT PICTURE QUALITY: Experience vibrant, vivid colors with Samsung's Active Crystal Color technology; The excellent 3000:1 contras",
+        "citations": [
+          {
+            "citation_id": "e702ea8f8ef244a9",
+            "claim": "This review supports the following need: LG ultrawide purchase, LG 38BN95C-W, renewed, 38-inch curved ultrawide, Thunderbolt 3",
+            "quote": "Replaced older 27\" LG monitor with this one, really a big difference.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B01IPHVFUI"
+          },
+          {
+            "citation_id": "528cf8c7489c4719",
+            "claim": "This review supports the following need: LG ultrawide purchase, LG 38BN95C-W, renewed, 38-inch curved ultrawide, Thunderbolt 3",
+            "quote": " Maybe, I'll replace my other two monitors with curved screened ones too.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B01IPHVFUI"
+          }
+        ]
+      },
+      {
+        "card_id": "2cc8cd7e9dc34272",
+        "title": "LG 38BN95C-W 38 Inch UltraWide QHD+ IPS Curved Monitor with Thunderbolt 3 Connectivity, White/Silver (Renewed)",
+        "category": "monitors",
+        "price_usd": 949.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "LG 38BN95C-W 38 Inch UltraWide QHD+ IPS Curved Monitor with Thunderbolt 3 Connectivity, White/Silver (Renewed) 38\" Curved UltraWide QHD+ (3840 x 1600) Nano IPS Display DCI-P3 98% Color Gamut and VESA DisplayHDR 600 Thunderbolt 3 Connectivity with 94W PD IPS 1ms (GtG) 144Hz Refresh Rate NVIDIA G-SYNC Compatible This pre-owned or refurbished product has been professionally inspected and tested to work and look like new. How a product becomes part of Amazon Renewed, your destination for pre-owned, refurbished products: A customer buys a new product and returns it or trades it in for a newer or different model. That product is inspected and tested to work and look like new by Amazon-qualified suppliers. Then, the product is sold as an Amazon Renewed product on Amazon. If not satisfied with the purchase, renewed products are eligible for replacement or refund under the Amazon Renewed Guarantee. Brand: LG Manufacturer: LG",
+        "citations": []
+      }
+    ]
+  },
+  {
+    "case_id": "Q03",
+    "request": "Our podcast is moving into a shared studio. I'd like closed-back headphones intended for recording or podcast monitoring. Keep it within $135.",
+    "query": {
+      "category": "headphones",
+      "budget_usd": 135,
+      "budget_op": "lte",
+      "scenario": "podcast recording",
+      "must": [],
+      "preferences": [
+        "closed-back",
+        "studio or podcast use"
+      ]
+    },
+    "cards": [
+      {
+        "card_id": "4e2a7e7bb1f24ba1",
+        "title": "Philips M1MKIIWT/27 MKII Headphones with Mic, White",
+        "category": "headphones",
+        "price_usd": 72.39,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Philips M1MKIIWT/27 MKII Headphones with Mic, White Lighter voice coil for improved clarity and wider soundstage. Connectivity Technology: Wired Acoustically sealed to keep sound details in, noise out Bass Reflex System delivers clear, dynamic and balanced bass In-line control and mic switch between music and calls Double-layered ear shells engineered for sound precision Melding best-in-class sound and true comfort in an iconic design, the Philips Fidelio M1MKII is expertly engineered and crafted for high-definition music enjoyment. Its light yet sturdy design also ensures superb noise isolation on the go. Brand: PHILIPS Color: White Form Factor: Closed-back Item model number: M1MKIIWT/27 Manufacturer: Gibson Innovations Model Name: M1MKIIWT/27",
+        "citations": [
+          {
+            "citation_id": "30172bb6149649d4",
+            "claim": "This review supports the following need: podcast recording, closed-back, studio or podcast use",
+            "quote": " These would be great for studio work or pod casting since they replicate actual sound well.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B00V3A0LKA"
+          }
+        ]
+      },
+      {
+        "card_id": "cfbd18b23c71420f",
+        "title": "Califone 2924AVPV Deluxe Volume Control Mono Headphones",
+        "category": "headphones",
+        "price_usd": 22.31,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Califone 2924AVPV Deluxe Volume Control Mono Headphones Washes easily from skin and most machine washable clothing without leaving a stain ACMI certified Headphone is specially designed for easy maintenance in heavy-use classroom situations Country of origin: China Califone Deluxe Monaural Headphone features an adjustable headband with durable ABS ear cups and foam-filled, replaceable ear cushions. Headphone is specially designed for easy maintenance in heavy-use classroom situations. Monaural headphone comes with dynamic drivers having 600 Ohm impedance, 1/4 in plug, for use with mono cassette players/recorders, volume control and a 6 ft permanent coiled cord.. Brand: Califone Color: Beige Form Factor: Closed-back Item model number: 2924AVPV Manufacturer: School Specialty Model Name: Califone Deluxe Mono Headphones",
+        "citations": [
+          {
+            "citation_id": "b7db9c880e754df9",
+            "claim": "This review supports the following need: podcast recording, closed-back, studio or podcast use",
+            "quote": " They work great as monitoring headphones for a leak detector.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B0017NVNP0"
+          }
+        ]
+      },
+      {
+        "card_id": "524e363bd3ce44cd",
+        "title": "Perytong Sleep Headphones, Bluetooth Sports Headband Headphones with Ultra-Thin HD Stereo Speakers Perfect for Sleeping,Workout,Jogging,Yoga,Insomnia, Air Travel, Meditation",
+        "category": "headphones",
+        "price_usd": 19.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Perytong Sleep Headphones, Bluetooth Sports Headband Headphones with Ultra-Thin HD Stereo Speakers Perfect for Sleeping,Workout,Jogging,Yoga,Insomnia, Air Travel, Meditation 【Sleep Headphones & Sports Headband 2 in 1】Perytong Bluetooth headband allows you to listen to music without having to wear additional headphones, and protect you from being disturbed by your mess hair and sweat. Built-in microphone to let you won't miss any callings. Wireless sleep earbuds perfectly suitable for gym, workout, running, yoga, sports, other outdoor activities and take a nap indoors or in the office as a sleep mask with bluetooth headphones. 【Thin Speakers Perfect Headphones for Sleeping】Headband headphones bring you peaceful sleep all night, built-in 2 ultra-thin speakers, devices control module is in the middle of sleep headband, no press the ears. Noise cancelling headphones are comfortable enough to wear while lying down or sleeping on your side. The sleeping bluetooth headphones match for devices that support bluetooth 5.0. Sleep earphones compatible with Android and ios or any other smartphones, iPad, Tablets. 【Longer Service Time and Premium Audio】Sleeping headphones bluetooth 5.0 HiFi advanced sound technology wireless bluetooth headphones offer an upgraded rechargeable lithium battery, ",
+        "citations": [
+          {
+            "citation_id": "b31c6e1554de4d42",
+            "claim": "This review supports the following need: podcast recording, closed-back, studio or podcast use",
+            "quote": " Headphones move.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B07SHBQY7Z"
+          },
+          {
+            "citation_id": "08a70a08097343d2",
+            "claim": "This review supports the following need: podcast recording, closed-back, studio or podcast use",
+            "quote": "<br />Pro tip said a sleep timer or you will never know what episode of the podcast you're on.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B07SHBQY7Z"
+          }
+        ]
+      },
+      {
+        "card_id": "e3dda6df22534923",
+        "title": "WINONLY Sleep Headphones Wireless Bluetooth Headband - Valentines Day Gifts for Him Upgrade Soft Eye Mask for Sleeping Long Time Play Music Sport Headbands for Workout Running Yoga Unique for Men",
+        "category": "headphones",
+        "price_usd": 16.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "WINONLY Sleep Headphones Wireless Bluetooth Headband - Valentines Day Gifts for Him Upgrade Soft Eye Mask for Sleeping Long Time Play Music Sport Headbands for Workout Running Yoga Unique for Men Top Value from Editional Recommended [Multipurpose Bluetooth Headband Sleep Headphones] - Sleep Headphones & Sleep Eye Mask & Sports Headband 3 in 1. WINONLY Bluetooth headband allows you to listen to your music without having to additional headphones and protects you from being disturbed by your messy hair and sweat. Built-in microphone to let you won't miss any callings. Perfect for sports running yoga office airplane rest & most activities. Even if no play music, the eye cover is comfortable enough to sleep in any position [Longer Playtime and High-quality Playback] - WINONLY sleep headphones offer an upgraded USB chargeable battery, charging about 2-2.5H providing up to 12H playing time. Quality chip sets ensure clear sound and lossless music even if the headphones are in sports. There are built-in microphones and volume control buttons that enable users to answer hands-free phone calls and handle previous/next songs without having to use the phone. WINONLY Bluetooth headband brings you peaceful sleep all night [Super Comfy Soft & Breathable Headband] - WINONLY Bluetooth Headband sle",
+        "citations": [
+          {
+            "citation_id": "7594d78a8942410d",
+            "claim": "This review supports the following need: podcast recording, closed-back, studio or podcast use",
+            "quote": "  What I really wanted was comfortable speakers for podcasts as I go to sleep or do tasks or just enjoy!",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B07QLF7WHZ"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "Q23",
+    "request": "Can you find the BenQ PD3205U 32-inch 4K monitor with 65 W USB-C for under $700? I need that model for my desk.",
+    "query": {
+      "category": "monitors",
+      "budget_usd": 700,
+      "budget_op": "lt",
+      "scenario": "BenQ design monitor purchase",
+      "must": [],
+      "preferences": [
+        "BenQ PD3205U",
+        "32 inch",
+        "4K UHD",
+        "65 W USB-C"
+      ]
+    },
+    "cards": [
+      {
+        "card_id": "e1448914c21c45d2",
+        "title": "BenQ PD3205U Mac-Ready Monitor 32\" 4K UHD | 99% Rec.709 & sRGB | IPS | DeltaE ≤3 | ICC Sync | Calibration Report | AQCOLOR | Uniformity | HotKey Puck | Ergonomic | DisplayPort | USB-C (65W) | USB Hub",
+        "category": "monitors",
+        "price_usd": 699.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "BenQ PD3205U Mac-Ready Monitor 32\" 4K UHD | 99% Rec.709 & sRGB | IPS | DeltaE ≤3 | ICC Sync | Calibration Report | AQCOLOR | Uniformity | HotKey Puck | Ergonomic | DisplayPort | USB-C (65W) | USB Hub Made for Designers: 32 Inch 4K UHD IPS computer monitor is factory calibrated for color accuracy and comes with a report straight from the manufacturer Experience Excellent Color Coverage: 99% sRGB rec. 709 color gamut and average Delta E ≤3 for high color accuracy. CalMan and Pantone SkinTone validated. AQCOLOR Technology: Developed by BenQ that reproduces accurate colors on professional monitors. Work with colors you can trust. USB-C Connectivity: Synchronize images, videos, data and charge all of your mobile devices with an all-in-one cable and 90W power delivery Seamless Connectivity: Easily access content via HDMI, USB hub, and DP ports. Expand your workspace with our KVM switch, DualView, and more Ergonomic Design: Easily customize your workspace to fit what best works for you Tilt, pivot, swivel, and adjust the height of the monitor for optimal comfort. Built-In Speakers: Free up desk space with a built-in sound system that delivers premium audio. The PD3205U Professional 31.5\" 16:9 4K HDR IPS Monitor from BenQ features a 31.5\" IPS (In-Plane Switching) panel with a native reso",
+        "citations": [
+          {
+            "citation_id": "118fc91914c4492b",
+            "claim": "This review supports the following need: BenQ design monitor purchase, BenQ PD3205U, 32 inch, 4K UHD, 65 W USB-C",
+            "quote": " These monitors have a built in passive USB hub.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B09NF49CDZ"
+          }
+        ]
+      },
+      {
+        "card_id": "9f24e524bff54a3b",
+        "title": "INNOCN 27 Inch 4K Monitor Computer UHD 3840 x 2160 LCD IPS Display, HDR400, USB Type C DP HDMI PC Monitor, 1.07B+ Colors, Built-in Speakers, Pivot/Height Adjustable Stand, Black",
+        "category": "monitors",
+        "price_usd": 279.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "INNOCN 27 Inch 4K Monitor Computer UHD 3840 x 2160 LCD IPS Display, HDR400, USB Type C DP HDMI PC Monitor, 1.07B+ Colors, Built-in Speakers, Pivot/Height Adjustable Stand, Black 【27 Inch 4K Computer Monitor & Stunning Color Performance】INNOCN 27\" 4K UHD 3840*2160p monitor provide you top picture/video qulaity viewing experience, it delivers advanced IPS panel with LED Backlit Technology, 178° wide viewing angle and a frameless design, (Max)400nits brightness,1000:1 contrast ratio,1.07B(8bits+FRC)colors, 60hz refresh rate, ∆E＜2 【Powerful USB C, DP and HDMI Ports】27C1U-D USB computer monitor have richful interfaces: 1 x DP, 1 x USB C, 1 x HDMI, 1 x 3.5MM Audio Jack. We take away the traditional DVI/VGA ports and adopt much powerful USB Type C and DP interface, you can directly connect your USB C devices such as laptop, Mac, Phones, Tablets and more, It's much more convenient 【HDR 400 】INNOCN computer monitor adopt high dynamic range (HDR) technology with professional color gamut delivers contrast and color performance that meets the Display HDR 400, bring smooth images and video viewing experience 【Swivel & Height & Pivot Adjustment】INNOCN 27C1U-D 4K UHD computer monitor come with pivot adjustable stand: left/right: 45°, up/down±5\",Forward: 5°, Backward: 20°, Pivot: ±90°, Ergonomic",
+        "citations": [
+          {
+            "citation_id": "f3c0dc45fbce45fb",
+            "claim": "This review supports the following need: BenQ design monitor purchase, BenQ PD3205U, 32 inch, 4K UHD, 65 W USB-C",
+            "quote": " Have not used USB-C feature yet.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B09XTN21GL"
+          },
+          {
+            "citation_id": "90d0114f708f4f2e",
+            "claim": "This review supports the following need: BenQ design monitor purchase, BenQ PD3205U, 32 inch, 4K UHD, 65 W USB-C",
+            "quote": "good image, good mount, HDMI and DPort.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B09XTN21GL"
+          }
+        ]
+      },
+      {
+        "card_id": "7f6cfc3eb930483a",
+        "title": "PHILIPS 322E1C 32\" Super-Curved Frameless Monitor, Full HD VA, 104% sRGB, Adaptive-Sync 75Hz, VESA, 4Yr Advance Replacement Warranty, Black/Silver",
+        "category": "monitors",
+        "price_usd": 280.85,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "PHILIPS 322E1C 32\" Super-Curved Frameless Monitor, Full HD VA, 104% sRGB, Adaptive-Sync 75Hz, VESA, 4Yr Advance Replacement Warranty, Black/Silver Philips E-Line 32\" (31. 5 viewable) LED monitor with Full HD 1920x1080 Curved (1500R) VA panel for wide-viewing angles and accurate color reproduction (102% sRGB) with immersive viewing experience 4ms response time, 75Hz refresh rate and Adaptive-Sync technology provides fluid, artifact-free gaming performance HDMI, DisplayPort, VGA, and audio out connectivity + Wall mountable (VESA compatible) Peace of mind: Philips monitors come with 4-Year Advance Replacement in the United States, minimizing downtime Philips 322E1C 32\" Curved frameless monitor (E Line) . Simply immersive. The 32\" curved E line display offers a truly immersive experience in a stylish design. Experience crisp Full HD visuals, and smooth action with Adaptive-Sync technology. Curved design inspired by the world around us: 1500R Super-Curved display design for more immersive experience. Superb Picture Quality: VA display delivers awesome images with wide viewing angles . 16: 9 Full HD display for crisp detailed images . Effortlessly smooth gameplay with 75Hz refresh rate and Adaptive-Sync support. SmartImage game mode optimizes display for gamers. Features designed for y",
+        "citations": [
+          {
+            "citation_id": "deed21da2c564c9d",
+            "claim": "This review supports the following need: BenQ design monitor purchase, BenQ PD3205U, 32 inch, 4K UHD, 65 W USB-C",
+            "quote": "  I have several other 4K monitors - a Samsung 28\" and a Monoprice 28\".",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B07VLJPZDR"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "Q44",
+    "request": "There's no outlet by my back gate. Can you find a battery-powered outdoor Wi-Fi security camera with night vision for $50 or less?",
+    "query": {
+      "category": "cameras",
+      "budget_usd": 50,
+      "budget_op": "lte",
+      "scenario": "outdoor gate monitoring",
+      "must": [],
+      "preferences": [
+        "battery powered",
+        "outdoor Wi-Fi camera",
+        "night vision"
+      ]
+    },
+    "cards": [
+      {
+        "card_id": "d0d250d986ce4155",
+        "title": "6W Solar Panel for Outdoor Security Camera,Compatible with Rechargeable Battery Powered Surveillance Camera, Micro USB Solar Panel for Wyze cam Outdoor,Adjustable Mounting Bracket (1 Pack)",
+        "category": "cameras",
+        "price_usd": 22.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "6W Solar Panel for Outdoor Security Camera,Compatible with Rechargeable Battery Powered Surveillance Camera, Micro USB Solar Panel for Wyze cam Outdoor,Adjustable Mounting Bracket (1 Pack) 【Compatible Micro Port Camera】: This 6W solar panel is best compatible with wyze camera outdoor and is specially designed for wireless cameras for home security with micro ports and wireless doorbell camera ,also suit for other 5V rechargeable battery powered security cameras with micro USB interface. But pay attention to waterproof protection at the interface. note：this solar panel cannot be used with Arlo Pro 2 series cameras 【Continuous Solar Supply】:The micro usb Solar panel is equipped with 6W power output, which provides continuous solar energy for your rechargeable security camera during the day. This solar panel is time-saving and high-efficient,No need to spend effort charging the wireless camera frequently. It can provide continuous solar energy for your outdoor battery camera during the day, charging the battery which can work normally at night. 【360°Adjustable Bracket & 3M Power Cable】: 360°Adjustable mounting bracket gives you the freedom to position the solar panel to any angle and maximize the sun exposure. 3M power cable offers you flexibility when charging your camera indoor or",
+        "citations": [
+          {
+            "citation_id": "5278703264e74bce",
+            "claim": "This review supports the following need: outdoor gate monitoring, battery powered, outdoor Wi-Fi camera, night vision",
+            "quote": "I’m running a few Wyze cam outdoor V2 cameras.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B0B97BV6W6"
+          }
+        ]
+      },
+      {
+        "card_id": "3f41b132bda546a8",
+        "title": "SV3C WiFi Camera Outdoor, 1080P ONVIF Conformance Two-Way Audio Security Camera, Motion Detection IP Cameras, Night Vision Surveillance Alarm Cam for Indoor Outdoor, Support Max 128GB SD Card Record",
+        "category": "cameras",
+        "price_usd": 41.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "SV3C WiFi Camera Outdoor, 1080P ONVIF Conformance Two-Way Audio Security Camera, Motion Detection IP Cameras, Night Vision Surveillance Alarm Cam for Indoor Outdoor, Support Max 128GB SD Card Record 【Two-way Audio & HiP2P PC Software】: This 1080P outdoor security camera was updated with Microphone and Speaker, supports two-way audio. This outdoor camera allows you to communicate with people in the monitoring area when you’re away or busy. You also can connect and view this 1080P WiFi IP camera on SV3C HiP2P PC software. This 1080P wifi camera DOESN'T SUPPORT COLOR night vision! 【Motion Detection & Storage】: SV3C outdoor wifi camera will alert you through phone app or send one snapshot to email when motion is detected. Also, the wifi security camera supports multiple storage methods: FTP Storage, Micro SD Card(not included in the camera) Storage Up To 128GB, Local Disk and NVR. The SD card slot is on the IP camera body, remove the black cover, you will see the speaker and the card slot, see the left picture. 【Solid Structure & Waterproof】: The 1080P WiFi IP camera with sturdy metal housing, the waterproof level is up to ip66, which means the outdoor security camera is strong enough to withstand rough weather and Vandal Resistant, even in the storm and snowy weather. The direction ",
+        "citations": [
+          {
+            "citation_id": "f0c3b370d68a43b2",
+            "claim": "This review supports the following need: outdoor gate monitoring, battery powered, outdoor Wi-Fi camera, night vision",
+            "quote": "  Plus it has night vision!!!!",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B07789DM4R"
+          },
+          {
+            "citation_id": "e124f7451be643f4",
+            "claim": "This review supports the following need: outdoor gate monitoring, battery powered, outdoor Wi-Fi camera, night vision",
+            "quote": "  In the past I generally didn't reccomend wireless systems because the technology just wasn't perfected yet, but these wifi cameras changed all that.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B07789DM4R"
+          }
+        ]
+      },
+      {
+        "card_id": "be9279044619415a",
+        "title": "ZUMIMALL Outdoor Security Cameras, 2K FHD Battery Powered Wireless Indoor Surveillance Camera with Siren, Night Vision, PIR Motion Detection, Free Cloud Storage, IP66 Waterproof, 2.4G WiFi (No 5G)",
+        "category": "cameras",
+        "price_usd": 42.47,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "ZUMIMALL Outdoor Security Cameras, 2K FHD Battery Powered Wireless Indoor Surveillance Camera with Siren, Night Vision, PIR Motion Detection, Free Cloud Storage, IP66 Waterproof, 2.4G WiFi (No 5G) [2023 Updated 2K FHD Camera] Applying 2K 3MP lens, this wireless security camera has 4 times higher clarity than other 1080P outdoor cameras. Advanced infrared lights enable you to view stunning vision even at night. [AI Detection & Customized Areas] This outdoor security sends instant alerts to app when motion is detected. Support free AI detection to recognize person/pet/vehicle/packages. Also support customizing detection areas you want to receive notifications from. Siren can be activated automatically or manually to scare away intruders in 1 second! [No Wire, No Frequent Charge] With high-capacity battery, ZUMIMALL F5B security camera can standby 2-4 months after one full charge. Can be mounted everywhere without the restriction of power cord.(Note: Not support 24/7 recording.) [Free Cloud Storage & Live View] The camera supports lifetime 7-day cloud loop recording for 6s with no subscription.(The longest among the market) Also support max 128GB Micro SD card(Not included). You can know what happens around your house anytime through live stream. The security camera can be shared to",
+        "citations": [
+          {
+            "citation_id": "ff2e9b5082114747",
+            "claim": "This review supports the following need: outdoor gate monitoring, battery powered, outdoor Wi-Fi camera, night vision",
+            "quote": " The night vision is good.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B07PM2NBGT"
+          },
+          {
+            "citation_id": "726f9268a3cb4eb1",
+            "claim": "This review supports the following need: outdoor gate monitoring, battery powered, outdoor Wi-Fi camera, night vision",
+            "quote": "<br />After a long search, I found this camera, equipped with night vision and advanced PIR motion detection are great advantage,<br />Two-Way Talk Speaker MIC is really helpful in case it is used as a baby monitor<br /> It comes up with IP65 Weatherproof Certified, so rain or shine I can leave it outdoor.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B07PM2NBGT"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "Q01",
+    "request": "I'm tutoring from a classroom computer that has a single headset jack. Can you find me a headset with a boom mic and one TRRS plug for $20 or less?",
+    "query": {
+      "category": "headphones",
+      "budget_usd": 20,
+      "budget_op": "lte",
+      "scenario": "online tutoring",
+      "must": [],
+      "preferences": [
+        "boom microphone",
+        "single TRRS plug"
+      ]
+    },
+    "cards": [
+      {
+        "card_id": "73b464412b054771",
+        "title": "iClever HS01 Food Grade Kids Headphones with Microphone, 85/94dB Volume Limiter, Cat Ear Headphones for Kids Boys Girls, Wired Childrens Headphones for School/Travel/Tablet/E-Learning/iPad, Green",
+        "category": "headphones",
+        "price_usd": 18.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "iClever HS01 Food Grade Kids Headphones with Microphone, 85/94dB Volume Limiter, Cat Ear Headphones for Kids Boys Girls, Wired Childrens Headphones for School/Travel/Tablet/E-Learning/iPad, Green The Safest Option - iClever Boostcare kids headphones are generously recommended to protect vulnerable and sensitive ears with adjustable 85dB/94dB volume limiting. Study mode or travel mode, choose one you like. Built-in Microphone is another bonus. Hands-free call, no problem. Adjustable Headband with Unimaginable Toughness - iClever toddler headphones survive the hard treatment of little kids. The headband is twistable and also easy to adjust. It is flexible to accommodate a wide range of head sizes. Soft earmuffs deliver comfortable feelling while listening. There is very little clamping pressure. Start From Health - iClever headphone for kids adopts high quality food grade materials. Namely, it is made of nontoxic materials and designed to withstand the environment of intended use. All of these can be traced to be the health of kids. It won't cause any negative effect to your kids even with long time wearing and touching. Playful Cat-Inspired Design - Combining high quality audio with unique fashion, iClever children headphones are finished with two cat ears on the top of the headba",
+        "citations": [
+          {
+            "citation_id": "afb00905f6a14abc",
+            "claim": "This review supports the following need: online tutoring, boom microphone, single TRRS plug",
+            "quote": "<br /><br />Update 2017-03-12<br />------------------------------<br /><br />A couple weeks after posting the review, the company sent me new headphones for not just this one, but also the ones I bought for my son.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B01JLURR2S"
+          },
+          {
+            "citation_id": "f441991920914a40",
+            "claim": "This review supports the following need: online tutoring, boom microphone, single TRRS plug",
+            "quote": "My daughter loves these headphones.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B01MXXPA93"
+          }
+        ]
+      },
+      {
+        "card_id": "debf0972174b4b34",
+        "title": "Perytong Sleep Headphones, Bluetooth Sports Headband Headphones with Ultra-Thin HD Stereo Speakers Perfect for Sleeping,Workout,Jogging,Yoga,Insomnia, Air Travel, Meditation",
+        "category": "headphones",
+        "price_usd": 19.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Perytong Sleep Headphones, Bluetooth Sports Headband Headphones with Ultra-Thin HD Stereo Speakers Perfect for Sleeping,Workout,Jogging,Yoga,Insomnia, Air Travel, Meditation 【Sleep Headphones & Sports Headband 2 in 1】Perytong Bluetooth headband allows you to listen to music without having to wear additional headphones, and protect you from being disturbed by your mess hair and sweat. Built-in microphone to let you won't miss any callings. Wireless sleep earbuds perfectly suitable for gym, workout, running, yoga, sports, other outdoor activities and take a nap indoors or in the office as a sleep mask with bluetooth headphones. 【Thin Speakers Perfect Headphones for Sleeping】Headband headphones bring you peaceful sleep all night, built-in 2 ultra-thin speakers, devices control module is in the middle of sleep headband, no press the ears. Noise cancelling headphones are comfortable enough to wear while lying down or sleeping on your side. The sleeping bluetooth headphones match for devices that support bluetooth 5.0. Sleep earphones compatible with Android and ios or any other smartphones, iPad, Tablets. 【Longer Service Time and Premium Audio】Sleeping headphones bluetooth 5.0 HiFi advanced sound technology wireless bluetooth headphones offer an upgraded rechargeable lithium battery, ",
+        "citations": [
+          {
+            "citation_id": "07dc51b3c4064edc",
+            "claim": "This review supports the following need: online tutoring, boom microphone, single TRRS plug",
+            "quote": " Headphones move.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B07SHBQY7Z"
+          }
+        ]
+      },
+      {
+        "card_id": "e34c8b86348747a7",
+        "title": "iRAG J01 Kids Headphones Foldable Stereo Tangle-Free 5ft Long Cord 3.5mm Jack Plug in Wired On-Ear Headset for Children/Teens/Boys/Girls/iPad/School/Kindle/Travel/Plane/Tablet (Lavender)",
+        "category": "headphones",
+        "price_usd": 13.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "iRAG J01 Kids Headphones Foldable Stereo Tangle-Free 5ft Long Cord 3.5mm Jack Plug in Wired On-Ear Headset for Children/Teens/Boys/Girls/iPad/School/Kindle/Travel/Plane/Tablet (Lavender) 24-Month Hassle-Free Warranty, Easy to Reach Customer Service. Designed for kids ages 3 to 16, little or older kids, girls, boys, children, toddlers, home/online school, training, long plane or car rides. On-ear headphones have padded soft cushions with a semi-gloss finish for a comfortable fit. The headband is adjustable and flexible to fit most head sizes. The headphones can also be folded in, making it small and compact for easy storage. The cord is a 5 feet long durable nylon braided cable that prevents tangling. There is no microphone, remote or volume control on these headphones but you can still speak into the device's mic that you are plugged into. The receiving end will hear you through the device mic's. Kid-friendly and easy plug in. Compatible with all devices that have a 3.5mm audio port such as smartphones, Chromebooks, iPads, tablets, computers, laptops, Kindle, all Amazon Fire. For Apple iPhones 7 and above, iPad Pro 11 and 12.9 year 2020 models, you will need a lightning to 3.5mm jack adapter. Not Bluetooth headphones. Brand: IRAG Color: Lavender Form Factor: On Ear Item model num",
+        "citations": [
+          {
+            "citation_id": "b6a16125f7314c8b",
+            "claim": "This review supports the following need: online tutoring, boom microphone, single TRRS plug",
+            "quote": "My daughter loves her headphones",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B07TK2XCBX"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "Q13",
+    "request": "I enter invoice totals all day. Find me a wired USB keyboard with a dedicated number pad for $18 or less.",
+    "query": {
+      "category": "keyboard",
+      "budget_usd": 18,
+      "budget_op": "lte",
+      "scenario": "invoice data entry",
+      "must": [
+        {
+          "field": "number_pad",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "preferences": [
+        "wired USB",
+        "dedicated number pad"
+      ]
+    },
+    "cards": [
+      {
+        "card_id": "48ab5026c5114dfb",
+        "title": "Keluowan Wireless Keyboard Slim USB 2.4GHZ Full Size Wireless Keyboards Ergonomic Design with Numeric Keypad for Computer Laptop Desktop PC Surface Smart TV and Windows XP/10/8/7, Silver",
+        "category": "keyboard",
+        "price_usd": 15.99,
+        "model_or_variant": null,
+        "attributes": {
+          "number_pad": {
+            "value": true,
+            "source_field": "features[3]",
+            "source_text": "⌨【FULL SIZE & SENSITIVELY RESPONSIVE】A full-size keyboard with a convenient numeric keypad and multi-function keys to improve work efficiency. It features with hotkeys like Mute, play/pause, backward and forward, volume up and down, helping you to increase your workflow and productivity."
+          }
+        },
+        "product_text": "Keluowan Wireless Keyboard Slim USB 2.4GHZ Full Size Wireless Keyboards Ergonomic Design with Numeric Keypad for Computer Laptop Desktop PC Surface Smart TV and Windows XP/10/8/7, Silver 📜【ERGONOMIC & SLIM DESIGN】This keyboard comes with feet and non-slip silicone pads to keep it at the optimal tilt while preventing sliding and wrist injuries after long sessions of typing. The wireless keyboard's slim design ensures that it can be tucked easily into a backpack or the pocket of your laptop. 📶【2.4GHZ WIRELESS TECH & MULTI-DEVICE CONNECTION】The 2.4Ghz wireless technology is that offering approximately 32ft of the range which decreases the number of long cords that you may have to use with your devices, where there is no worry about carrying the extra leads. making it a perfect choice for iMac, MacBook, Laptop, PC, Windows, IOS, Mac OS, Android. 💻【SCISSOR MECHANISM & LOW PROFILE KEYSTROKES】This wireless keyboard equips Scissor-switch construction low-profile keys, silent to press and rebound quickly, improving your work efficiency. The scissor mechanism beneath each key provides you with a remarkably comfortable and precise typing experience. ⌨【FULL SIZE & SENSITIVELY RESPONSIVE】A full-size keyboard with a convenient numeric keypad and multi-function keys to improve work efficiency. ",
+        "citations": []
+      },
+      {
+        "card_id": "1da2d80fb9894a42",
+        "title": "Verbatim Slimline Wired Keyboard USB Plug-and-Play Numeric Keypad Adjustable Tilt Legs Corded Full-Size Computer Keyboard Compatible with PC, Laptop - Frustration Free Packaging Black 99201",
+        "category": "keyboard",
+        "price_usd": 10.0,
+        "model_or_variant": "B017M4IX8W",
+        "attributes": {
+          "number_pad": {
+            "value": true,
+            "source_field": "features[0]",
+            "source_text": "Affordable, corded keyboard featuring slim design and full numeric keypad"
+          }
+        },
+        "product_text": "Verbatim Slimline Wired Keyboard USB Plug-and-Play Numeric Keypad Adjustable Tilt Legs Corded Full-Size Computer Keyboard Compatible with PC, Laptop - Frustration Free Packaging Black 99201 Affordable, corded keyboard featuring slim design and full numeric keypad Low-profile, advanced tactile keys for quiet, comfortable typing Adjustable tilt legs for added comfort Simple, plug and play USB corded connection; Compatible with Windows, MacOS, Chrome OS, Linux Kernel 2.6 and higher Verbatim has been a leader in data storage technology since 1969, and guarantees this product with a 1-year limited warranty and technical support Looking for an affordable keyboard that still provides a better typing experience? Try Verbatim’s Slimline Corded USB Keyboard – it’s sleek, yet sturdy, with convenient plug and play USB connectivity. The Slimline Corded Keyboard features low-profile keys and adjustable tilt legs for quiet, comfortable typing. The layout features a full numeric keypad and full-size function keys, all within a slim, efficient design that frees up space on your desktop. Compatible with both Windows and Mac operating systems, the Slimline Corded USB Keyboard is a great addition to any corporate or home office workspace. Package Includes: Slimline Corded USB Keyboard Brand: Verbati",
+        "citations": [
+          {
+            "citation_id": "1d0a0945b3cd4317",
+            "claim": "This review supports the following need: invoice data entry, wired USB, dedicated number pad",
+            "quote": " Good keyboard for the price, but had I known these things I would have spent $5 more for a normal keyboard.",
+            "claim_scope": "displayed_variant",
+            "displayed_variant": "B017M4IX8W",
+            "cited_variant": "B017M4IX8W"
+          },
+          {
+            "citation_id": "9571d68151654fde",
+            "claim": "This review supports the following need: invoice data entry, wired USB, dedicated number pad",
+            "quote": " I really love this keyboard.",
+            "claim_scope": "displayed_variant",
+            "displayed_variant": "B017M4IX8W",
+            "cited_variant": "B017M4IX8W"
+          }
+        ]
+      },
+      {
+        "card_id": "98de368d5a2c43c7",
+        "title": "Wireless Keyboard and Mouse Combo, Compact Wireless Keyboard and Mouse Set 2.4G Ultra-Thin Sleek Design for Windows, Computer, Desktop, PC, Notebook, Laptop (Black01)",
+        "category": "keyboard",
+        "price_usd": 14.99,
+        "model_or_variant": null,
+        "attributes": {
+          "number_pad": {
+            "value": true,
+            "source_field": "features[3]",
+            "source_text": "The keyboard with numeric keypad and 12 multi-media hot keys instant access your music, internet, volume etc. (The hot-keys not fully compatible with Mac OS),"
+          }
+        },
+        "product_text": "Wireless Keyboard and Mouse Combo, Compact Wireless Keyboard and Mouse Set 2.4G Ultra-Thin Sleek Design for Windows, Computer, Desktop, PC, Notebook, Laptop (Black01) The wireless keyboard mouse set is specially designed for office. Our keys structure has been redesigned with low noise processing, it can provide an ultra silent experience without any annoying keystroke noise. connect your portable keyboard and mouse to one USB receiver(The Nano receiver just snap in the storage of keyboard near battery compartment. Keyboard mouse noise reduced keys and the silent click of the quiet mouse will allow you to do your job without disturbing anyone. The keyboard with numeric keypad and 12 multi-media hot keys instant access your music, internet, volume etc. (The hot-keys not fully compatible with Mac OS), The keyboard and mouse combo includes a full-size keyboard and a high sensitivity mouse. Brand: Guiheng Color: Black01 Compatible Devices: Laptop, Personal Computer Manufacturer: Guiheng",
+        "citations": [
+          {
+            "citation_id": "6d9b2accf84c4c95",
+            "claim": "This review supports the following need: invoice data entry, wired USB, dedicated number pad",
+            "quote": " Also, they placed backspace twice (one in the conventional place and in the number pad under + sign.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B0BKJWY3SC"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "Q09",
+    "request": "I take a loud bus twice a day. I'd like completely wireless in-ear buds with active noise cancellation and a charging case for no more than $45.",
+    "query": {
+      "category": "earbuds",
+      "budget_usd": 45,
+      "budget_op": "lte",
+      "scenario": "bus commute",
+      "must": [],
+      "preferences": [
+        "true wireless",
+        "active noise cancellation",
+        "charging case"
+      ]
+    },
+    "cards": [
+      {
+        "card_id": "7f477190fd4945db",
+        "title": "JLab Audio JBuds Pro Bluetooth Wireless Signature Earbuds | Titanium 10mm Drivers | 6-Hour Battery Life | Music Controls | Noise Isolation | Bluetooth 4.1 Extra Gel Tips and Cush Fins | Black/Purple",
+        "category": "earbuds",
+        "price_usd": 19.87,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "JLab Audio JBuds Pro Bluetooth Wireless Signature Earbuds | Titanium 10mm Drivers | 6-Hour Battery Life | Music Controls | Noise Isolation | Bluetooth 4.1 Extra Gel Tips and Cush Fins | Black/Purple PREMIUM SOUND QUALITY: These earbuds use 10 mm sound drivers to deliver full range audio with deep bass all in a compact size. The design of the JBuds Pro helps block out ambient sounds so that you can listen to your music/video’s comfortability in public places such as trains and buses. 6-HOUR PLAYTIME: Keep your music hassle-free by wirelessly linking your Bluetooth enabled device and streaming from up to 30 feet away. With up to 6 hours Bluetooth playtime of mind-blowing sound that’ll leave you with good vibes all day long. COMFORTABLE FIT: The earbuds fit perfectly in your ears and provide a comfortable listening experience you can use all day. 3 soft silicone gel tips provide a super comfortable, noise-reducing fit and 2 Cush Fins guarantee a perfect fit. TAKE CONTROL: The JBuds Pro are built with and in-line remote and microphone, so you can control the volume, skip tracks, activate Siri, Google Assistant and answering or hanging up calls all without taking out your phone. TWO YEAR WARRANTY/30 DAY GUARANTEE -We are so sure you’ll be happy with your purchase that we offer a “30-D",
+        "citations": [
+          {
+            "citation_id": "656fe5b4570046e4",
+            "claim": "This review supports the following need: bus commute, true wireless, active noise cancellation, charging case",
+            "quote": "  They arent perfect noise cancelling, but I have used them on a number of occasions as ear plugs for work.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B072BM7VQX"
+          }
+        ]
+      },
+      {
+        "card_id": "70ea4379a8c648af",
+        "title": "Skullcandy Jib True Wireless Earbud with Microphone / 22 Hour Battery Life / Use with iPhone and Android / Best for Gym, and Gaming / Bluetooth Earbud Headphones - Black/Orange",
+        "category": "earbuds",
+        "price_usd": 28.79,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Skullcandy Jib True Wireless Earbud with Microphone / 22 Hour Battery Life / Use with iPhone and Android / Best for Gym, and Gaming / Bluetooth Earbud Headphones - Black/Orange Supreme Sound - Powered by 6mm drivers the Jib features dynamic audio with gnarly bass and a wide sound range. The earbuds also feature bluetooth 5.0 for a strong signal making sure you can listen to your music or take phone calls interruption free. 22 Hours of Play - With a 55mAh battery in the earbud and 500 mAh in the charging case you'll get a whopping 22 hours of charge total, 6 in the earbuds and 16 in the case. Use the included charging case for on the go charging as well as safe storage for your earbuds. Dual Microphones - keeping you sounding extra clear while on calls or talking to your best friend Siri. Dual mics also means you can have 1 ear open and 1 earbud in while on calls to keep aware of your surroundings. Small, Medium, Large Ears - Included in the Jib is 3 different eargel tips to make sure you have comfy noise isolating fit. The earbuds are super lightweight and water/dust resistant perfect for the active person! Buy With Confidence - 1 year manufacturer's warranty included with the Jib, be sure to wear your earbuds with full confidence. Experience total freedom on a budget with Jib Tr",
+        "citations": [
+          {
+            "citation_id": "e79b7c4464ef4e71",
+            "claim": "This review supports the following need: bus commute, true wireless, active noise cancellation, charging case",
+            "quote": "<br /><br />I dont know if its true noise canceling, but the buds are tight enough you dont get outside noise.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B08VSD2LGZ"
+          }
+        ]
+      },
+      {
+        "card_id": "7a35b44775ba47b6",
+        "title": "PALOVUE Wireless Earbuds Bluetooth Headphones, Wireless Earphones CVC8.0 Noise Cancelling Earbuds with Touch Control and 4 Mic for Clearer Call, Deep Bass Stereo in-Ear Headphones Qualcomm CSR Chip",
+        "category": "earbuds",
+        "price_usd": 13.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "PALOVUE Wireless Earbuds Bluetooth Headphones, Wireless Earphones CVC8.0 Noise Cancelling Earbuds with Touch Control and 4 Mic for Clearer Call, Deep Bass Stereo in-Ear Headphones Qualcomm CSR Chip [Qualcomm CSR & BLUETOOTH 5.0] The latest Bluetooth 5.0 and Qualcomm chipset QCC3020 technology provides a fast, stable and crystal clear connection, aptX HD sound quality transmission, and longer battery life & range (up to 32.8 feet) [Dual Mic & CVC 8.0 Algorithm] CVC 8.0 Noise Cancelling technology effectively reduce the external noise and enjoy the calling immersive sound everywhere and anytime with outstanding clarity even in a loud environment [Ergonomic Design & 5 Sizes Ear-tips] Designed with human cochlea structure and 5 pairs of gel-flexible silicone ear-caps ensure iSound fit comfortably and entirely to your ears, no hurts even for long time use [One-step Reconnection & One-touch Operation] Just open the charging case and they will automatically connect to your phone (after being paired the first time) and can manage audio playback & calls with the multi-function touch panel and microphone on each earbud effortlessly [24H Playing Time & Enhanced by PALOVUE iSound APP ] PALOVUE wireless charging case keeps you and your iSound on the go, up to 24 hours of wireless playtime wit",
+        "citations": [
+          {
+            "citation_id": "77edc986fb8a42f4",
+            "claim": "This review supports the following need: bus commute, true wireless, active noise cancellation, charging case",
+            "quote": "<br /><br />My neighbor thought it was ignoring him but I just didn’t hear him - these have good noise cancellation.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B09GK41R4L"
+          }
+        ]
+      },
+      {
+        "card_id": "198942e08b304f6d",
+        "title": "ZIUTY Wireless Earbuds, Bluetooth 5.3 Headphones 50H Playtime with LED Digital Display Charging Case, IPX5 Waterproof Earphones with Mic for Android iOS Cell Phone Computer Laptop Sports (White)",
+        "category": "earbuds",
+        "price_usd": 19.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "ZIUTY Wireless Earbuds, Bluetooth 5.3 Headphones 50H Playtime with LED Digital Display Charging Case, IPX5 Waterproof Earphones with Mic for Android iOS Cell Phone Computer Laptop Sports (White) LED Digital Display & 50H Play Time - The digital LED power display on the outside of the case facilitates easily manage of power, and the 400mAh battery capacity of the charging case provides five full charges for both 40mAh earbuds, each lasting play to five hours on a single charge. hence by taking turns, ZIUTY wireless ear buds can keep up with your rhythm for 50 hours long. Leading Bluetooth Technology - Featuring advanced Bluetooth V5.3 technology, headphones greatly improves transmission speed and reduces sound signal loss, providing you with a stable and low latency listening experience within 15 meters range. Immersive Sound and Clear Calls - True wireless headphones offer superior full-bodied sound quality. immersing yourself in a concert-like three-dimensional soundstage effect whether you're at the gym, office, bus, or home. Each earbud has a built-in microphone for phone calls. IPX5 Waterproof - Made of carefully selected premium nano-materials to prevent the wireless earbuds from being damaged by sweat. IPX5 waterproof wireless earbuds enable you easily control the pace whil",
+        "citations": [
+          {
+            "citation_id": "b0c8f4c5de454967",
+            "claim": "This review supports the following need: bus commute, true wireless, active noise cancellation, charging case",
+            "quote": "Case is broken, earbuds now useless.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B0B9RJ68BV"
+          },
+          {
+            "citation_id": "df5d31f5042d4e6c",
+            "claim": "This review supports the following need: bus commute, true wireless, active noise cancellation, charging case",
+            "quote": "ZIUTY Wireless Earbuds is ordered.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B0B9RJ68BV"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "Q48",
+    "request": "Does this catalog have a Nikon D800E body on its own for $600 or less? The E model is required because I'm replacing a broken D800E.",
+    "query": {
+      "category": "cameras",
+      "budget_usd": 600,
+      "budget_op": "lte",
+      "scenario": "Nikon camera body replacement",
+      "must": [],
+      "preferences": [
+        "Nikon D800E",
+        "body only"
+      ]
+    },
+    "cards": [
+      {
+        "card_id": "0f1867d525c745c1",
+        "title": "Wyze Cam Outdoor Starter Bundle (Base Station and 1 Cam), 1080p HD Indoor/Outdoor Wire-Free Smart Home Camera with Night Vision, 2-Way Audio, Works with Alexa & Google Assistant, White with Camo Skin",
+        "category": "cameras",
+        "price_usd": 66.5,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Wyze Cam Outdoor Starter Bundle (Base Station and 1 Cam), 1080p HD Indoor/Outdoor Wire-Free Smart Home Camera with Night Vision, 2-Way Audio, Works with Alexa & Google Assistant, White with Camo Skin Battery powered and wire-free: Mount it anywhere and leave it there. Get up to 6 months battery life on a single charge. Easy installation: Skip running wires or searching for outlets. Friendly step-by-step guides in the Wyze app make wireless DIY install a breeze. Protect every corner of your home: Connect up to 4 cameras to a single base station and view all video streams in the Wyze app. Smart security: Get notified about movement with a PIR sensor that senses body heat. Set custom detection zones. Person and package detection available with CamPlus. IP65 weather resistance: Built to perform even in the harshest conditions. Our customers have inspired us over the last two years with videos of meteors racing across the sky, sunsets over mountain ranges we thought only existed in movies, and visits from mother nature in the form of wildlife and spectacular lightning storms. They’ve stretched the limits of our indoor camera with use cases we never anticipated and conditions we thought impossible. They made makeshift outdoor housings out of milk jugs, 3D printings, and bird houses. Th",
+        "citations": [
+          {
+            "citation_id": "b8a823f5221f485c",
+            "claim": "This review supports the following need: Nikon camera body replacement, Nikon D800E, body only",
+            "quote": "  If that worked I would definitely buy more of these cameras.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B08FFJWQY1"
+          },
+          {
+            "citation_id": "6318ee1c6cd24058",
+            "claim": "This review supports the following need: Nikon camera body replacement, Nikon D800E, body only",
+            "quote": " Purchased base w/camera and 2 additional cameras.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B08FFK9ZYR"
+          }
+        ]
+      },
+      {
+        "card_id": "b9452c9041aa4b3a",
+        "title": "ZUMIMALL Outdoor Security Cameras, 2K FHD Battery Powered Wireless Indoor Surveillance Camera with Siren, Night Vision, PIR Motion Detection, Free Cloud Storage, IP66 Waterproof, 2.4G WiFi (No 5G)",
+        "category": "cameras",
+        "price_usd": 42.47,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "ZUMIMALL Outdoor Security Cameras, 2K FHD Battery Powered Wireless Indoor Surveillance Camera with Siren, Night Vision, PIR Motion Detection, Free Cloud Storage, IP66 Waterproof, 2.4G WiFi (No 5G) [2023 Updated 2K FHD Camera] Applying 2K 3MP lens, this wireless security camera has 4 times higher clarity than other 1080P outdoor cameras. Advanced infrared lights enable you to view stunning vision even at night. [AI Detection & Customized Areas] This outdoor security sends instant alerts to app when motion is detected. Support free AI detection to recognize person/pet/vehicle/packages. Also support customizing detection areas you want to receive notifications from. Siren can be activated automatically or manually to scare away intruders in 1 second! [No Wire, No Frequent Charge] With high-capacity battery, ZUMIMALL F5B security camera can standby 2-4 months after one full charge. Can be mounted everywhere without the restriction of power cord.(Note: Not support 24/7 recording.) [Free Cloud Storage & Live View] The camera supports lifetime 7-day cloud loop recording for 6s with no subscription.(The longest among the market) Also support max 128GB Micro SD card(Not included). You can know what happens around your house anytime through live stream. The security camera can be shared to",
+        "citations": [
+          {
+            "citation_id": "40eeadf249094c7f",
+            "claim": "This review supports the following need: Nikon camera body replacement, Nikon D800E, body only",
+            "quote": " Thank you to the camera company for all the help.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B07PM2NBGT"
+          }
+        ]
+      },
+      {
+        "card_id": "606c16329fd14b81",
+        "title": "Nikon D3200 24.2 MP CMOS Digital SLR Camera with 18-55mm and 55-200mm VR DX NIKKOR Dual Zoom Lens Bundle (Certified Refurbished)",
+        "category": "cameras",
+        "price_usd": 499.0,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Nikon D3200 24.2 MP CMOS Digital SLR Camera with 18-55mm and 55-200mm VR DX NIKKOR Dual Zoom Lens Bundle (Certified Refurbished) Item Package Quantity - 1 Product Type - CAMERA DIGITAL Still Resolution - 24.2 Mega Pixels Special Feature - Expandable This pre-owned or refurbished product has been professionally inspected and tested to work and look like new. How a product becomes part of Amazon Renewed, your destination for pre-owned, refurbished products: A customer buys a new product and returns it or trades it in for a newer or different model. That product is inspected and tested to work and look like new by Amazon-qualified suppliers. Then, the product is sold as an Amazon Renewed product on Amazon. If not satisfied with the purchase, renewed products are eligible for replacement or refund under the Amazon Renewed Guarantee. Brand: Nikon Color: Black Form Factor: DSLR Model Name: D3200",
+        "citations": [
+          {
+            "citation_id": "9b58bb873f974f07",
+            "claim": "This review supports the following need: Nikon camera body replacement, Nikon D800E, body only",
+            "quote": "  The camera body with new lens makes beautiful photos for my safari.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B007VGGHW6"
+          },
+          {
+            "citation_id": "20f21c5ec6494f6f",
+            "claim": "This review supports the following need: Nikon camera body replacement, Nikon D800E, body only",
+            "quote": "  You would be wiser to buy the camera body and then choose the lenses.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B007VGGHW6"
+          }
+        ]
+      },
+      {
+        "card_id": "d0a97d0dee28466e",
+        "title": "Nikon Coolpix L330 Digital Camera (Black)",
+        "category": "cameras",
+        "price_usd": 169.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Nikon Coolpix L330 Digital Camera (Black) NIKKOR lens with 26x optical zoom; 4.0-104.0 mm (35mm [135] format equivalent: 22.5-585 mm), f/3.1-5.9 Digital zoom magnification Up to 4x (35mm [135] format equivalent: Approx. 2340 mm) Storage media \tSD/SDHC/SDXC memory cards Includes Four LR6/L40 (AA-size) alkaline batteries, UC-E16 USB Cable, Camera Strap, LC-CP25 Lens Cap (with cord), ViewNX 2 CD Power sources AA-size batteries 26X Zoom 35MM. Full HD 720PNote: This camera is powered by AA batteries readily available almost anywhere. Brand: Nikon Color: Black Form Factor: Compact Model Name: Nikon Coolpix L330",
+        "citations": [
+          {
+            "citation_id": "01a41505659746dc",
+            "claim": "This review supports the following need: Nikon camera body replacement, Nikon D800E, body only",
+            "quote": " BTW/FYI: The Amazon rating system kept me from giving Nikon a three point five.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B00HQDBLDO"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "Q21",
+    "request": "I need a basic 22-inch screen for email and spreadsheets at a spare desk. A 22-inch LED-lit desktop monitor up to $60 is enough.",
+    "query": {
+      "category": "monitors",
+      "budget_usd": 60,
+      "budget_op": "lte",
+      "scenario": "spare home-office desk",
+      "must": [],
+      "preferences": [
+        "22 inch",
+        "LED-lit desktop monitor"
+      ]
+    },
+    "cards": [
+      {
+        "card_id": "a172203c93f340be",
+        "title": "ViewSonic VA2251M-LED 22-Inch Screen LED-Lit Monitor",
+        "category": "monitors",
+        "price_usd": 60.0,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "ViewSonic VA2251M-LED 22-Inch Screen LED-Lit Monitor 22\" (21.5 Vis) Full HD 1080p LED; Uniform, Thin Bezel Design 10M:1 Dynamic Contrast Ratio; Integrated stereo speakers Automatic Aspect Ratio Adjustment; DVI and VGA inputs (DVI cable not included) Energy Star and TCO Certified VESA mountable 100mm x 100mm Product Description ViewSonic’s new VA2251m-LED features an LED backlight 22\" (21.5 Vis) thin bezel widescreen monitor with integrated speakers. Mercury-free design offers full HD 1920x1080 resolution, 10M:1 Dynamic Contrast Ratio, DVI and VGA inputs, 5ms response time, VESA mountable matte finish design. The auto aspect ratio adjust feature automatically senses the input single and will not stretch a 4:3 signal but instead will position the image in the middle of the screen with side bars. A 3 year warranty, Energy Star certification, along with the industry’s best pixel performance policy, and energy saving Eco mode make the VA2251m-LED a great long-term investment. Amazon.com The ViewSonic VA2251m-LED features a LED backlight 22” (21.5” viewable) thin bezel widescreen monitor with integrated speakers. The VA2251m-LED features an environmentally-friendly mercury-free design with Full HD 1920x1080 resolution, 10,000,000:1 MEGA Dynamic Contrast Ratio, DVI and VGA inputs, 5ms r",
+        "citations": []
+      },
+      {
+        "card_id": "b96072774946499b",
+        "title": "Dell E E1912H 19\" Widescreen LED LCD Monitor",
+        "category": "monitors",
+        "price_usd": 59.99,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "Dell E E1912H 19\" Widescreen LED LCD Monitor Dell E Series E1912H 18.5\" Monitor with LED. baklit, baack lights Be bold. Be productive. Be brilliant Help improve productivity and add value across your organization with the E1912H 18.5\" Monitor with LED backlight. Enjoy reliable performance and energy-conscious features that are ENERGY STAR compliant. Good for business, any way you look at it Smart-looking and smart-working, this widescreen monitor is designed to deliver vivid high-definition graphics (1366x768) with 82% color gamut. Plus you get business-friendly, energy-conscious features and an enduring value. See efficiency in a new light The value-packed, budget-friendly E1912H monitor with LED can help your business realize a new level of productivity. Look to it to keep pace with the day-to-day duties your organization demands. Brand: Dell Item model number: E1912HF Manufacturer: Dell Computers",
+        "citations": []
+      },
+      {
+        "card_id": "97e5e8e25343470f",
+        "title": "HP Pavilion W2081d 20 LED LCD Monitor - 16:9 - 5 ms",
+        "category": "monitors",
+        "price_usd": 60.0,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "HP Pavilion W2081d 20 LED LCD Monitor - 16:9 - 5 ms 20-inch flat-panel, Anti-Glare LED Monitor (1600x900) 60Hz, 5m response time 10,000,000:1 dynamic contrast ratio (600:1 typical) 200 cd/m² brightness DVI-D with HDCP and VGA inputs, On-screen display controls Slim design, Plug-and-play setup lets you get started right away Wall Mountable, 24 watts power consumption, With up to 1600 x 900 resolution and a 10,000,000:1 dynamic contrast ratio, this 20\" HP w2081d LED monitor showcases your favorite movies, games and Web content in crisp detail. Plug-and-play setup lets you enjoy quality images right away. -Ultrafast 5 ms response timeEnables pixels to change colors rapidly, preventing blurring, streaking and ghosting during intense action sequences in movies, games and more. 20 flat-panel LED monitorProvides a large viewing area and can be mounted on a wall for flexible placement options. VESA compliant. -10,000,000:1 dynamic contrast ratio (600:1 typical)Produces a multitude of shades between black and white that support precise color reproduction for vibrant hues. -200 cd/m² brightnessOffers a highly visible display and sharp on-screen images. -1600 x 900 maximum resolution at 60HzDelivers clear, detailed visuals. -DVI-D with HDCP and VGA inputsFor simple connectivity. -On-screen ",
+        "citations": []
+      }
+    ]
+  },
+  {
+    "case_id": "Q15",
+    "request": "My dad struggles to read regular-sized key legends. I'd like a low-vision keyboard with large print and yellow keys. I can spend up to $40.",
+    "query": {
+      "category": "keyboard",
+      "budget_usd": 40,
+      "budget_op": "lte",
+      "scenario": "low-vision typing",
+      "must": [],
+      "preferences": [
+        "large-print legends",
+        "yellow keys",
+        "low vision"
+      ]
+    },
+    "cards": [
+      {
+        "card_id": "6935f9da451b4ae2",
+        "title": "Ezsee Low Vision Keyboard Large Print Yellow Keys by Ergoguys",
+        "category": "keyboard",
+        "price_usd": 38.59,
+        "model_or_variant": "B003EGY6Y8",
+        "attributes": {},
+        "product_text": "Ezsee Low Vision Keyboard Large Print Yellow Keys by Ergoguys Device Type: Keyboard The Ergoguys EZSee Large Print Keyboard with large, bold black letters on yellow keys ideal for senior and low-vision computer users. It is specially designed to ensure you can work easily even in low light environments. The USB interface keyboard comes with multimedia features, attractive low profile key design and gentle key bounce force for ease of typing. The low vision keyboard offers quality and style in an economical keyboard. Plus, the large print yellow keyboard incorporates high quality switch technology that is rated for more than 10 million keystrokes. Ergoguys EZSee Large Print Keyboard:Large, bold black letters on yellow keysMultimedia control features give you direct control over your movies and musicAttractive low profile key designGentle key bounce for provides easy typingHigh quality switch technologyUSB interfaceIncludes CD-1038 Keyboard User's GuideRoHS Green Compliance Certificate Brand: ACP Color: Yellow Compatible Devices: PC Item model number: CD-1038 Keyboard Description: USB Manufacturer: ACP",
+        "citations": [
+          {
+            "citation_id": "7ba6859a021f4a0d",
+            "claim": "This review supports the following need: low-vision typing, large-print legends, yellow keys, low vision",
+            "quote": "  Highly recommend this keyboard for anyone with low light or visual handicap.",
+            "claim_scope": "displayed_variant",
+            "displayed_variant": "B003EGY6Y8",
+            "cited_variant": "B003EGY6Y8"
+          }
+        ]
+      },
+      {
+        "card_id": "39755251b0c54ff9",
+        "title": "Wireless Keyboard and Mouse, Ultra Slim Silent Keyboard with Responsive & Low Profile Keys, Tilt Angle, Sleep Mode, 2.4GHz USB Cordless Mouse Combo for Computer, PC, Chromebook - Trueque (Black)",
+        "category": "keyboard",
+        "price_usd": 36.99,
+        "model_or_variant": null,
+        "attributes": {
+          "number_pad": {
+            "value": true,
+            "source_field": "features[4]",
+            "source_text": "【Wide Compatibility & Shortcut Keys】This keyboard and mouse wireless includes 19 multimedia keys and a built-in number pad. Compatible with Windows, Chrome OS, and Mac OS. Works well with desktop, laptop, Chromebook, and PC."
+          }
+        },
+        "product_text": "Wireless Keyboard and Mouse, Ultra Slim Silent Keyboard with Responsive & Low Profile Keys, Tilt Angle, Sleep Mode, 2.4GHz USB Cordless Mouse Combo for Computer, PC, Chromebook - Trueque (Black) 【Ultra-thin Full-Size Keyboard and Mouse】The wireless keyboard and mouse combo offer a US standard ANSI layout full-size wireless keyboard and an adjustable DPI silent computer mouse. (DPI Range: 800-1200-1600) 【Comfortable and Smooth Typing】Extra-large fashion keycaps with the scissor switch, which makes the keys responsive, and less noise than the old-fashioned keyboard, bringing you a better hand feeling, allowing you to type happily. 【2.4G Wireless Plug and Play】Simply connect the wireless mouse and keyboard with a USB receiver to the USB port of your computer. No delays or dropouts. Allows reliable wireless connection up to 10 meters(33 ft) without any driver. 【Power Saving Extends Battery Life】Wireless keyboard mouse combo ​have a power switch to turn on/off, saving unnecessary battery loss. Features with smart sleep mode for saving power, press any button or key to wake up. 【Wide Compatibility & Shortcut Keys】This keyboard and mouse wireless includes 19 multimedia keys and a built-in number pad. Compatible with Windows, Chrome OS, and Mac OS. Works well with desktop, laptop, Chrome",
+        "citations": [
+          {
+            "citation_id": "ac76b5b79f49423c",
+            "claim": "This review supports the following need: low-vision typing, large-print legends, yellow keys, low vision",
+            "quote": "This is a great keyboard, exactly like the photo.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B09HH19G1S"
+          },
+          {
+            "citation_id": "d9737cb571394bc5",
+            "claim": "This review supports the following need: low-vision typing, large-print legends, yellow keys, low vision",
+            "quote": " The typing is silent, but the keyboard and keys have a durable, quality feel.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B09HH42HFG"
+          }
+        ]
+      },
+      {
+        "card_id": "e830c2fcd8a34a84",
+        "title": "BFRIENDit Wired USB Keyboard with Cover, Comfortable Quiet Chocolate Keys, Durable Ultra-Slim Wired Computer Keyboard for PC, Windows 10/8 / 7 / Vista, KB1430 - White & Orange",
+        "category": "keyboard",
+        "price_usd": 28.87,
+        "model_or_variant": null,
+        "attributes": {
+          "number_pad": {
+            "value": true,
+            "source_field": "features[1]",
+            "source_text": "105 Keys Full Size Wired Keyboard With Numeric Keypad & Multimedia Keys , Low-profile keys Make You Enjoy the Comfortable and Whisper Quiet Typing Experience."
+          }
+        },
+        "product_text": "BFRIENDit Wired USB Keyboard with Cover, Comfortable Quiet Chocolate Keys, Durable Ultra-Slim Wired Computer Keyboard for PC, Windows 10/8 / 7 / Vista, KB1430 - White & Orange B.FRIENDit Not Only Want to Be Your Best Friend , But Also Hope to Be Your Best Wried Keyboard. 105 Keys Full Size Wired Keyboard With Numeric Keypad & Multimedia Keys , Low-profile keys Make You Enjoy the Comfortable and Whisper Quiet Typing Experience. Ultra-Slim Design with Scissor Key Structure , Soft-touch Easy-to-Read Keys Make Ensures Perfect and Accurate Keystrokes. Compatible With Windows 2000 / XP / 7 / 8 / 10 / Vista , No Drivers Required Needed , Plug and Play Connection Via USB , Available in a Variety of Bright and Fun Colors Ideal For Home and Office Environments. Package & Warranty : Package include : 1 x Wired Keyboard,1 x Keyboard Cover (Free); One-year warranty, replacement within half year .Reliable and Friendly Customer Service Ready to Respond Within a 24-hour Time Frame. So you can buy it within confidence Brand: BFRIENDit Color: White&Orange Compatible Devices: Laptop Item model number: KB1430 Keyboard Description: English Manufacturer: BFRIENDit Style: Modern",
+        "citations": [
+          {
+            "citation_id": "337c797693a24b7e",
+            "claim": "This review supports the following need: low-vision typing, large-print legends, yellow keys, low vision",
+            "quote": "  Wondering how long I can put up with the incessant annoyance of missed keys while typing, though.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B075CGD9XJ"
+          },
+          {
+            "citation_id": "dc90fbadd93446d5",
+            "claim": "This review supports the following need: low-vision typing, large-print legends, yellow keys, low vision",
+            "quote": "  This keyboard has a nice color, which is why I bought it.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B075CGD9XJ"
+          }
+        ]
+      },
+      {
+        "card_id": "9ca716808349403d",
+        "title": "Verbatim Slimline Wired Keyboard USB Plug-and-Play Numeric Keypad Adjustable Tilt Legs Corded Full-Size Computer Keyboard Compatible with PC, Laptop - Frustration Free Packaging Black 99201",
+        "category": "keyboard",
+        "price_usd": 10.0,
+        "model_or_variant": "B017M4IX8W",
+        "attributes": {
+          "number_pad": {
+            "value": true,
+            "source_field": "features[0]",
+            "source_text": "Affordable, corded keyboard featuring slim design and full numeric keypad"
+          }
+        },
+        "product_text": "Verbatim Slimline Wired Keyboard USB Plug-and-Play Numeric Keypad Adjustable Tilt Legs Corded Full-Size Computer Keyboard Compatible with PC, Laptop - Frustration Free Packaging Black 99201 Affordable, corded keyboard featuring slim design and full numeric keypad Low-profile, advanced tactile keys for quiet, comfortable typing Adjustable tilt legs for added comfort Simple, plug and play USB corded connection; Compatible with Windows, MacOS, Chrome OS, Linux Kernel 2.6 and higher Verbatim has been a leader in data storage technology since 1969, and guarantees this product with a 1-year limited warranty and technical support Looking for an affordable keyboard that still provides a better typing experience? Try Verbatim’s Slimline Corded USB Keyboard – it’s sleek, yet sturdy, with convenient plug and play USB connectivity. The Slimline Corded Keyboard features low-profile keys and adjustable tilt legs for quiet, comfortable typing. The layout features a full numeric keypad and full-size function keys, all within a slim, efficient design that frees up space on your desktop. Compatible with both Windows and Mac operating systems, the Slimline Corded USB Keyboard is a great addition to any corporate or home office workspace. Package Includes: Slimline Corded USB Keyboard Brand: Verbati",
+        "citations": [
+          {
+            "citation_id": "171cb82234034b09",
+            "claim": "This review supports the following need: low-vision typing, large-print legends, yellow keys, low vision",
+            "quote": " If your laptop keyboard is getting some sticky keys, then just plug this in alongside your mouse, and you have a new keyboard.",
+            "claim_scope": "displayed_variant",
+            "displayed_variant": "B017M4IX8W",
+            "cited_variant": "B017M4IX8W"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "Q40",
+    "request": "I'm replacing a NETGEAR C3000-100NAS. Find that N300 Wi-Fi DOCSIS 3.0 cable modem router for no more than $145.",
+    "query": {
+      "category": "networking",
+      "budget_usd": 145,
+      "budget_op": "lte",
+      "scenario": "NETGEAR cable gateway replacement",
+      "must": [],
+      "preferences": [
+        "NETGEAR C3000-100NAS",
+        "N300 Wi-Fi",
+        "DOCSIS 3.0 modem router"
+      ]
+    },
+    "cards": [
+      {
+        "card_id": "d927ded86fe34ce3",
+        "title": "NETGEAR AC1600 WiFi VDSL/ADSL Modem Router – 802.11ac Dual Band Gigabit (D6400-100NAS)",
+        "category": "networking",
+        "price_usd": 130.0,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "NETGEAR AC1600 WiFi VDSL/ADSL Modem Router – 802.11ac Dual Band Gigabit (D6400-100NAS) Compatible with DSL ISPs like AT&T (except AT&T Uverse), Verizon, CenturyLink (Qwest), & Frontier Not compatible with major cable internet providers Two-in-one-VDSL/ADSL Modem + AC1600 Wi-Fi Router Extreme Wi-Fi speeds - up to 1600 Mbps Fast VDSL/ADSL modem for High-speed DSL connections. Refer user manual below. Maintain high security across your network to help ensure your privacy & family is safe while online NETGEAR genie App - easily manage, monitor, and control your home network from PC, tablet, or smartphone while at home or even remotely! The NETGEAR AC1600 WiFi VDSL/ADSL Modem Router with dual band Gigabit is an incredibly fast modem router delivering AC1600 WiFi and Gigabit Ethernet speeds. This DSL modem router provides a fast VDSL modem for fibre broadband and it also works with ADSL connections. It offers the ultimate performance in wireless coverage for large homes with 10 or more devices. With this AC1600 modem router you get 3x faster access than with similar 802.11n technology and more reliable streaming. It delivers the speed and reliability needed for applications such as smooth, lag-free, multiple HD video streaming, multi-player gaming, ultra-fast speed for a secure and rel",
+        "citations": [
+          {
+            "citation_id": "b367d3270ba04dd1",
+            "claim": "This review supports the following need: NETGEAR cable gateway replacement, NETGEAR C3000-100NAS, N300 Wi-Fi, DOCSIS 3.0 modem router",
+            "quote": "Purchased this adsl modem/router to replace a failing Netgear unit.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B0111MRL4S"
+          },
+          {
+            "citation_id": "ceadccf6d0ef4b20",
+            "claim": "This review supports the following need: NETGEAR cable gateway replacement, NETGEAR C3000-100NAS, N300 Wi-Fi, DOCSIS 3.0 modem router",
+            "quote": "  The desktop was wired,not wi-fi, trying to get wi-fi to work I called Netgear customer service.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B0111MRL4S"
+          }
+        ]
+      },
+      {
+        "card_id": "35d8573823c249ef",
+        "title": "NETGEAR WiFi Router (R6120) - AC1200 Dual Band Wireless Speed (up to 1200 Mbps) | Up to 1200 sq ft Coverage & 20 Devices | 4 x 10/100 Fast Ethernet and 1 x 2.0 USB ports",
+        "category": "networking",
+        "price_usd": 44.97,
+        "model_or_variant": null,
+        "attributes": {},
+        "product_text": "NETGEAR WiFi Router (R6120) - AC1200 Dual Band Wireless Speed (up to 1200 Mbps) | Up to 1200 sq ft Coverage & 20 Devices | 4 x 10/100 Fast Ethernet and 1 x 2.0 USB ports Maximum Range : 1200 Sq Ft FAST WiFi PERFORMANCE: Get up to 1200 sq ft wireless coverage with AC1200 speed (Dual band up to 300 + 900 Mbps). RECOMMENDED FOR UP TO 20 DEVICES: Reliably stream videos, play games, surf the internet, and connect smart home devices. WIRED ETHERNET PORTS: Plug in computers, game consoles, streaming players, and other nearby wired devices with 4 x 10/100 Fast Ethernet ports. USB CONNECTIONS: Share a storage drive or printer with any network connected device using the 1 x 2.0 USB port. SAFE & SECURE: Supports WPA2 wireless security protocols. Includes Guest WiFi access, DoS, Firewall, VPN, and more. The NETGEAR AC1200 Dual Band WiFi Router delivers WiFi speeds up to 300+900Mbps. It allows you to upgrade your WiFi to support new AC devices. Nighthawk app lets you easily set up your router and get the most out of your WiFi. It’s ideal for coverage throughout large homes. Brand: NETGEAR Compatible Devices: Laptop, Gaming Console, Smartphone Item model number: R6120-100NAS Manufacturer: NETGEAR Model Name: R6120-100NAS",
+        "citations": [
+          {
+            "citation_id": "ab7f85af4f2d44e5",
+            "claim": "This review supports the following need: NETGEAR cable gateway replacement, NETGEAR C3000-100NAS, N300 Wi-Fi, DOCSIS 3.0 modem router",
+            "quote": "I am absolutely impressed by this new Netgear router versus our old one!",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B082N5N3R1"
+          },
+          {
+            "citation_id": "f6b0281e99db4dde",
+            "claim": "This review supports the following need: NETGEAR cable gateway replacement, NETGEAR C3000-100NAS, N300 Wi-Fi, DOCSIS 3.0 modem router",
+            "quote": " I am beyond glad I chose this NETGEAR Wi-Fi Router over other brands.",
+            "claim_scope": "parent_product_only",
+            "displayed_variant": null,
+            "cited_variant": "B072Z68KJ4"
+          }
+        ]
+      },
+      {
+        "card_id": "a22ad774447541b6",
+        "title": "NETGEAR C3000-100NAS N300 (8x4) WiFi DOCSIS 3.0 Cable Modem Router (C3000) Certified for Xfinity from Comcast, Spectrum, Cox, Cablevision & More",
+        "category": "networking",
+        "price_usd": 139.38,
+        "model_or_variant": "B00IF0JAIU",
+        "attributes": {},
+        "product_text": "NETGEAR C3000-100NAS N300 (8x4) WiFi DOCSIS 3.0 Cable Modem Router (C3000) Certified for Xfinity from Comcast, Spectrum, Cox, Cablevision & More Compatible with Xfinity from Comcast, Spectrum, Cox, CableONE & more; Double firewall protection (SPI and NAT firewall) Three in one DOCSIS 3.0 Cable Modem + N300 WiFi Router+ 2 Gigabit Wired Switch. ELIMINTE MONTHLY CABLE MODEM RENTAL FEES Up to $156 per year DOCSIS 3.0 unleashes 8x faster download speeds than DOCSIS 2.0 NETGEAR Genie App Content filtering Parental Controls allow you to manage your network from anywhere Note check your cable internet service provider web site for data speed tier compatibility. Ieee 802.11 b/g/n 2.4 GHz. Not compatible with cable bundled voice services N300 WiFi DOCSIS 3.0 Cable Modem Router. IPv6 next generation Internet addressing support. Number of Ethernet Ports : Two (2) 10/100/1000 LAN Gigabit Ethernet ports with auto sensing technology Brand: NETGEAR Color: Black Compatible Devices: Personal Computer Item model number: C3000-100NAS Manufacturer: Netgear Model Name: C3000",
+        "citations": [
+          {
+            "citation_id": "aebff7a5f3414240",
+            "claim": "This review supports the following need: NETGEAR cable gateway replacement, NETGEAR C3000-100NAS, N300 Wi-Fi, DOCSIS 3.0 modem router",
+            "quote": " After researching various brands, I selected the Netgear model C3000, and set up my network wirelessly.",
+            "claim_scope": "displayed_variant",
+            "displayed_variant": "B00IF0JAIU",
+            "cited_variant": "B00IF0JAIU"
+          },
+          {
+            "citation_id": "9c290bb799b44816",
+            "claim": "This review supports the following need: NETGEAR cable gateway replacement, NETGEAR C3000-100NAS, N300 Wi-Fi, DOCSIS 3.0 modem router",
+            "quote": "0 Cable Model Router (C3000).",
+            "claim_scope": "displayed_variant",
+            "displayed_variant": "B00IF0JAIU",
+            "cited_variant": "B00IF0JAIU"
+          }
+        ]
+      }
+    ]
+  }
+]
